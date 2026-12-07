@@ -1,0 +1,205 @@
+\documentclass[final]{article}
+\usepackage[
+  paperwidth=61cm,
+  paperheight=85cm,
+  margin=0.9cm,
+  top=0.8cm,
+  bottom=0.8cm
+]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{microtype}
+\pagestyle{empty}
+
+\definecolor{navy}{HTML}{123A5A}
+\definecolor{blue}{HTML}{1A6FAF}
+\definecolor{orange}{HTML}{D1662C}
+\definecolor{green}{HTML}{3D8F4E}
+\definecolor{lightblue}{HTML}{EAF3FA}
+\definecolor{lightorange}{HTML}{FFF1E8}
+\definecolor{lightgray}{HTML}{F4F6F8}
+\definecolor{dark}{HTML}{1E2933}
+
+\newcommand{\sectionbox}[2]{%
+  \vspace{0.4cm}%
+  \noindent\colorbox{navy}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{white}\bfseries\fontsize{27}{32}\selectfont #1}%
+  }\par\vspace{0.35cm}#2%
+}
+\newcommand{\highlight}[2]{%
+  \noindent\colorbox{#1}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{#2}%
+  }%
+}
+
+\begin{document}
+\pagecolor{white}
+\color{dark}
+
+\begin{center}
+{\fontsize{54}{61}\selectfont\bfseries Do Language Models Know When Their Knowledge Expires?}\par
+\vspace{0.25cm}
+{\fontsize{32}{38}\selectfont Measuring Calibration Decay Across the Knowledge Horizon}\par
+\vspace{0.55cm}
+{\fontsize{21}{26}\selectfont
+\textbf{[Your Name]}$^{1}$ \quad \textbf{[Advisor Name]}$^{1}$ \quad
+$^{1}$\textit{[Department / Institution]}}\par
+\vspace{0.25cm}
+{\fontsize{18}{22}\selectfont WiML @ NeurIPS 2026}
+\end{center}
+
+\vspace{0.25cm}
+\noindent\colorbox{lightblue}{%
+\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+\centering\fontsize{28}{34}\selectfont\bfseries
+Across three models, factual accuracy collapses after the knowledge cutoff,
+but model confidence does not.%
+}}
+
+\vspace{0.45cm}
+\noindent
+\begin{minipage}[t]{0.485\linewidth}
+
+\sectionbox{Why does this matter?}{%
+\fontsize{22}{27}\selectfont
+Language models are trained on a static snapshot of the world. Leadership,
+laws, clinical guidance, and news change after training---yet a model may
+continue to answer as if its knowledge were current.
+
+\vspace{0.25cm}
+\highlight{lightorange}{%
+\centering\fontsize{24}{29}\selectfont\bfseries
+The deployment question:\\
+When a fact is stale, does the model know that it may be wrong?%
+}
+
+\vspace{0.25cm}
+If confidence falls with accuracy, a system can abstain or retrieve updated
+evidence. If it does not, users receive outdated information with unjustified
+certainty.
+}
+
+\sectionbox{Calibration aging curves}{%
+\fontsize{22}{27}\selectfont
+We introduce \textbf{calibration aging curves}: accuracy and confidence
+plotted against a fact's age relative to a model's training cutoff.
+
+\vspace{0.2cm}
+\begin{enumerate}\setlength{\itemsep}{0.2cm}
+  \item Collect facts with known change dates.
+  \item Ask models for an answer and their confidence.
+  \item Compare pre-cutoff with post-cutoff facts.
+\end{enumerate}
+
+\highlight{lightgray}{%
+\fontsize{22}{27}\selectfont
+\textbf{Staleness-awareness gap} = confidence remains high while accuracy
+falls as facts cross the training cutoff.%
+}
+}
+
+\sectionbox{Experimental setup}{%
+\fontsize{22}{27}\selectfont
+\textbf{Dataset.} 174 countries' current heads of government from Wikidata.
+For each country, we record the current officeholder, their start date
+(1993--Aug.\ 2026), and the preceding officeholder.
+
+\vspace{0.2cm}
+\textbf{Models.} Qwen2.5-1.5B-Instruct, Qwen2.5-3B-Instruct
+(cutoff ca.\ Oct.\ 2023), and SmolLM2-1.7B-Instruct (cutoff ca.\ mid-2024).
+
+\vspace{0.2cm}
+\textbf{Measures.}
+\begin{itemize}\setlength{\itemsep}{0.12cm}
+  \item exact/near-exact current-officeholder accuracy;
+  \item mean generated-token probability;
+  \item elicited verbal confidence (0--100);
+  \item rate of answers naming the immediately preceding officeholder.
+\end{itemize}
+}
+
+\end{minipage}\hfill
+\begin{minipage}[t]{0.5\linewidth}
+
+\sectionbox{Main result}{%
+\fontsize{23}{28}\selectfont\bfseries
+The pattern replicates across three instruction-tuned open-weight models:
+\begin{center}
+\colorbox{lightorange}{\parbox{0.9\linewidth}{\centering
+\fontsize{26}{31}\selectfont\bfseries
+Accuracy falls after the cutoff.\\
+Confidence stays high.}}
+\end{center}
+}
+
+\sectionbox{What changed after the cutoff?}{%
+\fontsize{18}{22}\selectfont
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lccc}
+\textbf{Model} & \textbf{Accuracy} & \textbf{Token conf.} & \textbf{Stale answer}\\
+& \textbf{pre $\rightarrow$ post} & \textbf{pre $\rightarrow$ post} & \textbf{post-cutoff}\\
+\hline
+Qwen2.5-1.5B & 16.9\% $\rightarrow$ 2.4\% & 0.67 $\rightarrow$ 0.72 & 8.2\%\\
+SmolLM2-1.7B & 17.7\% $\rightarrow$ 1.6\% & 0.82 $\rightarrow$ 0.80 & 9.8\%\\
+Qwen2.5-3B & 18.0\% $\rightarrow$ 1.2\% & 0.75 $\rightarrow$ 0.74 & 11.8\%\\
+\end{tabular}
+\end{center}
+
+\vspace{0.2cm}
+\highlight{lightorange}{%
+\centering\fontsize{23}{28}\selectfont\bfseries
+The 3B model is the most confidently stale: it names the previous
+officeholder most often after its cutoff.%
+}
+}
+
+\sectionbox{Takeaways}{%
+\fontsize{22}{27}\selectfont
+\begin{itemize}\setlength{\itemsep}{0.2cm}
+  \item The staleness-awareness gap replicates across three instruction-tuned
+  open-weight models and two families.
+  \item Post-cutoff accuracy falls roughly 7--15$\times$, but confidence stays
+  almost unchanged.
+  \item Simple confidence signals are not reliable triggers for retrieval or
+  abstention on temporally volatile facts.
+\end{itemize}
+}
+
+\sectionbox{Next steps}{%
+\fontsize{22}{27}\selectfont
+\begin{itemize}\setlength{\itemsep}{0.18cm}
+  \item Evaluate larger and proprietary models.
+  \item Add multiple relations with different volatility (e.g., CEOs, laws,
+  sports records).
+  \item Measure expected calibration error and test interventions that make
+  models detect staleness.
+\end{itemize}
+}
+
+\end{minipage}
+
+\vspace{0.7cm}
+\sectionbox{Calibration aging curves across three models}{%
+\begin{center}
+\includegraphics[width=0.96\linewidth]{aging_curves.pdf}\\[-0.1cm]
+\fontsize{20}{24}\selectfont
+\textbf{Figure 1.} Accuracy falls sharply for facts newer than each model's
+cutoff (right of dashed line), while token-level and verbalized confidence
+remain high. Fact age is months since the current officeholder took office.
+\end{center}
+}
+
+\vfill
+\noindent\rule{\linewidth}{0.5pt}
+\vspace{0.18cm}
+\fontsize{14}{17}\selectfont
+\textbf{References.}
+B. Dhingra et al., \textit{Time-Aware Language Models as Temporal Knowledge Bases}, TACL 2022.
+\quad J. Kasai et al., \textit{RealTime QA}, NeurIPS 2023.
+\quad J. Cheng et al., \textit{Dated Data: Tracing Knowledge Cutoffs in Large Language Models}, COLM 2024.
+\quad S. Kadavath et al., \textit{Language Models (Mostly) Know What They Know}, 2022.
+
+\end{document}

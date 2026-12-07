@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{mathptmx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries When Physics Breaks: Are Neural Weather Models Least Physical\\[2pt]
+Exactly When It Matters Most?}
+\end{center}
+
+\textbf{Problem.} Neural weather models such as GraphCast \cite{lam2023} and Pangu-Weather \cite{bi2023} now rival operational numerical forecasting on average skill, but they are not bound by physical law: recent audits show they drift in global mass and energy budgets and progressively smooth fine-scale dynamics \cite{physmetrics2026,sha2025}. These audits, however, measure violations \emph{globally and on average}. The societal case for weather forecasting rests on extreme events --- cyclones, heatwaves, atmospheric rivers --- which are precisely where data-driven models are suspected of underestimating intensity. We ask a question no existing audit answers: are physics violations uniformly distributed, or do they \emph{concentrate} in space and time around extreme events? If violations spike during extremes, average-case physical-consistency scores systematically overstate the trustworthiness of these models where trust matters most.
+
+\textbf{Approach.} We propose an \emph{event-conditioned} physics audit that requires no model training or inference: we analyze publicly archived forecasts from WeatherBench~2 \cite{rasp2024} for GraphCast, Pangu-Weather, and the hybrid NeuralGCM. We identify extreme events in the evaluation years --- tropical cyclones from the IBTrACS catalog, heatwaves and atmospheric rivers by standard threshold definitions --- and compute localized physical diagnostics inside event-centered spatiotemporal windows: geostrophic and hydrostatic balance residuals, pressure--wind coupling, and local moisture-budget closure. Each event window is paired with a matched quiet-period control window (same region and season, no event), and we define the \emph{violation lift}: the ratio of physics-violation magnitude in event windows to control windows, per model, diagnostic, and forecast lead time.
+
+\textbf{Planned experiments and expected findings.} Across two evaluation years and three models, we test three hypotheses: (1) violation lift is substantially above~1 for balance diagnostics during cyclones, and grows with lead time faster than in control windows; (2) violation lift \emph{precedes} intensity underestimation --- physics breakdown at short lead times predicts forecast failure at long ones, making the violation signal usable as a per-forecast trust flag issued alongside the forecast; (3) the hybrid NeuralGCM, which couples a neural network to a differentiable dynamical core, shows markedly lower lift than purely data-driven models, quantifying the physical value of hybridization at extremes rather than on average.
+
+\textbf{Context and novelty.} Existing work audits global conservation budgets and spectra \cite{physmetrics2026}, enforces global constraints during training \cite{sha2025}, or probes shortcut learning through planetary-rotation tests. All of these treat physical consistency as a bulk property of a model. Our contribution is to condition the audit on impact: measuring \emph{where and when} physics fails, linking localized violations to forecast quality at extremes, and deriving a practical per-event trust signal. To our knowledge, no prior work has performed an event-conditioned physical-consistency analysis of neural weather models.
+
+\begingroup
+\footnotesize
+\begin{thebibliography}{9}
+\itemsep0pt
+\bibitem{lam2023} R. Lam et al. Learning Skillful Medium-Range Global Weather Forecasting. \emph{Science}, 2023.
+\bibitem{bi2023} K. Bi et al. Accurate Medium-Range Global Weather Forecasting with 3D Neural Networks. \emph{Nature}, 2023.
+\bibitem{physmetrics2026} PhysMetrics.Weather: An Evaluation Framework for Physical Consistency in ML Weather Models. \emph{arXiv:2606.10642}, 2026.
+\bibitem{sha2025} Y. Sha et al. Improving AI Weather Prediction Models Using Global Mass and Energy Conservation Schemes. \emph{arXiv:2501.05648}, 2025.
+\bibitem{rasp2024} S. Rasp et al. WeatherBench 2: A Benchmark for the Next Generation of Data-Driven Global Weather Models. \emph{JAMES}, 2024.
+\end{thebibliography}
+\endgroup
+
+\end{document}

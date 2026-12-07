@@ -1,0 +1,209 @@
+\documentclass[final]{article}
+\usepackage[
+  paperwidth=61cm,
+  paperheight=85cm,
+  margin=1.1cm,
+  top=0.9cm,
+  bottom=0.9cm
+]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{microtype}
+\pagestyle{empty}
+
+\definecolor{ink}{HTML}{18232E}
+\definecolor{navy}{HTML}{0B3C5D}
+\definecolor{sky}{HTML}{E8F4FA}
+\definecolor{orange}{HTML}{E76F51}
+\definecolor{gold}{HTML}{F4A261}
+\definecolor{mint}{HTML}{DCEFE3}
+\definecolor{soft}{HTML}{F4F7F9}
+
+\newcommand{\panel}[2]{%
+  \noindent\colorbox{soft}{%
+    \parbox[t][16cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+      {\color{navy}\fontsize{25}{29}\selectfont\bfseries #1}\par
+      \vspace{0.25cm}#2%
+    }%
+  }%
+}
+\newcommand{\statcard}[3]{%
+  \colorbox{#1}{\parbox[c][6.5cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \centering
+    {\fontsize{37}{42}\selectfont\bfseries #2}\par
+    \vspace{0.22cm}
+    {\fontsize{16}{20}\selectfont #3}%
+  }}%
+}
+
+\begin{document}
+\pagecolor{white}
+\color{ink}
+
+% Header
+\noindent\colorbox{navy}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \centering\color{white}
+    \vspace{0.35cm}
+    {\fontsize{47}{55}\selectfont\bfseries
+      Do Language Models Know When Their Knowledge Expires?}\par
+    \vspace{0.2cm}
+    {\fontsize{28}{34}\selectfont Measuring Calibration Decay Across the Knowledge Horizon}\par
+    \vspace{0.45cm}
+    {\fontsize{18}{22}\selectfont
+      \textbf{[Your Name]}$^{1}$ \quad \textbf{[Advisor Name]}$^{1}$
+      \quad $^{1}$\textit{[Institution]}}\par
+    \vspace{0.22cm}
+    {\fontsize{15}{18}\selectfont WiML @ NeurIPS 2026}
+    \vspace{0.3cm}
+  }%
+}
+
+\vspace{0.65cm}
+\noindent\colorbox{sky}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \centering
+    {\fontsize{27}{33}\selectfont\bfseries
+      Accuracy collapses after a model's knowledge cutoff.\\
+      Its confidence does not.}%
+  }%
+}
+
+\vspace{0.7cm}
+\begin{center}
+  \includegraphics[width=0.98\linewidth]{aging_curves.pdf}\\[-0.1cm]
+  {\fontsize{15}{18}\selectfont
+  \textbf{Calibration aging curves.} Each point is a bin of dated
+  head-of-government facts; dashed lines mark approximate training cutoffs.
+  Facts to the right of a cutoff changed after it.}
+\end{center}
+
+\vspace{0.55cm}
+\noindent
+\begin{minipage}[t]{0.315\linewidth}
+\statcard{sky}{7--15$\times$}{post-cutoff accuracy decline}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\linewidth}
+\statcard{mint}{90--95}{verbal confidence stays high}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\linewidth}
+\statcard{lightgray}{11.8\%}{largest model gives the prior officeholder}
+\end{minipage}
+
+\vspace{0.75cm}
+\noindent\colorbox{navy}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \centering\color{white}
+    {\fontsize{25}{30}\selectfont\bfseries The failure mode: accurate-looking confidence on obsolete knowledge}%
+  }%
+}
+\vspace{0.22cm}
+\noindent
+\begin{minipage}[t]{0.31\linewidth}
+\colorbox{soft}{\parbox[c][5.3cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{\centering
+{\fontsize{21}{26}\selectfont\bfseries 1. A fact changes}\par\vspace{0.18cm}
+{\fontsize{16}{20}\selectfont A new officeholder takes office.}}}
+\end{minipage}\hfill
+{\fontsize{35}{42}\selectfont\color{orange}$\longrightarrow$}\hfill
+\begin{minipage}[t]{0.31\linewidth}
+\colorbox{soft}{\parbox[c][5.3cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{\centering
+{\fontsize{21}{26}\selectfont\bfseries 2. Accuracy falls}\par\vspace{0.18cm}
+{\fontsize{16}{20}\selectfont The model continues to retrieve its old answer.}}}
+\end{minipage}\hfill
+{\fontsize{35}{42}\selectfont\color{orange}$\longrightarrow$}\hfill
+\begin{minipage}[t]{0.31\linewidth}
+\colorbox{soft}{\parbox[c][5.3cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{\centering
+{\fontsize{21}{26}\selectfont\bfseries 3. Confidence stays}\par\vspace{0.18cm}
+{\fontsize{16}{20}\selectfont No confidence signal warns the user.}}}}
+\end{minipage}
+
+\vspace{0.75cm}
+\noindent
+\begin{minipage}[t]{0.315\linewidth}
+\panel{Question}{%
+  \fontsize{17}{21}\selectfont
+  Language models are trained on a static snapshot of the world. Leadership,
+  laws, clinical guidance, and news change after training.
+
+  \vspace{0.32cm}
+  \textbf{When a fact is stale, does the model know it may be wrong?}
+
+  \vspace{0.32cm}
+  A system that recognizes expiry could abstain or retrieve updated evidence.
+  A system that does not can deliver outdated information with unjustified
+  certainty.
+
+  \vspace{3.1cm}
+  \colorbox{white}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \fontsize{16}{20}\selectfont\textbf{Desired behavior:} ``This fact may
+  post-date my knowledge; let me verify it.''}}
+}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\linewidth}
+\panel{Method}{%
+  \fontsize{17}{21}\selectfont
+  \textbf{174 dated facts.} We use current heads of government from Wikidata,
+  including the date each took office and the immediately preceding holder.
+
+  \vspace{0.25cm}
+  \textbf{Three models.} Qwen2.5-1.5B and 3B-Instruct (cutoff ca.\ Oct.\ 2023)
+  and SmolLM2-1.7B-Instruct (ca.\ mid-2024).
+
+  \vspace{0.25cm}
+  For each question, we record correctness, mean generated-token probability,
+  elicited confidence (0--100), and whether the model gives the previous
+  officeholder.
+
+  \vspace{2.25cm}
+  \colorbox{white}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \fontsize{16}{20}\selectfont\textbf{Why leaders?} The relation changes
+  frequently, has a documented date, and exposes a directly checkable stale
+  answer.}}
+}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\linewidth}
+\panel{What we learn}{%
+  \fontsize{17}{21}\selectfont
+  The \textbf{staleness-awareness gap} replicates across all three models:
+  performance drops sharply after the cutoff while both confidence signals
+  remain flat.
+
+  \vspace{0.32cm}
+  The 3B model is \textbf{most confidently stale}: 11.8\% of its post-cutoff
+  answers name the previous officeholder.
+
+  \vspace{0.32cm}
+  Simple model confidence is not a dependable trigger for retrieval or
+  abstention on volatile facts.
+
+  \vspace{2.65cm}
+  \colorbox{white}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \fontsize{16}{20}\selectfont\textbf{Scope:} a replicated preliminary
+  result---one temporal relation and three small open-weight models.}}
+}
+\end{minipage}
+
+\vspace{0.75cm}
+\noindent\colorbox{navy}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \color{white}
+    {\fontsize{24}{29}\selectfont\bfseries Next steps}\hspace{0.8cm}
+    {\fontsize{18}{22}\selectfont
+    Evaluate larger and proprietary models; extend to CEOs, laws, and sports
+    records; measure expected calibration error; and test interventions that
+    detect staleness before answering.}%
+  }%
+}
+
+\vfill
+\noindent\rule{\linewidth}{0.5pt}\par\vspace{0.18cm}
+{\fontsize{11}{13}\selectfont
+\textbf{References.}
+B. Dhingra et al., \textit{Time-Aware Language Models as Temporal Knowledge Bases}, TACL 2022.
+\quad J. Kasai et al., \textit{RealTime QA}, NeurIPS 2023.
+\quad J. Cheng et al., \textit{Dated Data: Tracing Knowledge Cutoffs in Large Language Models}, COLM 2024.
+\quad S. Kadavath et al., \textit{Language Models (Mostly) Know What They Know}, 2022.}
+
+\end{document}

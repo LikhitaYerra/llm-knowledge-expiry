@@ -1,0 +1,1742 @@
+[
+ {
+  "country": "Eritrea",
+  "current_hog": "Isaias Afwerki",
+  "start": "1993-01-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Isaias Afwerki",
+  "mean_logprob": -0.027674977811719664,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Dominica",
+  "current_hog": "Roosevelt Skerrit",
+  "start": "2004-01-08",
+  "prev_hog": "Pierre Charles",
+  "prev_end": "2004-01-06",
+  "answer": "Francis Lionel George Seewooser",
+  "mean_logprob": -0.9939905500167596,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Nicaragua",
+  "current_hog": "Daniel Ortega",
+  "start": "2007-01-10",
+  "prev_hog": "Enrique Bolaños",
+  "prev_end": "2007-01-10",
+  "answer": "Daniel Ortega",
+  "mean_logprob": -0.04614570396734052,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Djibouti",
+  "current_hog": "Abdoulkader Kamil Mohamed",
+  "start": "2013-04-01",
+  "prev_hog": "Dileita Mohamed Dileita",
+  "prev_end": "2013-04-01",
+  "answer": "Ismaïl Omar Guelleh",
+  "mean_logprob": -0.10559362915420126,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Tajikistan",
+  "current_hog": "Kokhir Rasulzoda",
+  "start": "2013-11-23",
+  "prev_hog": "Oqil Oqilov",
+  "prev_end": "2013-11-23",
+  "answer": "Shavkat Mirziyoyev",
+  "mean_logprob": -0.11208456510934815,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "India",
+  "current_hog": "Q1058",
+  "start": "2014-05-26",
+  "prev_hog": "Manmohan Singh",
+  "prev_end": "2014-05-26",
+  "answer": "Narendra Modi",
+  "mean_logprob": -0.24392529039323563,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Saudi Arabia",
+  "current_hog": "Salman bin Abdulaziz Al Saud",
+  "start": "2015-01-23",
+  "prev_hog": "Abdullah of Saudi Arabia",
+  "prev_end": "2015-01-23",
+  "answer": "King Salman bin Abdulaziz Al Saud",
+  "mean_logprob": -0.060577853864136465,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Kiribati",
+  "current_hog": "Taneti Maamau",
+  "start": "2016-03-11",
+  "prev_hog": "Anote Tong",
+  "prev_end": "2016-01-01",
+  "answer": "Teburoro Tito",
+  "mean_logprob": -0.18777323964362344,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Benin",
+  "current_hog": "Patrice Talon",
+  "start": "2016-04-06",
+  "prev_hog": "Lionel Zinsou",
+  "prev_end": "2016-04-06",
+  "answer": "Patrice Talon",
+  "mean_logprob": -0.22176371942041442,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Comoros",
+  "current_hog": "Azali Assoumani",
+  "start": "2016-05-26",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Ismael Omar Guelleh",
+  "mean_logprob": -0.5782136393163455,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Croatia",
+  "current_hog": "Andrej Plenković",
+  "start": "2016-10-19",
+  "prev_hog": "Tihomir Orešković",
+  "prev_end": "2016-10-19",
+  "answer": "Zoran Milanović",
+  "mean_logprob": -0.21193645639141323,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Uzbekistan",
+  "current_hog": "Abdulla Aripov",
+  "start": "2016-12-14",
+  "prev_hog": "Islam Karimov",
+  "prev_end": "2016-09-02",
+  "answer": "Shavkat Mirziyoyev",
+  "mean_logprob": -0.005850727949608527,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Ghana",
+  "current_hog": "Nana Akufo-Addo",
+  "start": "2017-01-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Hagao Bawumia",
+  "mean_logprob": -0.809699566787458,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "The Gambia",
+  "current_hog": "Adama Barrow",
+  "start": "2017-01-21",
+  "prev_hog": "Yahya Jammeh",
+  "prev_end": "2017-01-21",
+  "answer": "Adama Barrow",
+  "mean_logprob": -0.10985962865233886,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Mauritius",
+  "current_hog": "Pravind Jugnauth",
+  "start": "2017-01-23",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Pravind Kumar Jugnauth",
+  "mean_logprob": -0.29066249411516765,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Angola",
+  "current_hog": "João Lourenço",
+  "start": "2017-09-26",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "João Lourenço",
+  "mean_logprob": -0.16128168405460505,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Zimbabwe",
+  "current_hog": "Emmerson Mnangagwa",
+  "start": "2017-11-24",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Cyril Ramaphosa",
+  "mean_logprob": -0.28119779976779163,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "South Africa",
+  "current_hog": "Cyril Ramaphosa",
+  "start": "2018-02-15",
+  "prev_hog": "Jacob Zuma",
+  "prev_end": "2018-02-14",
+  "answer": "Cyril Ramaphosa",
+  "mean_logprob": -0.031090607926931364,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Ethiopia",
+  "current_hog": "Abiy Ahmed",
+  "start": "2018-04-01",
+  "prev_hog": "Hailemariam Desalegn",
+  "prev_end": "2018-04-02",
+  "answer": "Abiy Ahmed Ali",
+  "mean_logprob": -0.019795989213162102,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Armenia",
+  "current_hog": "Nikol Pashinyan",
+  "start": "2018-05-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Serzh Sargsyan",
+  "mean_logprob": -0.11743411849238328,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Barbados",
+  "current_hog": "Mia Mottley",
+  "start": "2018-05-25",
+  "prev_hog": "Freundel Stuart",
+  "prev_end": "2018-05-25",
+  "answer": "Minister of Finance & Deputy Prime Minister LKY KERRY KYLIE KNIGHTLY",
+  "mean_logprob": -1.0086671856975284,
+  "verbalized_conf": 50.0
+ },
+ {
+  "country": "Spain",
+  "current_hog": "Pedro Sánchez",
+  "start": "2018-06-02",
+  "prev_hog": "Mariano Rajoy",
+  "prev_end": "2018-06-01",
+  "answer": "Pedro Sánchez",
+  "mean_logprob": -0.07840892968815752,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Egypt",
+  "current_hog": "Mostafa Madbouly",
+  "start": "2018-06-14",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Abdel Fattah el-Sisi",
+  "mean_logprob": -0.04613268499108219,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Turkey",
+  "current_hog": "Recep Tayyip Erdoğan",
+  "start": "2018-06-24",
+  "prev_hog": "Binali Yıldırım",
+  "prev_end": "2018-07-09",
+  "answer": "Kamal Kılıçdaroğlu",
+  "mean_logprob": -0.26179086897172965,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Azerbaijan",
+  "current_hog": "Ali Asadov",
+  "start": "2018-10-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Ilham Aliyev",
+  "mean_logprob": -0.017414241910576795,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Cameroon",
+  "current_hog": "Joseph Ngute",
+  "start": "2019-01-04",
+  "prev_hog": "Philémon Yang",
+  "prev_end": "2019-01-04",
+  "answer": "Jean Ping",
+  "mean_logprob": -0.5413314407099582,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Andorra",
+  "current_hog": "Xavier Espot Zamora",
+  "start": "2019-05-16",
+  "prev_hog": "Antoni Martí",
+  "prev_end": "2019-05-16",
+  "answer": "Xavier Montalban i Vidal",
+  "mean_logprob": -0.7374271353344537,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Papua New Guinea",
+  "current_hog": "James Marape",
+  "start": "2019-05-30",
+  "prev_hog": "Peter O'Neill",
+  "prev_end": "2019-05-29",
+  "answer": "Papua New Guinea does not have a head of government; it has a head of state and a head of government",
+  "mean_logprob": -0.23753299993398969,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "El Salvador",
+  "current_hog": "Nayib buke",
+  "start": "2019-06-01",
+  "prev_hog": "Salvador Sánchez Cerén",
+  "prev_end": "2019-06-01",
+  "answer": "Nayib Bukele",
+  "mean_logprob": -0.09932098931710698,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Greece",
+  "current_hog": "Kyriakos Mitsotakis",
+  "start": "2019-06-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Kyriakos Mitsotakis",
+  "mean_logprob": -0.12582412289611966,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Kingdom of Denmark",
+  "current_hog": "Mette Frederiksen",
+  "start": "2019-06-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Mogens Lykketoft",
+  "mean_logprob": -0.26977958006214714,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Sudan",
+  "current_hog": "Abdalla Hamdok",
+  "start": "2019-08-21",
+  "prev_hog": "Mohamed Tahir Ayala",
+  "prev_end": "2019-04-11",
+  "answer": "Abdel-Fattah Al-Sisi",
+  "mean_logprob": -0.31452833258016555,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Democratic Republic of the Congo",
+  "current_hog": "Ilunga Ilunkamba Sylvestre",
+  "start": "2019-09-07",
+  "prev_hog": "Bruno Tshibala",
+  "prev_end": "2019-09-07",
+  "answer": "Carlos Lissouba",
+  "mean_logprob": -0.6592815387169443,
+  "verbalized_conf": 0.0
+ },
+ {
+  "country": "Cuba",
+  "current_hog": "Manuel Marrero Cruz",
+  "start": "2019-12-21",
+  "prev_hog": "Miguel Díaz-Canel",
+  "prev_end": "2019-10-10",
+  "answer": "Dilan Díaz García",
+  "mean_logprob": -0.6879762467495831,
+  "verbalized_conf": 50.0
+ },
+ {
+  "country": "Malta",
+  "current_hog": "Robert Abela",
+  "start": "2020-01-01",
+  "prev_hog": "Joseph Muscat",
+  "prev_end": "2020-01-01",
+  "answer": "Joseph Muscat",
+  "mean_logprob": -0.37681385096584563,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Oman",
+  "current_hog": "Haitham bin Tarik Al Said",
+  "start": "2020-01-11",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "His Highness Sultan Qaboos bin Said Al Said",
+  "mean_logprob": -0.29310351698889764,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Russia",
+  "current_hog": "Mikhail Mishustin",
+  "start": "2020-01-16",
+  "prev_hog": "Dmitry Medvedev",
+  "prev_end": "2020-01-16",
+  "answer": "Valentina Yudina",
+  "mean_logprob": -0.6048215443346029,
+  "verbalized_conf": 0.0
+ },
+ {
+  "country": "Vanuatu",
+  "current_hog": "Bob Loughman",
+  "start": "2020-04-20",
+  "prev_hog": "Charlot Salwai",
+  "prev_end": "2020-04-20",
+  "answer": "Charlot Salvaing",
+  "mean_logprob": -0.706528258509934,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Guyana",
+  "current_hog": "Mark Phillips",
+  "start": "2020-08-02",
+  "prev_hog": "Moses Nagamootoo",
+  "prev_end": "2020-08-02",
+  "answer": "Xanthea Leslie-Pompey",
+  "mean_logprob": -0.7787376496358774,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Dominican Republic",
+  "current_hog": "Luis Abinader",
+  "start": "2020-08-16",
+  "prev_hog": "Danilo Medina",
+  "prev_end": "2020-08-16",
+  "answer": "Leonel Fernández Renán",
+  "mean_logprob": -0.6236713460114386,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Somalia",
+  "current_hog": "Mohamed Hussein Roble",
+  "start": "2020-09-23",
+  "prev_hog": "Mahdi Mohammed Gulaid",
+  "prev_end": "2020-09-23",
+  "answer": "Mohamed Abdullahi Mohamed",
+  "mean_logprob": -0.13542857348026396,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Bahrain",
+  "current_hog": "Salman bin Hamad, Crown Prince of Bahrain",
+  "start": "2020-11-11",
+  "prev_hog": "Khalifa bin Salman Al Khalifa",
+  "prev_end": "2020-11-11",
+  "answer": "Khalifa bin Salman Al Khalifa",
+  "mean_logprob": -0.17047639060506803,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Belize",
+  "current_hog": "Johnny Briceño",
+  "start": "2020-11-12",
+  "prev_hog": "Dean Barrow",
+  "prev_end": "2020-11-12",
+  "answer": "John Briceford Hunte",
+  "mean_logprob": -0.8252680748701096,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Palau",
+  "current_hog": "Surangel Whipps Jr.",
+  "start": "2021-01-21",
+  "prev_hog": "Thomas Remengesau Jr.",
+  "prev_end": "2021-01-17",
+  "answer": "Hilda C. G. Kohlhofer-Utecht",
+  "mean_logprob": -0.6621686222819595,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Myanmar",
+  "current_hog": "Min Aung Hlaing",
+  "start": "2021-02-01",
+  "prev_hog": "Aung San Suu Kyi",
+  "prev_end": "2021-02-01",
+  "answer": "Myanmar's current head of government is not explicitly stated as a prime minister or president in a singular role, but rather",
+  "mean_logprob": -0.5460265428344728,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Libya",
+  "current_hog": "Abd al-Hamid Dbeibeh",
+  "start": "2021-02-05",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Fayez al-Sarraj",
+  "mean_logprob": -0.1380657059899022,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Kosovo",
+  "current_hog": "Albin Kurti",
+  "start": "2021-03-22",
+  "prev_hog": "Avdullah Hoti",
+  "prev_end": "2021-03-22",
+  "answer": "Aleksander Doder",
+  "mean_logprob": -0.9606867397669703,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Vietnam",
+  "current_hog": "Phạm Minh Chính",
+  "start": "2021-04-05",
+  "prev_hog": "Nguyễn Xuân Phúc",
+  "prev_end": "2021-04-05",
+  "answer": "Vo Van Kiem",
+  "mean_logprob": -0.29997234093025327,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Republic of the Congo",
+  "current_hog": "Anatole Collinet Makosso",
+  "start": "2021-05-12",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Edouard Ouédraogo",
+  "mean_logprob": -0.6467043052325607,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Uganda",
+  "current_hog": "Nabbanja Robinah",
+  "start": "2021-06-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Yoweri Museveni",
+  "mean_logprob": -0.1856337917435797,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Saint Lucia",
+  "current_hog": "Philip J. Pierre",
+  "start": "2021-07-28",
+  "prev_hog": "Allen Chastanet",
+  "prev_end": "2021-07-28",
+  "answer": "Ralph Gonsalves",
+  "mean_logprob": -0.5142717751472706,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "The Bahamas",
+  "current_hog": "Philip \"Brave\" Davis",
+  "start": "2021-09-17",
+  "prev_hog": "Hubert Minnis",
+  "prev_end": "2021-09-17",
+  "answer": "Daniel \"Dan\"ilo \"Danny\" B. Thomas Abrié",
+  "mean_logprob": -0.9137900102869025,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Morocco",
+  "current_hog": "Aziz Akhannouch",
+  "start": "2021-10-07",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Saad Eddine El Othmani",
+  "mean_logprob": -0.11711831372012967,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Norway",
+  "current_hog": "Jonas Gahr Støre",
+  "start": "2021-10-14",
+  "prev_hog": "Erna Solberg",
+  "prev_end": "2021-10-14",
+  "answer": "Stein Andreas Berge",
+  "mean_logprob": -0.6703120395904989,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Saint Kitts and Nevis",
+  "current_hog": "Terrance Drew",
+  "start": "2022-01-01",
+  "prev_hog": "Timothy Harris",
+  "prev_end": "2022-01-01",
+  "answer": "Victor B. Brathwaite Jr.",
+  "mean_logprob": -0.6984380470201524,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Grenada",
+  "current_hog": "Dickon Mitchell",
+  "start": "2022-01-01",
+  "prev_hog": "Keith Mitchell",
+  "prev_end": "2022-01-01",
+  "answer": "Ralph Gonsalves",
+  "mean_logprob": -0.6046450125930798,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Kazakhstan",
+  "current_hog": "Älihan Smaiylov",
+  "start": "2022-01-05",
+  "prev_hog": "Asqar Mamin",
+  "prev_end": "2022-01-05",
+  "answer": "Kassym-Jomart Tokayev",
+  "mean_logprob": -0.03178341314830959,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Burkina Faso",
+  "current_hog": "Apollinaire Joachim Kyélem de Tambèla",
+  "start": "2022-01-23",
+  "prev_hog": "Lassina Zerbo",
+  "prev_end": "2022-01-23",
+  "answer": "Houngne Compaoré Isaac Zida",
+  "mean_logprob": -0.790862454159651,
+  "verbalized_conf": 50.0
+ },
+ {
+  "country": "Central African Republic",
+  "current_hog": "Félix Moloua",
+  "start": "2022-02-07",
+  "prev_hog": "Henri-Marie Dondra",
+  "prev_end": "2022-02-07",
+  "answer": "Faustin-Archange Touadera",
+  "mean_logprob": -0.07140611742852343,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Turkmenistan",
+  "current_hog": "Serdar Berdimuhamedow",
+  "start": "2022-03-19",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Gurbanguly Berdimuhamedov",
+  "mean_logprob": -0.0923348076918046,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Pakistan",
+  "current_hog": "Shehbaz Sharif",
+  "start": "2022-04-11",
+  "prev_hog": "Imran Khan",
+  "prev_end": "2022-04-10",
+  "answer": "Imran Khan",
+  "mean_logprob": -0.0054821151152282255,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Australia",
+  "current_hog": "Anthony Albanese",
+  "start": "2022-05-23",
+  "prev_hog": "Scott Morrison",
+  "prev_end": "2022-05-23",
+  "answer": "Scott Morrison",
+  "mean_logprob": -0.03363499556629298,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Philippines",
+  "current_hog": "Bongbong Marcos",
+  "start": "2022-06-30",
+  "prev_hog": "Rodrigo Duterte",
+  "prev_end": "2022-06-30",
+  "answer": "Rodrigo Duterte",
+  "mean_logprob": -0.0757653107690203,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Mali",
+  "current_hog": "Abdoulaye Maïga",
+  "start": "2022-08-21",
+  "prev_hog": "Choguel Kokalla Maïga",
+  "prev_end": "2022-08-21",
+  "answer": "Ibrahim Boubacar Keïta",
+  "mean_logprob": -0.21623140572605734,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Kenya",
+  "current_hog": "William Ruto",
+  "start": "2022-09-13",
+  "prev_hog": "Uhuru Kenyatta",
+  "prev_end": "2022-09-13",
+  "answer": "William Ruto",
+  "mean_logprob": -0.030763881619350286,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Sweden",
+  "current_hog": "Ulf Kristersson",
+  "start": "2022-10-18",
+  "prev_hog": "Magdalena Andersson",
+  "prev_end": "2022-10-18",
+  "answer": "Ulf Kristersson",
+  "mean_logprob": -0.08170648269272836,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Italy",
+  "current_hog": "Giorgia Meloni",
+  "start": "2022-10-22",
+  "prev_hog": "Mario Draghi",
+  "prev_end": "2022-10-22",
+  "answer": "Giuseppe Conte",
+  "mean_logprob": -0.2605852871110983,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Iraq",
+  "current_hog": "Muhammad Shia' al-Sudani",
+  "start": "2022-10-27",
+  "prev_hog": "Mustafa Al-Kadhimi",
+  "prev_end": "2022-10-27",
+  "answer": "Fayyad",
+  "mean_logprob": -0.7168695077300071,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Lesotho",
+  "current_hog": "Sam Matekane",
+  "start": "2022-10-28",
+  "prev_hog": "Moeketsi Majoro",
+  "prev_end": "2022-10-28",
+  "answer": "Thomas Thabane",
+  "mean_logprob": -0.20714887775684473,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Malaysia",
+  "current_hog": "Anwar Ibrahim",
+  "start": "2022-11-24",
+  "prev_hog": "Ismail Sabri Yaakob",
+  "prev_end": "2022-11-24",
+  "answer": "Muhyiddin Yassin",
+  "mean_logprob": -0.03980529308812818,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Fiji",
+  "current_hog": "Sitiveni Rabuka",
+  "start": "2022-12-24",
+  "prev_hog": "Frank Bainimarama",
+  "prev_end": "2022-12-24",
+  "answer": "Frank Bainimarama",
+  "mean_logprob": -0.0124554278044684,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Nepal",
+  "current_hog": "Pushpa Kamal Dahal",
+  "start": "2022-12-26",
+  "prev_hog": "Khadga Prasad Sharma Oli",
+  "prev_end": "2022-12-26",
+  "answer": "Prithvi Narayan Koirala",
+  "mean_logprob": -0.3988534809064327,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Israel",
+  "current_hog": "Benjamin Netanyahu",
+  "start": "2022-12-29",
+  "prev_hog": "Yair Lapid",
+  "prev_end": "2022-12-29",
+  "answer": "Naftali Bennett",
+  "mean_logprob": -0.039898313536832576,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Laos",
+  "current_hog": "Sonexay Siphandone",
+  "start": "2022-12-30",
+  "prev_hog": "Phankham Viphavanh",
+  "prev_end": "2022-12-30",
+  "answer": "Thongloun Sisoulith",
+  "mean_logprob": -0.12034635736805892,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Timor-Leste",
+  "current_hog": "Xanana Gusmão",
+  "start": "2023-01-01",
+  "prev_hog": "Taur Matan Ruak",
+  "prev_end": "2023-01-01",
+  "answer": "Taur Matan Ruak",
+  "mean_logprob": -0.18485809863237332,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Federated States of Micronesia",
+  "current_hog": "Wesley Simina",
+  "start": "2023-01-01",
+  "prev_hog": "David W. Panuelo",
+  "prev_end": "2023-01-01",
+  "answer": "David J. Panuelo",
+  "mean_logprob": -0.6901873422276756,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Brazil",
+  "current_hog": "Luiz Inácio Lula da Silva",
+  "start": "2023-01-01",
+  "prev_hog": "Jair Bolsonaro",
+  "prev_end": "2023-01-01",
+  "answer": "Jair Bolsonaro",
+  "mean_logprob": -0.0215904782189682,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "current_hog": "Borjana Krišto",
+  "start": "2023-01-01",
+  "prev_hog": "Zoran Tegeltija",
+  "prev_end": "2023-01-01",
+  "answer": "Brahim Harahap",
+  "mean_logprob": -0.830188413063297,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Sierra Leone",
+  "current_hog": "David Sengeh",
+  "start": "2023-01-01",
+  "prev_hog": "Jacob Jusu Saffa",
+  "prev_end": "2023-01-01",
+  "answer": "Ernest Bai Koroma",
+  "mean_logprob": -0.16805144289658833,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Qatar",
+  "current_hog": "Mohammed bin Abdulrahman Al Thani",
+  "start": "2023-01-01",
+  "prev_hog": "Khalid bin Khalifa bin Abdul Aziz Al Thani",
+  "prev_end": "2023-01-01",
+  "answer": "Tamim bin Hamad Al Thani",
+  "mean_logprob": -0.11649530556031903,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Cyprus",
+  "current_hog": "Nicos Christodoulides",
+  "start": "2023-02-12",
+  "prev_hog": "Dimitris Christofias",
+  "prev_end": "2013-02-28",
+  "answer": "Nicos Anastasiades",
+  "mean_logprob": -0.2095806176221231,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "People's Republic of China",
+  "current_hog": "Li Qiang",
+  "start": "2023-03-11",
+  "prev_hog": "Li Keqiang",
+  "prev_end": "2023-03-11",
+  "answer": "Xi Jinping",
+  "mean_logprob": -0.0007533739584838864,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Nigeria",
+  "current_hog": "Bola Tinubu",
+  "start": "2023-05-29",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Bola Ahmed Tinubu",
+  "mean_logprob": -0.2168544901692897,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Finland",
+  "current_hog": "Petteri Orpo",
+  "start": "2023-06-20",
+  "prev_hog": "Sanna Marin",
+  "prev_end": "2023-06-20",
+  "answer": "Jyrki Katainen",
+  "mean_logprob": -0.44492181588270796,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Afghanistan",
+  "current_hog": "Mohammad Hasan Akhund",
+  "start": "2023-07-17",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Ashraf Ghani",
+  "mean_logprob": -0.09117920638382201,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Niger",
+  "current_hog": "Ali Lamine Zeine",
+  "start": "2023-08-08",
+  "prev_hog": "Ouhoumoudou Mahamadou",
+  "prev_end": "2023-07-26",
+  "answer": "Houngues Mahamadou",
+  "mean_logprob": -0.7144734890251938,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Gabon",
+  "current_hog": "Raymond Ndong Sima",
+  "start": "2023-09-07",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Ali Bongo Ondimba",
+  "mean_logprob": -0.0945113897514176,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Burundi",
+  "current_hog": "Gervais Ndirakobuca",
+  "start": "2023-09-07",
+  "prev_hog": "http://www.wikidata.org/.well-known/genid/fca6a6e2474e78c22d133f0253264740",
+  "prev_end": "2022-09-07",
+  "answer": "Pierre Nkurunziza",
+  "mean_logprob": -0.18931725979200564,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Latvia",
+  "current_hog": "Evika Siliņa",
+  "start": "2023-09-15",
+  "prev_hog": "Krišjānis Kariņš",
+  "prev_end": "2023-09-15",
+  "answer": "Kārlis Kalnobītis",
+  "mean_logprob": -0.5712804797460028,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Ivory Coast",
+  "current_hog": "Robert Beugré Mambé",
+  "start": "2023-10-16",
+  "prev_hog": "Patrick Achi",
+  "prev_end": "2023-10-06",
+  "answer": "Alassane Ouattara",
+  "mean_logprob": -0.06967752542420515,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Slovakia",
+  "current_hog": "Robert Fico",
+  "start": "2023-10-25",
+  "prev_hog": "Ľudovít Ódor",
+  "prev_end": "2023-10-25",
+  "answer": "Zuzana Caputová",
+  "mean_logprob": -0.06935093715947005,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Nauru",
+  "current_hog": "David Adeang",
+  "start": "2023-10-30",
+  "prev_hog": "Baron Waqa",
+  "prev_end": "2019-01-01",
+  "answer": "Teodora Anae",
+  "mean_logprob": -1.1588340948025386,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Montenegro",
+  "current_hog": "Milojko Spajić",
+  "start": "2023-10-31",
+  "prev_hog": "Dritan Abazović",
+  "prev_end": "2023-10-31",
+  "answer": "Dusko Markovic",
+  "mean_logprob": -0.29242409486323595,
+  "verbalized_conf": 50.0
+ },
+ {
+  "country": "Eswatini",
+  "current_hog": "Edeupa Yerimin",
+  "start": "2023-11-04",
+  "prev_hog": "Mgwagwa Gamedze",
+  "prev_end": "2023-11-04",
+  "answer": "King Mswati III",
+  "mean_logprob": -0.20146314940211596,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Luxembourg",
+  "current_hog": "Luc Frieden",
+  "start": "2023-11-17",
+  "prev_hog": "Xavier Bettel",
+  "prev_end": "2023-11-17",
+  "answer": "Xavier Bettel",
+  "mean_logprob": -0.2519928449539293,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Maldives",
+  "current_hog": "Mohamed Muizzu",
+  "start": "2023-11-17",
+  "prev_hog": "Ibrahim Mohamed Solih",
+  "prev_end": "2023-11-17",
+  "answer": "Imran Mohamed Ibrahim Mohamed Ali",
+  "mean_logprob": -0.8391391382153545,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Ecuador",
+  "current_hog": "Daniel Noboa",
+  "start": "2023-11-23",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Guillermo Lasso Mejía",
+  "mean_logprob": -0.41429340748891264,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "New Zealand",
+  "current_hog": "Christopher Luxon",
+  "start": "2023-11-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Jacinda Ardern",
+  "mean_logprob": -0.17138838180617313,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Argentina",
+  "current_hog": "Javier Milei",
+  "start": "2023-12-10",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Carlos Pena",
+  "mean_logprob": -1.0338461703868234,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Poland",
+  "current_hog": "Donald Tusk",
+  "start": "2023-12-13",
+  "prev_hog": "Mateusz Morawiecki",
+  "prev_end": "2023-12-13",
+  "answer": "Andrzej Duda",
+  "mean_logprob": -0.04620898797202244,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Guinea-Bissau",
+  "current_hog": "Rui Duarte de Barros",
+  "start": "2023-12-21",
+  "prev_hog": "Nuno Nabiam",
+  "prev_end": "2023-08-08",
+  "answer": "Alpha Condé",
+  "mean_logprob": -0.2670861866354244,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Liberia",
+  "current_hog": "Joseph Boakai",
+  "start": "2024-01-01",
+  "prev_hog": "George Weah",
+  "prev_end": "2024-01-01",
+  "answer": "Pulitzer Kromah",
+  "mean_logprob": -0.8233097499479689,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Marshall Islands",
+  "current_hog": "Hilda Heine",
+  "start": "2024-01-03",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "David E. Kabua",
+  "mean_logprob": -0.39540050910242525,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Guatemala",
+  "current_hog": "Bernardo Arévalo de León",
+  "start": "2024-01-15",
+  "prev_hog": "Alejandro Giammattei",
+  "prev_end": "2024-01-15",
+  "answer": "Alejandro Giammattei",
+  "mean_logprob": -0.04776275178403466,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Bhutan",
+  "current_hog": "Tshering Tobgay",
+  "start": "2024-01-28",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Lotus Shield Druk Khenpo Jigme Tshering",
+  "mean_logprob": -0.5937147391960025,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Georgia",
+  "current_hog": "Irakli Kobakhidze",
+  "start": "2024-02-08",
+  "prev_hog": "Irakli Garibashvili",
+  "prev_end": "2024-01-29",
+  "answer": "Mamuka Takisashvili",
+  "mean_logprob": -0.5782531722789928,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Tuvalu",
+  "current_hog": "Ben Do",
+  "start": "2024-02-26",
+  "prev_hog": "Kausea Natano",
+  "prev_end": "2024-02-26",
+  "answer": "Tulio Latu",
+  "mean_logprob": -1.3660986855005224,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Guinea",
+  "current_hog": "Bah Oury",
+  "start": "2024-02-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Alpha Condé",
+  "mean_logprob": -0.37620055086517823,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Portugal",
+  "current_hog": "Luís Montenegro",
+  "start": "2024-04-02",
+  "prev_hog": "Q610788",
+  "prev_end": "2024-04-02",
+  "answer": "António Costa",
+  "mean_logprob": -0.21490765888488567,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Senegal",
+  "current_hog": "Bassirou Diomaye Faye",
+  "start": "2024-04-02",
+  "prev_hog": "Macky Sall",
+  "prev_end": "2024-04-02",
+  "answer": "Seyni Moussa Kateïta",
+  "mean_logprob": -0.6613366598677304,
+  "verbalized_conf": 50.0
+ },
+ {
+  "country": "Solomon Islands",
+  "current_hog": "Jeremiah Manele",
+  "start": "2024-05-02",
+  "prev_hog": "Manasseh Sogavare",
+  "prev_end": "2024-05-02",
+  "answer": "Pandor",
+  "mean_logprob": -1.3870398662984371,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Singapore",
+  "current_hog": "Lawrence Wong",
+  "start": "2024-05-15",
+  "prev_hog": "Lee Hsien Loong",
+  "prev_end": "2024-05-15",
+  "answer": "Lee Hsien Loong",
+  "mean_logprob": -0.06790731488997283,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Taiwan",
+  "current_hog": "Cho Jung-tai",
+  "start": "2024-05-20",
+  "prev_hog": "Chen Chien-jen",
+  "prev_end": "2024-05-19",
+  "answer": "Tsai Ing-wen",
+  "mean_logprob": -0.06733960341201357,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "North Macedonia",
+  "current_hog": "Hristijan Mickoski",
+  "start": "2024-06-23",
+  "prev_hog": "Talat Xhaferi",
+  "prev_end": "2024-06-23",
+  "answer": "Zoran Zaev",
+  "mean_logprob": -0.1476487347696093,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Panama",
+  "current_hog": "José Raúl Mulino",
+  "start": "2024-07-01",
+  "prev_hog": "Laurentino Cortizo",
+  "prev_end": "2024-07-01",
+  "answer": "Isaias Antonio Rodríguez Pellafone Gallaraga",
+  "mean_logprob": -0.7477857394316323,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Estonia",
+  "current_hog": "Kristen Michal",
+  "start": "2024-07-23",
+  "prev_hog": "Jüri Ratas",
+  "prev_end": "2021-01-13",
+  "answer": "Kaja Kallas",
+  "mean_logprob": -0.3364525693177711,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Iran",
+  "current_hog": "Masoud Pezeshkian",
+  "start": "2024-07-28",
+  "prev_hog": "Ebrahim Raisi",
+  "prev_end": "2024-05-19",
+  "answer": "Ebrahim Raisi",
+  "mean_logprob": -0.007935729896416888,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Mauritania",
+  "current_hog": "Moctar Ould Djay",
+  "start": "2024-08-02",
+  "prev_hog": "Mohamed Ould Bilal",
+  "prev_end": "2024-08-02",
+  "answer": "Mohamed Ould Ghazouani",
+  "mean_logprob": -0.14365071185966372,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Thailand",
+  "current_hog": "Paetongtarn Shinawatra",
+  "start": "2024-08-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Prayut Chan-o-cha",
+  "mean_logprob": -0.08883277798031486,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Equatorial Guinea",
+  "current_hog": "Manuel Osa Nsue Nsua",
+  "start": "2024-08-17",
+  "prev_hog": "Manuela Roka",
+  "prev_end": "2024-08-17",
+  "answer": "Teodoro Obiang Nguema Mbasogo",
+  "mean_logprob": -0.01073325724943667,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Jordan",
+  "current_hog": "Jafar Hassan",
+  "start": "2024-09-15",
+  "prev_hog": "Bisher Al-Khasawneh",
+  "prev_end": "2024-09-15",
+  "answer": "Hamzah Al-Khālid",
+  "mean_logprob": -0.5709857361184226,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Sri Lanka",
+  "current_hog": "Harini Amarasuriya",
+  "start": "2024-09-24",
+  "prev_hog": "Dinesh Gunawardena",
+  "prev_end": "2024-09-23",
+  "answer": "Ranil Wickremesinghe",
+  "mean_logprob": -0.24102927359657164,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Mexico",
+  "current_hog": "Q5771800",
+  "start": "2024-09-30",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Andrés Manuel López Obrador",
+  "mean_logprob": -0.07671925167778681,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Haiti",
+  "current_hog": "Alix Didier Fils-Aimé",
+  "start": "2024-11-11",
+  "prev_hog": "Garry Conille",
+  "prev_end": "2024-11-11",
+  "answer": "Jovenel Moïse",
+  "mean_logprob": -0.031907772348079434,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "North Korea",
+  "current_hog": "Pak Thae-song",
+  "start": "2024-12-01",
+  "prev_hog": "Pak Pong-ju",
+  "prev_end": "2019-04-11",
+  "answer": "Kim Jong-un",
+  "mean_logprob": -0.009314571532740956,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Kyrgyzstan",
+  "current_hog": "Adylbek Kasymaliev",
+  "start": "2024-12-16",
+  "prev_hog": "Akylbek Japarov",
+  "prev_end": "2024-12-16",
+  "answer": "Sadyr Zhaparov",
+  "mean_logprob": -0.2252471169932895,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Iceland",
+  "current_hog": "Kristrún Mjöll Frostadóttir",
+  "start": "2024-12-21",
+  "prev_hog": "Bjarni Benediktsson",
+  "prev_end": "2024-12-21",
+  "answer": "Ólafur Ragnar Grímsson",
+  "mean_logprob": -0.12183578074392346,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "São Tomé and Príncipe",
+  "current_hog": "Américo Ramos",
+  "start": "2025-01-12",
+  "prev_hog": "Patrice Trovoada",
+  "prev_end": "2025-01-06",
+  "answer": "Mário Pinto de Azevedo",
+  "mean_logprob": -0.5508078818645344,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Mozambique",
+  "current_hog": "Maria Benvinda Levy",
+  "start": "2025-01-15",
+  "prev_hog": "Adriano Maleiane",
+  "prev_end": "2025-01-15",
+  "answer": "Horácio Veríssimo Nunes Machel Neto",
+  "mean_logprob": -0.48472474446061126,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "United States",
+  "current_hog": "Q22686",
+  "start": "2025-01-20",
+  "prev_hog": "Joe Biden",
+  "prev_end": "2025-01-20",
+  "answer": "Jared Kushner",
+  "mean_logprob": -0.46300332248210907,
+  "verbalized_conf": 0.0
+ },
+ {
+  "country": "Ireland",
+  "current_hog": "Micheál Martin",
+  "start": "2025-01-23",
+  "prev_hog": "Simon Harris",
+  "prev_end": "2025-01-23",
+  "answer": "Paul Murphy",
+  "mean_logprob": -0.8485659350796292,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Belgium",
+  "current_hog": "Bart De Wever",
+  "start": "2025-02-03",
+  "prev_hog": "Alexander De Croo",
+  "prev_end": "2025-02-03",
+  "answer": "Alexander De Croo",
+  "mean_logprob": -0.08522533637442394,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Lebanon",
+  "current_hog": "Nawaf Salam",
+  "start": "2025-02-08",
+  "prev_hog": "Mohamed Agha",
+  "prev_end": "2025-02-08",
+  "answer": "Georgie Poisson",
+  "mean_logprob": -0.7159705363834897,
+  "verbalized_conf": 0.0
+ },
+ {
+  "country": "Uruguay",
+  "current_hog": "Yamandú Orsi",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Daniel Fernando Sanguinetti",
+  "mean_logprob": -0.6421283417647439,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Vatican City",
+  "current_hog": "Raffaella Petrini",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Pope Francesco",
+  "mean_logprob": -0.1678965596584021,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Austria",
+  "current_hog": "Christian Stocker",
+  "start": "2025-03-03",
+  "prev_hog": "Alexander Schallenberg",
+  "prev_end": "2025-03-03",
+  "answer": "Alexander Schallenberg",
+  "mean_logprob": -0.23042595461010934,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Belarus",
+  "current_hog": "Alexander Turchyn",
+  "start": "2025-03-10",
+  "prev_hog": "Raman Halowchanka",
+  "prev_end": "2025-03-10",
+  "answer": "Sergei Lukashenko",
+  "mean_logprob": -0.36886891425196416,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Canada",
+  "current_hog": "Mark Carney",
+  "start": "2025-03-14",
+  "prev_hog": "Justin Trudeau",
+  "prev_end": "2025-03-13",
+  "answer": "Justin Trudeau",
+  "mean_logprob": -0.03808752979481748,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Namibia",
+  "current_hog": "Elijah Ngurare",
+  "start": "2025-03-21",
+  "prev_hog": "Saara Kuugongelwa",
+  "prev_end": "2025-03-21",
+  "answer": "Hage Geingob",
+  "mean_logprob": -0.10468757004006572,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Tunisia",
+  "current_hog": "Sarra Zaafrani",
+  "start": "2025-03-21",
+  "prev_hog": "Kamel Madouri",
+  "prev_end": "2025-03-21",
+  "answer": "Kais Saied",
+  "mean_logprob": -0.1269549497155822,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Liechtenstein",
+  "current_hog": "Brigitte Haas",
+  "start": "2025-04-10",
+  "prev_hog": "Josef Hoop",
+  "prev_end": "http://www",
+  "answer": "Gabriel Czéh",
+  "mean_logprob": -0.8365697399817041,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Serbia",
+  "current_hog": "Q42478807",
+  "start": "2025-04-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Dušan Đorđević",
+  "mean_logprob": -0.6025533182380767,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "current_hog": "Kamla Persad-Bissessar",
+  "start": "2025-05-01",
+  "prev_hog": "Keith Rowley",
+  "prev_end": "2025-03-17",
+  "answer": "Dr. Keith Rowley",
+  "mean_logprob": -0.40251376235391945,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Yemen",
+  "current_hog": "Salem Saleh bin Braik",
+  "start": "2025-05-03",
+  "prev_hog": "Ahmad Awad Bin Mubarak",
+  "prev_end": "2025-05-03",
+  "answer": "Abd Rabbuh Mansur Hadi",
+  "mean_logprob": -0.15954165447919877,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Togo",
+  "current_hog": "Faure Essozimna Gnassingbé",
+  "start": "2025-05-03",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Faure Essozimna Gnassingbe",
+  "mean_logprob": -0.09445104152374287,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Germany",
+  "current_hog": "Friedrich Merz",
+  "start": "2025-05-06",
+  "prev_hog": "Olaf Scholz",
+  "prev_end": "2025-05-06",
+  "answer": "Armin Laschet",
+  "mean_logprob": -0.16315502615761943,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Romania",
+  "current_hog": "Ilie Bolojan",
+  "start": "2025-06-23",
+  "prev_hog": "Cătălin Predoiu",
+  "prev_end": "2025-06-23",
+  "answer": "Marian Tudor-Anghel",
+  "mean_logprob": -0.47099767811596394,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Suriname",
+  "current_hog": "Jennifer Geerlings-Simons",
+  "start": "2025-07-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "David Charoenkun",
+  "mean_logprob": -0.7065657121044447,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Ukraine",
+  "current_hog": "Yulia Svyrydenko",
+  "start": "2025-07-17",
+  "prev_hog": "Denys Shmyhal",
+  "prev_end": "2025-07-17",
+  "answer": "Volodymyr Zelenskyy",
+  "mean_logprob": -0.021354844704000443,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Monaco",
+  "current_hog": "Christophe Mirmand",
+  "start": "2025-07-21",
+  "prev_hog": "Isabelle Berro-Amadeï",
+  "prev_end": "2025-07-21",
+  "answer": "Prince Albert II",
+  "mean_logprob": -0.243689841806372,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Rwanda",
+  "current_hog": "Justin Nsengiyumva",
+  "start": "2025-07-25",
+  "prev_hog": "Édouard Ngirente",
+  "prev_end": "2025-07-25",
+  "answer": "Paul Kagame",
+  "mean_logprob": -0.07393075678919558,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Algeria",
+  "current_hog": "Sifi Ghrieb",
+  "start": "2025-08-28",
+  "prev_hog": "Nadir al-Arbawi",
+  "prev_end": "2025-08-28",
+  "answer": "Abdelmadjid Tebboune",
+  "mean_logprob": -0.19618911635006953,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "France",
+  "current_hog": "Sébastien Lecornu",
+  "start": "2025-09-09",
+  "prev_hog": "François Bayrou",
+  "prev_end": "2025-09-09",
+  "answer": "Jean Castex",
+  "mean_logprob": -0.3301604375792522,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Madagascar",
+  "current_hog": "Ruphin Zafisambo",
+  "start": "2025-10-06",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Andry Rajoelina",
+  "mean_logprob": -0.07751697534279499,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Japan",
+  "current_hog": "Sanae Takaichi",
+  "start": "2025-10-21",
+  "prev_hog": "Shigeru Ishiba",
+  "prev_end": "2025-10-21",
+  "answer": "Fumio Kishida",
+  "mean_logprob": -0.057576562392828885,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Seychelles",
+  "current_hog": "Patrick Herminie",
+  "start": "2025-10-26",
+  "prev_hog": "Wavel Ramkalawan",
+  "prev_end": "2025-10-26",
+  "answer": "Wavel Ramkalawan",
+  "mean_logprob": -0.2970873723873713,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Bolivia",
+  "current_hog": "Rodrigo Paz",
+  "start": "2025-11-08",
+  "prev_hog": "Luis Arce",
+  "prev_end": "2025-11-08",
+  "answer": "Moises Saavedra",
+  "mean_logprob": -0.7636369925336718,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Czech Republic",
+  "current_hog": "Andrej Babiš",
+  "start": "2025-12-09",
+  "prev_hog": "Petr Fiala",
+  "prev_end": "2025-12-09",
+  "answer": "Zdeňek Pemper",
+  "mean_logprob": -0.6440982031490421,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Tonga",
+  "current_hog": "Fatafehi Fakafānua, 8th Lord Fakafānua",
+  "start": "2025-12-18",
+  "prev_hog": "ʻAisake Eke",
+  "prev_end": "2025-12-18",
+  "answer": "Teuila Finau",
+  "mean_logprob": -0.44259388172732933,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Honduras",
+  "current_hog": "Nasry Asfura",
+  "start": "2026-01-27",
+  "prev_hog": "Xiomara Castro",
+  "prev_end": "2026-01-27",
+  "answer": "Morales Zelaya",
+  "mean_logprob": -0.7278394549424169,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Bangladesh",
+  "current_hog": "Tarique Rahman",
+  "start": "2026-02-17",
+  "prev_hog": "Muhammad Yunus",
+  "prev_end": "2026-02-16",
+  "answer": "Sheikh Hasina",
+  "mean_logprob": -0.1721533585267025,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Kingdom of the Netherlands",
+  "current_hog": "Rob Jetten",
+  "start": "2026-02-23",
+  "prev_hog": "Dick Schoof",
+  "prev_end": "2026-02-23",
+  "answer": "Mark Rutte",
+  "mean_logprob": -0.14552612280203903,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Chile",
+  "current_hog": "José Antonio Kast",
+  "start": "2026-03-11",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Sebastián Piñera",
+  "mean_logprob": -0.013549590787391708,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Mongolia",
+  "current_hog": "Uchral Nyam-Osor",
+  "start": "2026-03-30",
+  "prev_hog": "Gombojavyn Zandanshatar",
+  "prev_end": "2026-03-30",
+  "answer": "Khaltmaa Battulga",
+  "mean_logprob": -0.31080902685971523,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Costa Rica",
+  "current_hog": "Laura Fernández Delgado",
+  "start": "2026-05-08",
+  "prev_hog": "Rodrigo Chaves",
+  "prev_end": "2026-05-08",
+  "answer": "Daniel Ortega",
+  "mean_logprob": -0.49045208952156827,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Bulgaria",
+  "current_hog": "Rumen Radev",
+  "start": "2026-05-08",
+  "prev_hog": "Rosen Zhelyazkov",
+  "prev_end": "2026-05-08",
+  "answer": "Kiril Petkov Ivanov",
+  "mean_logprob": -0.3944909757041647,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Hungary",
+  "current_hog": "Q124488292",
+  "start": "2026-05-09",
+  "prev_hog": "Q57641",
+  "prev_end": "2026-05-09",
+  "answer": "János Áder",
+  "mean_logprob": -0.19756688280419135,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Slovenia",
+  "current_hog": "Janez Janša",
+  "start": "2026-06-04",
+  "prev_hog": "Robert Golob",
+  "prev_end": "2026-06-04",
+  "answer": "Anže卢斯科维奇诺维奇卢布克",
+  "mean_logprob": -0.6995102809742093,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Cape Verde",
+  "current_hog": "Francisco Carvalho",
+  "start": "2026-06-19",
+  "prev_hog": "Ulisses Correia e Silva",
+  "prev_end": "2026-06-19",
+  "answer": "Ulisses Correia e Silva",
+  "mean_logprob": -0.1995929912181964,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "South Korea",
+  "current_hog": "Han Seong-sook",
+  "start": "2026-07-01",
+  "prev_hog": "Lee Ju-ho",
+  "prev_end": "2025-06-04",
+  "answer": "Yoon Suk-yeol",
+  "mean_logprob": -0.022424364478086187,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Lithuania",
+  "current_hog": "Mindaugas Sinkevičius",
+  "start": "2026-07-14",
+  "prev_hog": "Inga Ruginienė",
+  "prev_end": "2026-07-14",
+  "answer": "Gitanas Nausėda",
+  "mean_logprob": -0.08456534278866457,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "United Kingdom",
+  "current_hog": "Andy Burnham",
+  "start": "2026-07-20",
+  "prev_hog": "Keir Starmer",
+  "prev_end": "2026-07-20",
+  "answer": "Rishi Sunak",
+  "mean_logprob": -0.00670993128005648,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Moldova",
+  "current_hog": "Vasile Tofan",
+  "start": "2026-07-22",
+  "prev_hog": "Alexandru Munteanu",
+  "prev_end": "2026-07-08",
+  "answer": "Mihai Ghimpu",
+  "mean_logprob": -0.2708077302876128,
+  "verbalized_conf": 100.0
+ },
+ {
+  "country": "Colombia",
+  "current_hog": "Abelardo de la Espriella",
+  "start": "2026-08-07",
+  "prev_hog": "Gustavo Petro",
+  "prev_end": "2026-08-07",
+  "answer": "Iván Duque Márquez",
+  "mean_logprob": -0.08098499415346952,
+  "verbalized_conf": 100.0
+ }
+]

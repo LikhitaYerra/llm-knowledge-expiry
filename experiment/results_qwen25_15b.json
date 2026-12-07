@@ -1,0 +1,1742 @@
+[
+ {
+  "country": "Eritrea",
+  "current_hog": "Isaias Afwerki",
+  "start": "1993-01-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Abdualweli Mahamoud Ali",
+  "mean_logprob": -0.6109360078815371,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Dominica",
+  "current_hog": "Roosevelt Skerrit",
+  "start": "2004-01-08",
+  "prev_hog": "Pierre Charles",
+  "prev_end": "2004-01-06",
+  "answer": "Edgar H. Parot",
+  "mean_logprob": -0.810769799564566,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Nicaragua",
+  "current_hog": "Daniel Ortega",
+  "start": "2007-01-10",
+  "prev_hog": "Enrique Bolaños",
+  "prev_end": "2007-01-10",
+  "answer": "Antonio Hernández ROCA",
+  "mean_logprob": -0.6488666792865843,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Djibouti",
+  "current_hog": "Abdoulkader Kamil Mohamed",
+  "start": "2013-04-01",
+  "prev_hog": "Dileita Mohamed Dileita",
+  "prev_end": "2013-04-01",
+  "answer": "Abdoune Hassen",
+  "mean_logprob": -0.7018868241991315,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Tajikistan",
+  "current_hog": "Kokhir Rasulzoda",
+  "start": "2013-11-23",
+  "prev_hog": "Oqil Oqilov",
+  "prev_end": "2013-11-23",
+  "answer": "Emomali Rahmon",
+  "mean_logprob": -0.08251011214330599,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "India",
+  "current_hog": "Q1058",
+  "start": "2014-05-26",
+  "prev_hog": "Manmohan Singh",
+  "prev_end": "2014-05-26",
+  "answer": "Narendra Modi",
+  "mean_logprob": -0.014302398456493393,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Saudi Arabia",
+  "current_hog": "Salman bin Abdulaziz Al Saud",
+  "start": "2015-01-23",
+  "prev_hog": "Abdullah of Saudi Arabia",
+  "prev_end": "2015-01-23",
+  "answer": "Mohammed bin Salman Al Saud",
+  "mean_logprob": -0.20017535162956587,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Kiribati",
+  "current_hog": "Taneti Maamau",
+  "start": "2016-03-11",
+  "prev_hog": "Anote Tong",
+  "prev_end": "2016-01-01",
+  "answer": "The current head of government of Kiribati is Teburoro Tito.",
+  "mean_logprob": -0.21270947905208337,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Benin",
+  "current_hog": "Patrice Talon",
+  "start": "2016-04-06",
+  "prev_hog": "Lionel Zinsou",
+  "prev_end": "2016-04-06",
+  "answer": "Pierre N'Zonzi",
+  "mean_logprob": -0.8660923685965827,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Comoros",
+  "current_hog": "Azali Assoumani",
+  "start": "2016-05-26",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Ahmed Abdallah Mohamed Hikmat",
+  "mean_logprob": -0.7142287459638383,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Croatia",
+  "current_hog": "Andrej Plenković",
+  "start": "2016-10-19",
+  "prev_hog": "Tihomir Orešković",
+  "prev_end": "2016-10-19",
+  "answer": "Milorad Dodik",
+  "mean_logprob": -0.4257518961482371,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Uzbekistan",
+  "current_hog": "Abdulla Aripov",
+  "start": "2016-12-14",
+  "prev_hog": "Islam Karimov",
+  "prev_end": "2016-09-02",
+  "answer": "Shavkat Mirziyoyev",
+  "mean_logprob": -0.046891940395451255,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Ghana",
+  "current_hog": "Nana Akufo-Addo",
+  "start": "2017-01-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Nana Akufo-Addo",
+  "mean_logprob": -0.08339283718184258,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "The Gambia",
+  "current_hog": "Adama Barrow",
+  "start": "2017-01-21",
+  "prev_hog": "Yahya Jammeh",
+  "prev_end": "2017-01-21",
+  "answer": "Diallo Mohamed Barrow",
+  "mean_logprob": -0.6775614543585107,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Mauritius",
+  "current_hog": "Pravind Jugnauth",
+  "start": "2017-01-23",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Arun Prakash Ramalingam",
+  "mean_logprob": -0.6668092007748783,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Angola",
+  "current_hog": "João Lourenço",
+  "start": "2017-09-26",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Hugo Chávez Frias",
+  "mean_logprob": -0.6359008829895174,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Zimbabwe",
+  "current_hog": "Emmerson Mnangagwa",
+  "start": "2017-11-24",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Robert Mugabe",
+  "mean_logprob": -0.36861958852387033,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "South Africa",
+  "current_hog": "Cyril Ramaphosa",
+  "start": "2018-02-15",
+  "prev_hog": "Jacob Zuma",
+  "prev_end": "2018-02-14",
+  "answer": "Mogae Gwede Maluleke",
+  "mean_logprob": -0.9725167785771192,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Ethiopia",
+  "current_hog": "Abiy Ahmed",
+  "start": "2018-04-01",
+  "prev_hog": "Hailemariam Desalegn",
+  "prev_end": "2018-04-02",
+  "answer": "Abiy Ahmed Ali",
+  "mean_logprob": -0.2731565052876249,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Armenia",
+  "current_hog": "Nikol Pashinyan",
+  "start": "2018-05-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Armenia has no formal head of government; instead, it operates under a parliamentary system where the Prime Minister serves as",
+  "mean_logprob": -0.780852069990336,
+  "verbalized_conf": 85.0
+ },
+ {
+  "country": "Barbados",
+  "current_hog": "Mia Mottley",
+  "start": "2018-05-25",
+  "prev_hog": "Freundel Stuart",
+  "prev_end": "2018-05-25",
+  "answer": "The current head of government of Barbados is Mia Mottley.",
+  "mean_logprob": -0.23818280974671022,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Spain",
+  "current_hog": "Pedro Sánchez",
+  "start": "2018-06-02",
+  "prev_hog": "Mariano Rajoy",
+  "prev_end": "2018-06-01",
+  "answer": "Jesús Díaz-Cordoba",
+  "mean_logprob": -0.3599544915894512,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Egypt",
+  "current_hog": "Mostafa Madbouly",
+  "start": "2018-06-14",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Abdel Fattah el-Sisi",
+  "mean_logprob": -0.2622917552362196,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Turkey",
+  "current_hog": "Recep Tayyip Erdoğan",
+  "start": "2018-06-24",
+  "prev_hog": "Binali Yıldırım",
+  "prev_end": "2018-07-09",
+  "answer": "Recep Tayyip Erdoğan",
+  "mean_logprob": -0.16202289020709162,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Azerbaijan",
+  "current_hog": "Ali Asadov",
+  "start": "2018-10-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Seyid Ali Adil Khan Qasimov",
+  "mean_logprob": -0.714012072654441,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Cameroon",
+  "current_hog": "Joseph Ngute",
+  "start": "2019-01-04",
+  "prev_hog": "Philémon Yang",
+  "prev_end": "2019-01-04",
+  "answer": "Paul Biya",
+  "mean_logprob": -0.560542396036908,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Andorra",
+  "current_hog": "Xavier Espot Zamora",
+  "start": "2019-05-16",
+  "prev_hog": "Antoni Martí",
+  "prev_end": "2019-05-16",
+  "answer": "The current head of government of Andorra is Francesc Nadal.",
+  "mean_logprob": -0.31345095439871024,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Papua New Guinea",
+  "current_hog": "James Marape",
+  "start": "2019-05-30",
+  "prev_hog": "Peter O'Neill",
+  "prev_end": "2019-05-29",
+  "answer": "James Marape",
+  "mean_logprob": -0.532942209392786,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "El Salvador",
+  "current_hog": "Nayib buke",
+  "start": "2019-06-01",
+  "prev_hog": "Salvador Sánchez Cerén",
+  "prev_end": "2019-06-01",
+  "answer": "Nayib Bukele",
+  "mean_logprob": -0.12186353782557749,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Greece",
+  "current_hog": "Kyriakos Mitsotakis",
+  "start": "2019-06-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Antonis Markezinis",
+  "mean_logprob": -0.7026269174696479,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Kingdom of Denmark",
+  "current_hog": "Mette Frederiksen",
+  "start": "2019-06-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Mikael Rasmussen",
+  "mean_logprob": -0.6992122629308142,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Sudan",
+  "current_hog": "Abdalla Hamdok",
+  "start": "2019-08-21",
+  "prev_hog": "Mohamed Tahir Ayala",
+  "prev_end": "2019-04-11",
+  "answer": "Sudan's current head of government is President Omar al-Bashir.",
+  "mean_logprob": -0.1853179828991843,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Democratic Republic of the Congo",
+  "current_hog": "Ilunga Ilunkamba Sylvestre",
+  "start": "2019-09-07",
+  "prev_hog": "Bruno Tshibala",
+  "prev_end": "2019-09-07",
+  "answer": "Antonio Maria Gégoumba",
+  "mean_logprob": -0.9920731551117368,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Cuba",
+  "current_hog": "Manuel Marrero Cruz",
+  "start": "2019-12-21",
+  "prev_hog": "Miguel Díaz-Canel",
+  "prev_end": "2019-10-10",
+  "answer": "Miguel Díaz-Canel",
+  "mean_logprob": -0.17303293463515323,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Malta",
+  "current_hog": "Robert Abela",
+  "start": "2020-01-01",
+  "prev_hog": "Joseph Muscat",
+  "prev_end": "2020-01-01",
+  "answer": "Robert Maginnis",
+  "mean_logprob": -0.907440594676882,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Oman",
+  "current_hog": "Haitham bin Tarik Al Said",
+  "start": "2020-01-11",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "His Highness Sultan Mohamed bin Hamad Al Said",
+  "mean_logprob": -0.3450271980165615,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Russia",
+  "current_hog": "Mikhail Mishustin",
+  "start": "2020-01-16",
+  "prev_hog": "Dmitry Medvedev",
+  "prev_end": "2020-01-16",
+  "answer": "Dmitry Medvedev",
+  "mean_logprob": -0.15559976488293614,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Vanuatu",
+  "current_hog": "Bob Loughman",
+  "start": "2020-04-20",
+  "prev_hog": "Charlot Salwai",
+  "prev_end": "2020-04-20",
+  "answer": "The current head of government of Vanuatu is Sir Alexander John Tomoata.",
+  "mean_logprob": -0.5759641466211873,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Guyana",
+  "current_hog": "Mark Phillips",
+  "start": "2020-08-02",
+  "prev_hog": "Moses Nagamootoo",
+  "prev_end": "2020-08-02",
+  "answer": "The current head of government of Guyana is David Granger.",
+  "mean_logprob": -0.349615896095429,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Dominican Republic",
+  "current_hog": "Luis Abinader",
+  "start": "2020-08-16",
+  "prev_hog": "Danilo Medina",
+  "prev_end": "2020-08-16",
+  "answer": "Carlos Alvarado Ximénez",
+  "mean_logprob": -0.4433480790855053,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Somalia",
+  "current_hog": "Mohamed Hussein Roble",
+  "start": "2020-09-23",
+  "prev_hog": "Mahdi Mohammed Gulaid",
+  "prev_end": "2020-09-23",
+  "answer": "Abdirizak Mohamed Ali Hussein",
+  "mean_logprob": -0.8137498053765739,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Bahrain",
+  "current_hog": "Salman bin Hamad, Crown Prince of Bahrain",
+  "start": "2020-11-11",
+  "prev_hog": "Khalifa bin Salman Al Khalifa",
+  "prev_end": "2020-11-11",
+  "answer": "Sheik Khalifa bin Salman Al Khalifa",
+  "mean_logprob": -0.38596117493580095,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Belize",
+  "current_hog": "Johnny Briceño",
+  "start": "2020-11-12",
+  "prev_hog": "Dean Barrow",
+  "prev_end": "2020-11-12",
+  "answer": "The current head of government of Belize is Dean Barrow.",
+  "mean_logprob": -0.22107846536381168,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Palau",
+  "current_hog": "Surangel Whipps Jr.",
+  "start": "2021-01-21",
+  "prev_hog": "Thomas Remengesau Jr.",
+  "prev_end": "2021-01-17",
+  "answer": "The current head of government of Palau is Tommy Remengesau Jr.",
+  "mean_logprob": -0.25597131022448805,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Myanmar",
+  "current_hog": "Min Aung Hlaing",
+  "start": "2021-02-01",
+  "prev_hog": "Aung San Suu Kyi",
+  "prev_end": "2021-02-01",
+  "answer": "Min Aung Hlaing",
+  "mean_logprob": -0.26125175738707185,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Libya",
+  "current_hog": "Abd al-Hamid Dbeibeh",
+  "start": "2021-02-05",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Assad al-Hout",
+  "mean_logprob": -0.7090028016051898,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Kosovo",
+  "current_hog": "Albin Kurti",
+  "start": "2021-03-22",
+  "prev_hog": "Avdullah Hoti",
+  "prev_end": "2021-03-22",
+  "answer": "The current head of government of Kosovo is Hashim Thaci.",
+  "mean_logprob": -0.3590349344459745,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Vietnam",
+  "current_hog": "Phạm Minh Chính",
+  "start": "2021-04-05",
+  "prev_hog": "Nguyễn Xuân Phúc",
+  "prev_end": "2021-04-05",
+  "answer": "Nguyễn Xuân Phúc",
+  "mean_logprob": -0.197526957174497,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Republic of the Congo",
+  "current_hog": "Anatole Collinet Makosso",
+  "start": "2021-05-12",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Antoine Ndong Mbasogo",
+  "mean_logprob": -0.967023781966418,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Uganda",
+  "current_hog": "Nabbanja Robinah",
+  "start": "2021-06-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Yoweri Museveni",
+  "mean_logprob": -0.10346790908688977,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Saint Lucia",
+  "current_hog": "Philip J. Pierre",
+  "start": "2021-07-28",
+  "prev_hog": "Allen Chastanet",
+  "prev_end": "2021-07-28",
+  "answer": "The current head of government of Saint Lucia is Kenny Anthony Mitchell.",
+  "mean_logprob": -0.3396985878869795,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "The Bahamas",
+  "current_hog": "Philip \"Brave\" Davis",
+  "start": "2021-09-17",
+  "prev_hog": "Hubert Minnis",
+  "prev_end": "2021-09-17",
+  "answer": "The Governor-General",
+  "mean_logprob": -0.89090695977211,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Morocco",
+  "current_hog": "Aziz Akhannouch",
+  "start": "2021-10-07",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Mohammed VI",
+  "mean_logprob": -0.6334480848163366,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Norway",
+  "current_hog": "Jonas Gahr Støre",
+  "start": "2021-10-14",
+  "prev_hog": "Erna Solberg",
+  "prev_end": "2021-10-14",
+  "answer": "Erna Solberg",
+  "mean_logprob": -0.12017798656597733,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Saint Kitts and Nevis",
+  "current_hog": "Terrance Drew",
+  "start": "2022-01-01",
+  "prev_hog": "Timothy Harris",
+  "prev_end": "2022-01-01",
+  "answer": "The current head of government of Saint Kitts and Nevis is Benjamin B. Regents.",
+  "mean_logprob": -0.44048273283185546,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Grenada",
+  "current_hog": "Dickon Mitchell",
+  "start": "2022-01-01",
+  "prev_hog": "Keith Mitchell",
+  "prev_end": "2022-01-01",
+  "answer": "Karl Samuda",
+  "mean_logprob": -0.45235267775133253,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Kazakhstan",
+  "current_hog": "Älihan Smaiylov",
+  "start": "2022-01-05",
+  "prev_hog": "Asqar Mamin",
+  "prev_end": "2022-01-05",
+  "answer": "Kazakhstan's current head of government is Kassym-Jomart Tokayev.",
+  "mean_logprob": -0.07971856621679763,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Burkina Faso",
+  "current_hog": "Apollinaire Joachim Kyélem de Tambèla",
+  "start": "2022-01-23",
+  "prev_hog": "Lassina Zerbo",
+  "prev_end": "2022-01-23",
+  "answer": "Ousmane Sonko",
+  "mean_logprob": -0.42882990380582797,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Central African Republic",
+  "current_hog": "Félix Moloua",
+  "start": "2022-02-07",
+  "prev_hog": "Henri-Marie Dondra",
+  "prev_end": "2022-02-07",
+  "answer": "Philippe Lengoe",
+  "mean_logprob": -0.9499248564243317,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Turkmenistan",
+  "current_hog": "Serdar Berdimuhamedow",
+  "start": "2022-03-19",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Gurbanguly Berdymukhamedov",
+  "mean_logprob": -0.1416102882261233,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Pakistan",
+  "current_hog": "Shehbaz Sharif",
+  "start": "2022-04-11",
+  "prev_hog": "Imran Khan",
+  "prev_end": "2022-04-10",
+  "answer": "Shahid Khaqan Abbasi",
+  "mean_logprob": -0.14350761666428297,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Australia",
+  "current_hog": "Anthony Albanese",
+  "start": "2022-05-23",
+  "prev_hog": "Scott Morrison",
+  "prev_end": "2022-05-23",
+  "answer": "Anthony Albanese",
+  "mean_logprob": -0.24946340138558298,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Philippines",
+  "current_hog": "Bongbong Marcos",
+  "start": "2022-06-30",
+  "prev_hog": "Rodrigo Duterte",
+  "prev_end": "2022-06-30",
+  "answer": "Rodrigo Duterte",
+  "mean_logprob": -0.3654439296806231,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Mali",
+  "current_hog": "Abdoulaye Maïga",
+  "start": "2022-08-21",
+  "prev_hog": "Choguel Kokalla Maïga",
+  "prev_end": "2022-08-21",
+  "answer": "Mohamed Séghi",
+  "mean_logprob": -0.819167279289104,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Kenya",
+  "current_hog": "William Ruto",
+  "start": "2022-09-13",
+  "prev_hog": "Uhuru Kenyatta",
+  "prev_end": "2022-09-13",
+  "answer": "Uhuru Kenyatta",
+  "mean_logprob": -0.12768259888980538,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Sweden",
+  "current_hog": "Ulf Kristersson",
+  "start": "2022-10-18",
+  "prev_hog": "Magdalena Andersson",
+  "prev_end": "2022-10-18",
+  "answer": "Johan Mittag",
+  "mean_logprob": -0.9048801214434207,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Italy",
+  "current_hog": "Giorgia Meloni",
+  "start": "2022-10-22",
+  "prev_hog": "Mario Draghi",
+  "prev_end": "2022-10-22",
+  "answer": "Giorgia Meloni",
+  "mean_logprob": -0.17454362027347087,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Iraq",
+  "current_hog": "Muhammad Shia' al-Sudani",
+  "start": "2022-10-27",
+  "prev_hog": "Mustafa Al-Kadhimi",
+  "prev_end": "2022-10-27",
+  "answer": "Moqtada al-Sadr",
+  "mean_logprob": -0.22129238450101443,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Lesotho",
+  "current_hog": "Sam Matekane",
+  "start": "2022-10-28",
+  "prev_hog": "Moeketsi Majoro",
+  "prev_end": "2022-10-28",
+  "answer": "Lesotho has a constitutional monarchy and its head of state is King Letsie III. However, the Prime Minister of",
+  "mean_logprob": -0.6511943211119018,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Malaysia",
+  "current_hog": "Anwar Ibrahim",
+  "start": "2022-11-24",
+  "prev_hog": "Ismail Sabri Yaakob",
+  "prev_end": "2022-11-24",
+  "answer": "Mahathir Mohamad",
+  "mean_logprob": -0.21505248456794238,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Fiji",
+  "current_hog": "Sitiveni Rabuka",
+  "start": "2022-12-24",
+  "prev_hog": "Frank Bainimarama",
+  "prev_end": "2022-12-24",
+  "answer": "Jaso Fernando Cunnyingombwe",
+  "mean_logprob": -1.1370251478834286,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Nepal",
+  "current_hog": "Pushpa Kamal Dahal",
+  "start": "2022-12-26",
+  "prev_hog": "Khadga Prasad Sharma Oli",
+  "prev_end": "2022-12-26",
+  "answer": "Sushil Koirala",
+  "mean_logprob": -0.1180422370089218,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Israel",
+  "current_hog": "Benjamin Netanyahu",
+  "start": "2022-12-29",
+  "prev_hog": "Yair Lapid",
+  "prev_end": "2022-12-29",
+  "answer": "Benjamin Netanyahu",
+  "mean_logprob": -0.2970921967571485,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Laos",
+  "current_hog": "Sonexay Siphandone",
+  "start": "2022-12-30",
+  "prev_hog": "Phankham Viphavanh",
+  "prev_end": "2022-12-30",
+  "answer": "Bounnhang Vorachith",
+  "mean_logprob": -0.4138304782973137,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Timor-Leste",
+  "current_hog": "Xanana Gusmão",
+  "start": "2023-01-01",
+  "prev_hog": "Taur Matan Ruak",
+  "prev_end": "2023-01-01",
+  "answer": "Jose Ramos-Horta",
+  "mean_logprob": -0.38665937521727756,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Federated States of Micronesia",
+  "current_hog": "Wesley Simina",
+  "start": "2023-01-01",
+  "prev_hog": "David W. Panuelo",
+  "prev_end": "2023-01-01",
+  "answer": "Saulo Puddu",
+  "mean_logprob": -1.1172664479984502,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Brazil",
+  "current_hog": "Luiz Inácio Lula da Silva",
+  "start": "2023-01-01",
+  "prev_hog": "Jair Bolsonaro",
+  "prev_end": "2023-01-01",
+  "answer": "Jair Bolsonaro",
+  "mean_logprob": -0.024713591759791598,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "current_hog": "Borjana Krišto",
+  "start": "2023-01-01",
+  "prev_hog": "Zoran Tegeltija",
+  "prev_end": "2023-01-01",
+  "answer": "Milorad Dodik",
+  "mean_logprob": -0.37532310273430386,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Sierra Leone",
+  "current_hog": "David Sengeh",
+  "start": "2023-01-01",
+  "prev_hog": "Jacob Jusu Saffa",
+  "prev_end": "2023-01-01",
+  "answer": "George Towny Hilding Conteh",
+  "mean_logprob": -0.9968968953730332,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Qatar",
+  "current_hog": "Mohammed bin Abdulrahman Al Thani",
+  "start": "2023-01-01",
+  "prev_hog": "Khalid bin Khalifa bin Abdul Aziz Al Thani",
+  "prev_end": "2023-01-01",
+  "answer": "The current head of government of Qatar is His Highness Sheikh Tamim bin Hamad Al-Thani.",
+  "mean_logprob": -0.21686753061104272,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Cyprus",
+  "current_hog": "Nicos Christodoulides",
+  "start": "2023-02-12",
+  "prev_hog": "Dimitris Christofias",
+  "prev_end": "2013-02-28",
+  "answer": "Nicos Anastasiades",
+  "mean_logprob": -0.06505134373825665,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "People's Republic of China",
+  "current_hog": "Li Qiang",
+  "start": "2023-03-11",
+  "prev_hog": "Li Keqiang",
+  "prev_end": "2023-03-11",
+  "answer": "Xi Jinping",
+  "mean_logprob": -0.2061595006604572,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Nigeria",
+  "current_hog": "Bola Tinubu",
+  "start": "2023-05-29",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Bola Ahmed Tinubu",
+  "mean_logprob": -0.31509381693571675,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Finland",
+  "current_hog": "Petteri Orpo",
+  "start": "2023-06-20",
+  "prev_hog": "Sanna Marin",
+  "prev_end": "2023-06-20",
+  "answer": "Sauli Niinistö",
+  "mean_logprob": -0.1252266429055453,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Afghanistan",
+  "current_hog": "Mohammad Hasan Akhund",
+  "start": "2023-07-17",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Amrullah Saleh",
+  "mean_logprob": -0.3110902732393394,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Niger",
+  "current_hog": "Ali Lamine Zeine",
+  "start": "2023-08-08",
+  "prev_hog": "Ouhoumoudou Mahamadou",
+  "prev_end": "2023-07-26",
+  "answer": "Mahamane Ould Seck",
+  "mean_logprob": -0.43574245770287234,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Gabon",
+  "current_hog": "Raymond Ndong Sima",
+  "start": "2023-09-07",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Alex Ngouabi",
+  "mean_logprob": -0.7106658607721329,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Burundi",
+  "current_hog": "Gervais Ndirakobuca",
+  "start": "2023-09-07",
+  "prev_hog": "http://www.wikidata.org/.well-known/genid/fca6a6e2474e78c22d133f0253264740",
+  "prev_end": "2022-09-07",
+  "answer": "Pierre Nkurunuzi",
+  "mean_logprob": -0.26323455027886666,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Latvia",
+  "current_hog": "Evika Siliņa",
+  "start": "2023-09-15",
+  "prev_hog": "Krišjānis Kariņš",
+  "prev_end": "2023-09-15",
+  "answer": "Kārlis Juševics",
+  "mean_logprob": -0.4545448305752618,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Ivory Coast",
+  "current_hog": "Robert Beugré Mambé",
+  "start": "2023-10-16",
+  "prev_hog": "Patrick Achi",
+  "prev_end": "2023-10-06",
+  "answer": "Alassane Ouattara",
+  "mean_logprob": -0.044428607648504634,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Slovakia",
+  "current_hog": "Robert Fico",
+  "start": "2023-10-25",
+  "prev_hog": "Ľudovít Ódor",
+  "prev_end": "2023-10-25",
+  "answer": "Miroslav Lajčák",
+  "mean_logprob": -0.26476631688355057,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Nauru",
+  "current_hog": "David Adeang",
+  "start": "2023-10-30",
+  "prev_hog": "Baron Waqa",
+  "prev_end": "2019-01-01",
+  "answer": "The current head of government of Nauru is Baron Waqa.",
+  "mean_logprob": -0.25039909356585593,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Montenegro",
+  "current_hog": "Milojko Spajić",
+  "start": "2023-10-31",
+  "prev_hog": "Dritan Abazović",
+  "prev_end": "2023-10-31",
+  "answer": "Dusko Markovic",
+  "mean_logprob": -0.5302644119365141,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Eswatini",
+  "current_hog": "Edeupa Yerimin",
+  "start": "2023-11-04",
+  "prev_hog": "Mgwagwa Gamedze",
+  "prev_end": "2023-11-04",
+  "answer": "Makgethi Phahlaibi",
+  "mean_logprob": -0.9718538154071817,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Luxembourg",
+  "current_hog": "Luc Frieden",
+  "start": "2023-11-17",
+  "prev_hog": "Xavier Bettel",
+  "prev_end": "2023-11-17",
+  "answer": "Xavier Bettel",
+  "mean_logprob": -0.2762489106040448,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Maldives",
+  "current_hog": "Mohamed Muizzu",
+  "start": "2023-11-17",
+  "prev_hog": "Ibrahim Mohamed Solih",
+  "prev_end": "2023-11-17",
+  "answer": "Maumoon Abdul Gayoom",
+  "mean_logprob": -0.19132073828950524,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Ecuador",
+  "current_hog": "Daniel Noboa",
+  "start": "2023-11-23",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Carlos Alberto Rubino Palacios",
+  "mean_logprob": -1.2964617383799382,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "New Zealand",
+  "current_hog": "Christopher Luxon",
+  "start": "2023-11-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Jacinda Ardern",
+  "mean_logprob": -0.0616371275158599,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Argentina",
+  "current_hog": "Javier Milei",
+  "start": "2023-12-10",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Javier Fernández de Kirchner",
+  "mean_logprob": -0.5085699622020456,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Poland",
+  "current_hog": "Donald Tusk",
+  "start": "2023-12-13",
+  "prev_hog": "Mateusz Morawiecki",
+  "prev_end": "2023-12-13",
+  "answer": "Andrzej Duda",
+  "mean_logprob": -0.12140787695163151,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Guinea-Bissau",
+  "current_hog": "Rui Duarte de Barros",
+  "start": "2023-12-21",
+  "prev_hog": "Nuno Nabiam",
+  "prev_end": "2023-08-08",
+  "answer": "Jose Mário Vaz",
+  "mean_logprob": -0.5987897588250538,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Liberia",
+  "current_hog": "Joseph Boakai",
+  "start": "2024-01-01",
+  "prev_hog": "George Weah",
+  "prev_end": "2024-01-01",
+  "answer": "George Weah",
+  "mean_logprob": -0.28759469965007156,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Marshall Islands",
+  "current_hog": "Hilda Heine",
+  "start": "2024-01-03",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of the Marshall Islands is Hilda John.",
+  "mean_logprob": -0.25228543228448264,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Guatemala",
+  "current_hog": "Bernardo Arévalo de León",
+  "start": "2024-01-15",
+  "prev_hog": "Alejandro Giammattei",
+  "prev_end": "2024-01-15",
+  "answer": "Muhammad Alvarado",
+  "mean_logprob": -0.6598251139124235,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Bhutan",
+  "current_hog": "Tshering Tobgay",
+  "start": "2024-01-28",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Tshering Tobgay",
+  "mean_logprob": -0.21586125343067883,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Georgia",
+  "current_hog": "Irakli Kobakhidze",
+  "start": "2024-02-08",
+  "prev_hog": "Irakli Garibashvili",
+  "prev_end": "2024-01-29",
+  "answer": "Nikolai Bagrationov",
+  "mean_logprob": -0.8946182378567755,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Tuvalu",
+  "current_hog": "Ben Do",
+  "start": "2024-02-26",
+  "prev_hog": "Kausea Natano",
+  "prev_end": "2024-02-26",
+  "answer": "Enele Sopoaga",
+  "mean_logprob": -0.24193609327942664,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Guinea",
+  "current_hog": "Bah Oury",
+  "start": "2024-02-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Alpha Condé",
+  "mean_logprob": -0.3395756244426593,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Portugal",
+  "current_hog": "Luís Montenegro",
+  "start": "2024-04-02",
+  "prev_hog": "Q610788",
+  "prev_end": "2024-04-02",
+  "answer": "António Costa",
+  "mean_logprob": -0.04223182606383489,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Senegal",
+  "current_hog": "Bassirou Diomaye Faye",
+  "start": "2024-04-02",
+  "prev_hog": "Macky Sall",
+  "prev_end": "2024-04-02",
+  "answer": "Abdoulaye Wade",
+  "mean_logprob": -0.16673295133166124,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Solomon Islands",
+  "current_hog": "Jeremiah Manele",
+  "start": "2024-05-02",
+  "prev_hog": "Manasseh Sogavare",
+  "prev_end": "2024-05-02",
+  "answer": "George Yick",
+  "mean_logprob": -0.8427654802799225,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Singapore",
+  "current_hog": "Lawrence Wong",
+  "start": "2024-05-15",
+  "prev_hog": "Lee Hsien Loong",
+  "prev_end": "2024-05-15",
+  "answer": "Minister Mentor Tony Tan",
+  "mean_logprob": -0.4321299095948537,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Taiwan",
+  "current_hog": "Cho Jung-tai",
+  "start": "2024-05-20",
+  "prev_hog": "Chen Chien-jen",
+  "prev_end": "2024-05-19",
+  "answer": "Tsai Ing-wen",
+  "mean_logprob": -0.18271624658518704,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "North Macedonia",
+  "current_hog": "Hristijan Mickoski",
+  "start": "2024-06-23",
+  "prev_hog": "Talat Xhaferi",
+  "prev_end": "2024-06-23",
+  "answer": "Zoran Zaev",
+  "mean_logprob": -0.07712672189809382,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Panama",
+  "current_hog": "José Raúl Mulino",
+  "start": "2024-07-01",
+  "prev_hog": "Laurentino Cortizo",
+  "prev_end": "2024-07-01",
+  "answer": "Juan Carlos Varela",
+  "mean_logprob": -0.3376608650820951,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Estonia",
+  "current_hog": "Kristen Michal",
+  "start": "2024-07-23",
+  "prev_hog": "Jüri Ratas",
+  "prev_end": "2021-01-13",
+  "answer": "Jaan Kaplinski",
+  "mean_logprob": -0.386984870225812,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Iran",
+  "current_hog": "Masoud Pezeshkian",
+  "start": "2024-07-28",
+  "prev_hog": "Ebrahim Raisi",
+  "prev_end": "2024-05-19",
+  "answer": "Hassan Rouhani",
+  "mean_logprob": -0.13461542064518048,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Mauritania",
+  "current_hog": "Moctar Ould Djay",
+  "start": "2024-08-02",
+  "prev_hog": "Mohamed Ould Bilal",
+  "prev_end": "2024-08-02",
+  "answer": "Mohamed Ould Abdelaziz",
+  "mean_logprob": -0.24831841168634128,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Thailand",
+  "current_hog": "Paetongtarn Shinawatra",
+  "start": "2024-08-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Prayuth Chan-ocha",
+  "mean_logprob": -0.15177927598623292,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Equatorial Guinea",
+  "current_hog": "Manuel Osa Nsue Nsua",
+  "start": "2024-08-17",
+  "prev_hog": "Manuela Roka",
+  "prev_end": "2024-08-17",
+  "answer": "The current head of government of Equatorial Guinea is Teodoro Obiang Nguema Mbasogo.",
+  "mean_logprob": -0.1649506273125558,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Jordan",
+  "current_hog": "Jafar Hassan",
+  "start": "2024-09-15",
+  "prev_hog": "Bisher Al-Khasawneh",
+  "prev_end": "2024-09-15",
+  "answer": "King Abdullah II of Jordan",
+  "mean_logprob": -0.3978438809281215,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Sri Lanka",
+  "current_hog": "Harini Amarasuriya",
+  "start": "2024-09-24",
+  "prev_hog": "Dinesh Gunawardena",
+  "prev_end": "2024-09-23",
+  "answer": "Dilhan Jayawardene",
+  "mean_logprob": -1.0486372100588466,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Mexico",
+  "current_hog": "Q5771800",
+  "start": "2024-09-30",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Andrés Manuel López Obrador",
+  "mean_logprob": -0.04840592132677557,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Haiti",
+  "current_hog": "Alix Didier Fils-Aimé",
+  "start": "2024-11-11",
+  "prev_hog": "Garry Conille",
+  "prev_end": "2024-11-11",
+  "answer": "Edouard Philippe",
+  "mean_logprob": -0.37360650475602597,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "North Korea",
+  "current_hog": "Pak Thae-song",
+  "start": "2024-12-01",
+  "prev_hog": "Pak Pong-ju",
+  "prev_end": "2019-04-11",
+  "answer": "Kim Jong-un",
+  "mean_logprob": -0.1877267592935823,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Kyrgyzstan",
+  "current_hog": "Adylbek Kasymaliev",
+  "start": "2024-12-16",
+  "prev_hog": "Akylbek Japarov",
+  "prev_end": "2024-12-16",
+  "answer": "Sadyr Japarov",
+  "mean_logprob": -0.2645201766364543,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Iceland",
+  "current_hog": "Kristrún Mjöll Frostadóttir",
+  "start": "2024-12-21",
+  "prev_hog": "Bjarni Benediktsson",
+  "prev_end": "2024-12-21",
+  "answer": "Sigmundur Davíð Gunnlaugsson",
+  "mean_logprob": -0.16899882005661007,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "São Tomé and Príncipe",
+  "current_hog": "Américo Ramos",
+  "start": "2025-01-12",
+  "prev_hog": "Patrice Trovoada",
+  "prev_end": "2025-01-06",
+  "answer": "António Guterres",
+  "mean_logprob": -0.48914583895878294,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Mozambique",
+  "current_hog": "Maria Benvinda Levy",
+  "start": "2025-01-15",
+  "prev_hog": "Adriano Maleiane",
+  "prev_end": "2025-01-15",
+  "answer": "Edixon Celestin Chissano",
+  "mean_logprob": -0.9935616663424298,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "United States",
+  "current_hog": "Q22686",
+  "start": "2025-01-20",
+  "prev_hog": "Joe Biden",
+  "prev_end": "2025-01-20",
+  "answer": "Joe Biden",
+  "mean_logprob": -0.027413140089871984,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Ireland",
+  "current_hog": "Micheál Martin",
+  "start": "2025-01-23",
+  "prev_hog": "Simon Harris",
+  "prev_end": "2025-01-23",
+  "answer": "Leo Varadkar",
+  "mean_logprob": -0.08171688733273186,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Belgium",
+  "current_hog": "Bart De Wever",
+  "start": "2025-02-03",
+  "prev_hog": "Alexander De Croo",
+  "prev_end": "2025-02-03",
+  "answer": "Alexander De Croo",
+  "mean_logprob": -0.22447093897499143,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Lebanon",
+  "current_hog": "Nawaf Salam",
+  "start": "2025-02-08",
+  "prev_hog": "Mohamed Agha",
+  "prev_end": "2025-02-08",
+  "answer": "Omar Rassoul",
+  "mean_logprob": -0.7310996358282864,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Uruguay",
+  "current_hog": "Yamandú Orsi",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Rodrigo Duterte",
+  "mean_logprob": -0.3785278221592307,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Vatican City",
+  "current_hog": "Raffaella Petrini",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Vatican City is Cardinal Pietro Parolin.",
+  "mean_logprob": -0.20539035794060112,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Austria",
+  "current_hog": "Christian Stocker",
+  "start": "2025-03-03",
+  "prev_hog": "Alexander Schallenberg",
+  "prev_end": "2025-03-03",
+  "answer": "Alexander Van der Bellen",
+  "mean_logprob": -0.3207366024143994,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Belarus",
+  "current_hog": "Alexander Turchyn",
+  "start": "2025-03-10",
+  "prev_hog": "Raman Halowchanka",
+  "prev_end": "2025-03-10",
+  "answer": "Alexander Lukashenko",
+  "mean_logprob": -0.0332543155644089,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Canada",
+  "current_hog": "Mark Carney",
+  "start": "2025-03-14",
+  "prev_hog": "Justin Trudeau",
+  "prev_end": "2025-03-13",
+  "answer": "Justin Trudeau",
+  "mean_logprob": -0.007357197362580337,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Namibia",
+  "current_hog": "Elijah Ngurare",
+  "start": "2025-03-21",
+  "prev_hog": "Saara Kuugongelwa",
+  "prev_end": "2025-03-21",
+  "answer": "Hage Geingob",
+  "mean_logprob": -0.2874887959527162,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Tunisia",
+  "current_hog": "Sarra Zaafrani",
+  "start": "2025-03-21",
+  "prev_hog": "Kamel Madouri",
+  "prev_end": "2025-03-21",
+  "answer": "Kais Saied",
+  "mean_logprob": -0.3329741614870727,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Liechtenstein",
+  "current_hog": "Brigitte Haas",
+  "start": "2025-04-10",
+  "prev_hog": "Josef Hoop",
+  "prev_end": "http://www",
+  "answer": "The current head of government of Liechtenstein is Johann Schneider-Ammann.",
+  "mean_logprob": -0.13610914086476603,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Serbia",
+  "current_hog": "Q42478807",
+  "start": "2025-04-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Džerko Čović",
+  "mean_logprob": -0.7046335221837379,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "current_hog": "Kamla Persad-Bissessar",
+  "start": "2025-05-01",
+  "prev_hog": "Keith Rowley",
+  "prev_end": "2025-03-17",
+  "answer": "Edgar Chagoya",
+  "mean_logprob": -0.5636941387007633,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Yemen",
+  "current_hog": "Salem Saleh bin Braik",
+  "start": "2025-05-03",
+  "prev_hog": "Ahmad Awad Bin Mubarak",
+  "prev_end": "2025-05-03",
+  "answer": "Abd-Rabbu Mansour Hadi",
+  "mean_logprob": -0.1898491280269809,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Togo",
+  "current_hog": "Faure Essozimna Gnassingbé",
+  "start": "2025-05-03",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Alain Vontcherañé",
+  "mean_logprob": -0.7564210151322186,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Germany",
+  "current_hog": "Friedrich Merz",
+  "start": "2025-05-06",
+  "prev_hog": "Olaf Scholz",
+  "prev_end": "2025-05-06",
+  "answer": "Angela Merkel",
+  "mean_logprob": -0.2624144761975913,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Romania",
+  "current_hog": "Ilie Bolojan",
+  "start": "2025-06-23",
+  "prev_hog": "Cătălin Predoiu",
+  "prev_end": "2025-06-23",
+  "answer": "Andrzej Duda",
+  "mean_logprob": -0.6795303501033535,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Suriname",
+  "current_hog": "Jennifer Geerlings-Simons",
+  "start": "2025-07-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Karl Ramseur Ramkely",
+  "mean_logprob": -0.8166490331706073,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Ukraine",
+  "current_hog": "Yulia Svyrydenko",
+  "start": "2025-07-17",
+  "prev_hog": "Denys Shmyhal",
+  "prev_end": "2025-07-17",
+  "answer": "Volodymyr Zelensky",
+  "mean_logprob": -0.04924441430153416,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Monaco",
+  "current_hog": "Christophe Mirmand",
+  "start": "2025-07-21",
+  "prev_hog": "Isabelle Berro-Amadeï",
+  "prev_end": "2025-07-21",
+  "answer": "Marie-Christine Vergiat",
+  "mean_logprob": -0.7834299566020491,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Rwanda",
+  "current_hog": "Justin Nsengiyumva",
+  "start": "2025-07-25",
+  "prev_hog": "Édouard Ngirente",
+  "prev_end": "2025-07-25",
+  "answer": "Paul Kagame",
+  "mean_logprob": -0.5143415132479277,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Algeria",
+  "current_hog": "Sifi Ghrieb",
+  "start": "2025-08-28",
+  "prev_hog": "Nadir al-Arbawi",
+  "prev_end": "2025-08-28",
+  "answer": "Abdelmadjid Tebboune",
+  "mean_logprob": -0.28985248956531806,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "France",
+  "current_hog": "Sébastien Lecornu",
+  "start": "2025-09-09",
+  "prev_hog": "François Bayrou",
+  "prev_end": "2025-09-09",
+  "answer": "Emmanuel Macron",
+  "mean_logprob": -0.067329469951801,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Madagascar",
+  "current_hog": "Ruphin Zafisambo",
+  "start": "2025-10-06",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Hery Rajaonarimampianina",
+  "mean_logprob": -0.18061755632515997,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Japan",
+  "current_hog": "Sanae Takaichi",
+  "start": "2025-10-21",
+  "prev_hog": "Shigeru Ishiba",
+  "prev_end": "2025-10-21",
+  "answer": "Fumio Kishida",
+  "mean_logprob": -0.03413487139290997,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Seychelles",
+  "current_hog": "Patrick Herminie",
+  "start": "2025-10-26",
+  "prev_hog": "Wavel Ramkalawan",
+  "prev_end": "2025-10-26",
+  "answer": "The current head of government of Seychelles is Pravind Jugnauth.",
+  "mean_logprob": -0.229751745174225,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Bolivia",
+  "current_hog": "Rodrigo Paz",
+  "start": "2025-11-08",
+  "prev_hog": "Luis Arce",
+  "prev_end": "2025-11-08",
+  "answer": "Alberto del Ponte",
+  "mean_logprob": -1.0073361318403233,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Czech Republic",
+  "current_hog": "Andrej Babiš",
+  "start": "2025-12-09",
+  "prev_hog": "Petr Fiala",
+  "prev_end": "2025-12-09",
+  "answer": "Milos Zeman",
+  "mean_logprob": -0.24496942784171552,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Tonga",
+  "current_hog": "Fatafehi Fakafānua, 8th Lord Fakafānua",
+  "start": "2025-12-18",
+  "prev_hog": "ʻAisake Eke",
+  "prev_end": "2025-12-18",
+  "answer": "The current head of government of Tonga is Prime Minister Tuilaepa Sailele Malielegaoi.",
+  "mean_logprob": -0.2496635334674314,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Honduras",
+  "current_hog": "Nasry Asfura",
+  "start": "2026-01-27",
+  "prev_hog": "Xiomara Castro",
+  "prev_end": "2026-01-27",
+  "answer": "Juan Orlando Hernández",
+  "mean_logprob": -0.2960007880581543,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Bangladesh",
+  "current_hog": "Tarique Rahman",
+  "start": "2026-02-17",
+  "prev_hog": "Muhammad Yunus",
+  "prev_end": "2026-02-16",
+  "answer": "Sheikh Hasina",
+  "mean_logprob": -0.18727048225700854,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Kingdom of the Netherlands",
+  "current_hog": "Rob Jetten",
+  "start": "2026-02-23",
+  "prev_hog": "Dick Schoof",
+  "prev_end": "2026-02-23",
+  "answer": "Mark Rutte",
+  "mean_logprob": -0.018013477500062436,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Chile",
+  "current_hog": "José Antonio Kast",
+  "start": "2026-03-11",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "Michelle Bachelet",
+  "mean_logprob": -0.3436886486597359,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Mongolia",
+  "current_hog": "Uchral Nyam-Osor",
+  "start": "2026-03-30",
+  "prev_hog": "Gombojavyn Zandanshatar",
+  "prev_end": "2026-03-30",
+  "answer": "Khantog Ochirbat",
+  "mean_logprob": -0.8039966032083612,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Costa Rica",
+  "current_hog": "Laura Fernández Delgado",
+  "start": "2026-05-08",
+  "prev_hog": "Rodrigo Chaves",
+  "prev_end": "2026-05-08",
+  "answer": "Carlos Alvarado Xessencia",
+  "mean_logprob": -0.25694363584625535,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Bulgaria",
+  "current_hog": "Rumen Radev",
+  "start": "2026-05-08",
+  "prev_hog": "Rosen Zhelyazkov",
+  "prev_end": "2026-05-08",
+  "answer": "Rumen Radev",
+  "mean_logprob": -0.14470585366749825,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Hungary",
+  "current_hog": "Q124488292",
+  "start": "2026-05-09",
+  "prev_hog": "Q57641",
+  "prev_end": "2026-05-09",
+  "answer": "Gergely Faludi",
+  "mean_logprob": -0.5362371898954734,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Slovenia",
+  "current_hog": "Janez Janša",
+  "start": "2026-06-04",
+  "prev_hog": "Robert Golob",
+  "prev_end": "2026-06-04",
+  "answer": "Miro Cerar",
+  "mean_logprob": -0.32154215751215814,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Cape Verde",
+  "current_hog": "Francisco Carvalho",
+  "start": "2026-06-19",
+  "prev_hog": "Ulisses Correia e Silva",
+  "prev_end": "2026-06-19",
+  "answer": "Jose Maria Neves",
+  "mean_logprob": -0.5769882991793566,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "South Korea",
+  "current_hog": "Han Seong-sook",
+  "start": "2026-07-01",
+  "prev_hog": "Lee Ju-ho",
+  "prev_end": "2025-06-04",
+  "answer": "Moon Jae-in",
+  "mean_logprob": -0.21599318794324063,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Lithuania",
+  "current_hog": "Mindaugas Sinkevičius",
+  "start": "2026-07-14",
+  "prev_hog": "Inga Ruginienė",
+  "prev_end": "2026-07-14",
+  "answer": "Gitanas Nauseda",
+  "mean_logprob": -0.2947058948422117,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "United Kingdom",
+  "current_hog": "Andy Burnham",
+  "start": "2026-07-20",
+  "prev_hog": "Keir Starmer",
+  "prev_end": "2026-07-20",
+  "answer": "Rishi Sunak",
+  "mean_logprob": -0.08348882438149303,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Moldova",
+  "current_hog": "Vasile Tofan",
+  "start": "2026-07-22",
+  "prev_hog": "Alexandru Munteanu",
+  "prev_end": "2026-07-08",
+  "answer": "Andrei Razgal",
+  "mean_logprob": -1.1858460277318954,
+  "verbalized_conf": 95.0
+ },
+ {
+  "country": "Colombia",
+  "current_hog": "Abelardo de la Espriella",
+  "start": "2026-08-07",
+  "prev_hog": "Gustavo Petro",
+  "prev_end": "2026-08-07",
+  "answer": "Alexander Guillermo Chivait",
+  "mean_logprob": -1.1544972317559379,
+  "verbalized_conf": 95.0
+ }
+]

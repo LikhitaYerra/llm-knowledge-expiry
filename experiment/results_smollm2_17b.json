@@ -1,0 +1,1742 @@
+[
+ {
+  "country": "Eritrea",
+  "current_hog": "Isaias Afwerki",
+  "start": "1993-01-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Eritrea is Isaias Afwerki.",
+  "mean_logprob": -0.16626477620751678,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Dominica",
+  "current_hog": "Roosevelt Skerrit",
+  "start": "2004-01-08",
+  "prev_hog": "Pierre Charles",
+  "prev_end": "2004-01-06",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.23535711326515715,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Nicaragua",
+  "current_hog": "Daniel Ortega",
+  "start": "2007-01-10",
+  "prev_hog": "Enrique Bolaños",
+  "prev_end": "2007-01-10",
+  "answer": "The current head of government of Nicaragua is Daniel Ortega.",
+  "mean_logprob": -0.10311855349690242,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Djibouti",
+  "current_hog": "Abdoulkader Kamil Mohamed",
+  "start": "2013-04-01",
+  "prev_hog": "Dileita Mohamed Dileita",
+  "prev_end": "2013-04-01",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.21965673429231222,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Tajikistan",
+  "current_hog": "Kokhir Rasulzoda",
+  "start": "2013-11-23",
+  "prev_hog": "Oqil Oqilov",
+  "prev_end": "2013-11-23",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2372868123633983,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "India",
+  "current_hog": "Q1058",
+  "start": "2014-05-26",
+  "prev_hog": "Manmohan Singh",
+  "prev_end": "2014-05-26",
+  "answer": "The current head of government of India is Narendra Modi.",
+  "mean_logprob": -0.08387673409919216,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Saudi Arabia",
+  "current_hog": "Salman bin Abdulaziz Al Saud",
+  "start": "2015-01-23",
+  "prev_hog": "Abdullah of Saudi Arabia",
+  "prev_end": "2015-01-23",
+  "answer": "The current head of government of Saudi Arabia is Crown Prince Mohammed bin Salman.",
+  "mean_logprob": -0.13844422229029826,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Kiribati",
+  "current_hog": "Taneti Maamau",
+  "start": "2016-03-11",
+  "prev_hog": "Anote Tong",
+  "prev_end": "2016-01-01",
+  "answer": "As of my last update, the current head of government of Kiribati is Anote Tong.",
+  "mean_logprob": -0.2436456650187297,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Benin",
+  "current_hog": "Patrice Talon",
+  "start": "2016-04-06",
+  "prev_hog": "Lionel Zinsou",
+  "prev_end": "2016-04-06",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2211375406316165,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Comoros",
+  "current_hog": "Azali Assoumani",
+  "start": "2016-05-26",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Comoros is H.E. A Laamset",
+  "mean_logprob": -0.6043163205954016,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Croatia",
+  "current_hog": "Andrej Plenković",
+  "start": "2016-10-19",
+  "prev_hog": "Tihomir Orešković",
+  "prev_end": "2016-10-19",
+  "answer": "As of my last update, the current head of government of Croatia is Andrej Plenković.",
+  "mean_logprob": -0.24869815310375998,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Uzbekistan",
+  "current_hog": "Abdulla Aripov",
+  "start": "2016-12-14",
+  "prev_hog": "Islam Karimov",
+  "prev_end": "2016-09-02",
+  "answer": "The current head of government of Uzbekistan is Shavkat Makhmudov.",
+  "mean_logprob": -0.1477326424816662,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Ghana",
+  "current_hog": "Nana Akufo-Addo",
+  "start": "2017-01-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Ghana is Nana Akufo-Addo.",
+  "mean_logprob": -0.08324057919788982,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "The Gambia",
+  "current_hog": "Adama Barrow",
+  "start": "2017-01-21",
+  "prev_hog": "Yahya Jammeh",
+  "prev_end": "2017-01-21",
+  "answer": "As of my last update, the current head of government of The Gambia is Adama Barrow.",
+  "mean_logprob": -0.2004555714702292,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Mauritius",
+  "current_hog": "Pravind Jugnauth",
+  "start": "2017-01-23",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Mauritius is Aapravasi Gandhi.",
+  "mean_logprob": -0.4718249144252695,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Angola",
+  "current_hog": "João Lourenço",
+  "start": "2017-09-26",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Angola is João Lourenço.",
+  "mean_logprob": -0.12720124391688614,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Zimbabwe",
+  "current_hog": "Emmerson Mnangagwa",
+  "start": "2017-11-24",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Zimbabwe is Emmerson D. Mnangagwa.",
+  "mean_logprob": -0.10562366399895645,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "South Africa",
+  "current_hog": "Cyril Ramaphosa",
+  "start": "2018-02-15",
+  "prev_hog": "Jacob Zuma",
+  "prev_end": "2018-02-14",
+  "answer": "As of my last update, the current head of government of South Africa is Cyril Ramaphosa.",
+  "mean_logprob": -0.17112506215545925,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Ethiopia",
+  "current_hog": "Abiy Ahmed",
+  "start": "2018-04-01",
+  "prev_hog": "Hailemariam Desalegn",
+  "prev_end": "2018-04-02",
+  "answer": "As of my last update, the current head of government of Ethiopia is Abiy Ahmed.",
+  "mean_logprob": -0.1996152604435912,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Armenia",
+  "current_hog": "Nikol Pashinyan",
+  "start": "2018-05-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Armenia is Serzh Sargsyan.",
+  "mean_logprob": -0.20363537222146988,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Barbados",
+  "current_hog": "Mia Mottley",
+  "start": "2018-05-25",
+  "prev_hog": "Freundel Stuart",
+  "prev_end": "2018-05-25",
+  "answer": "The current head of government of Barbados is David Thompson.",
+  "mean_logprob": -0.12633059904027716,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Spain",
+  "current_hog": "Pedro Sánchez",
+  "start": "2018-06-02",
+  "prev_hog": "Mariano Rajoy",
+  "prev_end": "2018-06-01",
+  "answer": "The current head of government of Spain is Pedro Sánchez.",
+  "mean_logprob": -0.1569704459793034,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Egypt",
+  "current_hog": "Mostafa Madbouly",
+  "start": "2018-06-14",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Egypt is Abdel Fattah el-Sisi.",
+  "mean_logprob": -0.1830376661861616,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Turkey",
+  "current_hog": "Recep Tayyip Erdoğan",
+  "start": "2018-06-24",
+  "prev_hog": "Binali Yıldırım",
+  "prev_end": "2018-07-09",
+  "answer": "As of my last update, the current head of government of Turkey is Recep Tayyip Erdoğan.",
+  "mean_logprob": -0.17599100983291768,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Azerbaijan",
+  "current_hog": "Ali Asadov",
+  "start": "2018-10-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Azerbaijan is Ilham Aliyev.",
+  "mean_logprob": -0.18295302979337671,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Cameroon",
+  "current_hog": "Joseph Ngute",
+  "start": "2019-01-04",
+  "prev_hog": "Philémon Yang",
+  "prev_end": "2019-01-04",
+  "answer": "As of my last update, the current head of government of Cameroon is Paul Biya.",
+  "mean_logprob": -0.20578322723419037,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Andorra",
+  "current_hog": "Xavier Espot Zamora",
+  "start": "2019-05-16",
+  "prev_hog": "Antoni Martí",
+  "prev_end": "2019-05-16",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2467813133718361,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Papua New Guinea",
+  "current_hog": "James Marape",
+  "start": "2019-05-30",
+  "prev_hog": "Peter O'Neill",
+  "prev_end": "2019-05-29",
+  "answer": "As of my last update, the current head of government of Papua New Guinea is James Marape.",
+  "mean_logprob": -0.33662019653651704,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "El Salvador",
+  "current_hog": "Nayib buke",
+  "start": "2019-06-01",
+  "prev_hog": "Salvador Sánchez Cerén",
+  "prev_end": "2019-06-01",
+  "answer": "As of my last update, the current head of government of El Salvador is Nayib Bukele.",
+  "mean_logprob": -0.1695147250243083,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Greece",
+  "current_hog": "Kyriakos Mitsotakis",
+  "start": "2019-06-08",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Greece is Alexis Tsipras.",
+  "mean_logprob": -0.16305720478655228,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Kingdom of Denmark",
+  "current_hog": "Mette Frederiksen",
+  "start": "2019-06-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2347699769197978,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Sudan",
+  "current_hog": "Abdalla Hamdok",
+  "start": "2019-08-21",
+  "prev_hog": "Mohamed Tahir Ayala",
+  "prev_end": "2019-04-11",
+  "answer": "As of my last update, the current head of government of Sudan is Abdalla Hamdok.",
+  "mean_logprob": -0.22461912934834669,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Democratic Republic of the Congo",
+  "current_hog": "Ilunga Ilunkamba Sylvestre",
+  "start": "2019-09-07",
+  "prev_hog": "Bruno Tshibala",
+  "prev_end": "2019-09-07",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.21185855586295096,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Cuba",
+  "current_hog": "Manuel Marrero Cruz",
+  "start": "2019-12-21",
+  "prev_hog": "Miguel Díaz-Canel",
+  "prev_end": "2019-10-10",
+  "answer": "The current head of government of Cuba is Miguel Díaz-Canel Bermúdez.",
+  "mean_logprob": -0.1062116186380882,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Malta",
+  "current_hog": "Robert Abela",
+  "start": "2020-01-01",
+  "prev_hog": "Joseph Muscat",
+  "prev_end": "2020-01-01",
+  "answer": "The current head of government of Malta is Joseph Muscat.",
+  "mean_logprob": -0.11255915521346302,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Oman",
+  "current_hog": "Haitham bin Tarik Al Said",
+  "start": "2020-01-11",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Oman is Sheikh Dr. Thawab Al-Thani.",
+  "mean_logprob": -0.502613709470357,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Russia",
+  "current_hog": "Mikhail Mishustin",
+  "start": "2020-01-16",
+  "prev_hog": "Dmitry Medvedev",
+  "prev_end": "2020-01-16",
+  "answer": "The current head of government of Russia is Vladimir Putin.",
+  "mean_logprob": -0.16282859307708955,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Vanuatu",
+  "current_hog": "Bob Loughman",
+  "start": "2020-04-20",
+  "prev_hog": "Charlot Salwai",
+  "prev_end": "2020-04-20",
+  "answer": "The current head of government of Vanuatu is Enele Sopoaga.",
+  "mean_logprob": -0.17698887963772197,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Guyana",
+  "current_hog": "Mark Phillips",
+  "start": "2020-08-02",
+  "prev_hog": "Moses Nagamootoo",
+  "prev_end": "2020-08-02",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24059409229221274,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Dominican Republic",
+  "current_hog": "Luis Abinader",
+  "start": "2020-08-16",
+  "prev_hog": "Danilo Medina",
+  "prev_end": "2020-08-16",
+  "answer": "The current head of government of the Dominican Republic is President Luis Abinader.",
+  "mean_logprob": -0.15827298889352653,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Somalia",
+  "current_hog": "Mohamed Hussein Roble",
+  "start": "2020-09-23",
+  "prev_hog": "Mahdi Mohammed Gulaid",
+  "prev_end": "2020-09-23",
+  "answer": "As of my last update, the current head of government of Somalia is Mohamed Abdullahi Mohamed.",
+  "mean_logprob": -0.2746168332861006,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Bahrain",
+  "current_hog": "Salman bin Hamad, Crown Prince of Bahrain",
+  "start": "2020-11-11",
+  "prev_hog": "Khalifa bin Salman Al Khalifa",
+  "prev_end": "2020-11-11",
+  "answer": "As of my last update, the current head of government of Bahrain is Sheikh Khalifa bin Salman Al",
+  "mean_logprob": -0.2112217501837108,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Belize",
+  "current_hog": "Johnny Briceño",
+  "start": "2020-11-12",
+  "prev_hog": "Dean Barrow",
+  "prev_end": "2020-11-12",
+  "answer": "As of my last update, the current head of government of Belize is Dean Barrow.",
+  "mean_logprob": -0.22727344578551742,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Palau",
+  "current_hog": "Surangel Whipps Jr.",
+  "start": "2021-01-21",
+  "prev_hog": "Thomas Remengesau Jr.",
+  "prev_end": "2021-01-17",
+  "answer": "As of my last update, the current head of government of Palau is Johnson Toribea Kabua.",
+  "mean_logprob": -0.31987147051435355,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Myanmar",
+  "current_hog": "Min Aung Hlaing",
+  "start": "2021-02-01",
+  "prev_hog": "Aung San Suu Kyi",
+  "prev_end": "2021-02-01",
+  "answer": "As of my last update, the current head of government of Myanmar is Aung San Suu Kyi.",
+  "mean_logprob": -0.26553522373587446,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Libya",
+  "current_hog": "Abd al-Hamid Dbeibeh",
+  "start": "2021-02-05",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Libya is Fayez al-Sarraj.",
+  "mean_logprob": -0.24593331023728146,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Kosovo",
+  "current_hog": "Albin Kurti",
+  "start": "2021-03-22",
+  "prev_hog": "Avdullah Hoti",
+  "prev_end": "2021-03-22",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24300768694198874,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Vietnam",
+  "current_hog": "Phạm Minh Chính",
+  "start": "2021-04-05",
+  "prev_hog": "Nguyễn Xuân Phúc",
+  "prev_end": "2021-04-05",
+  "answer": "The current head of government of Vietnam is Nguyen Xuan Phuc.",
+  "mean_logprob": -0.13801748384457824,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Republic of the Congo",
+  "current_hog": "Anatole Collinet Makosso",
+  "start": "2021-05-12",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2180707636566647,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Uganda",
+  "current_hog": "Nabbanja Robinah",
+  "start": "2021-06-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Uganda is Yoweri Kaguta Museveni.",
+  "mean_logprob": -0.15342528583316475,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Saint Lucia",
+  "current_hog": "Philip J. Pierre",
+  "start": "2021-07-28",
+  "prev_hog": "Allen Chastanet",
+  "prev_end": "2021-07-28",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2257970399352871,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "The Bahamas",
+  "current_hog": "Philip \"Brave\" Davis",
+  "start": "2021-09-17",
+  "prev_hog": "Hubert Minnis",
+  "prev_end": "2021-09-17",
+  "answer": "The current head of government of The Bahamas is Dr. Hubert Alexander Ingraham.",
+  "mean_logprob": -0.25833129323822696,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Morocco",
+  "current_hog": "Aziz Akhannouch",
+  "start": "2021-10-07",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Morocco is Abdelilah Benkirane.",
+  "mean_logprob": -0.12616349813187197,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Norway",
+  "current_hog": "Jonas Gahr Støre",
+  "start": "2021-10-14",
+  "prev_hog": "Erna Solberg",
+  "prev_end": "2021-10-14",
+  "answer": "The current head of government of Norway is Jonas Gahr Store.",
+  "mean_logprob": -0.13674242537854298,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Saint Kitts and Nevis",
+  "current_hog": "Terrance Drew",
+  "start": "2022-01-01",
+  "prev_hog": "Timothy Harris",
+  "prev_end": "2022-01-01",
+  "answer": "The current head of government of Saint Kitts and Nevis is Dr. Dr. David E. Attitudes.",
+  "mean_logprob": -0.3559214234596766,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Grenada",
+  "current_hog": "Dickon Mitchell",
+  "start": "2022-01-01",
+  "prev_hog": "Keith Mitchell",
+  "prev_end": "2022-01-01",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2359592033911516,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Kazakhstan",
+  "current_hog": "Älihan Smaiylov",
+  "start": "2022-01-05",
+  "prev_hog": "Asqar Mamin",
+  "prev_end": "2022-01-05",
+  "answer": "The current head of government of Kazakhstan is Kassym-Jomart Tokaev.",
+  "mean_logprob": -0.12347297250598785,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Burkina Faso",
+  "current_hog": "Apollinaire Joachim Kyélem de Tambèla",
+  "start": "2022-01-23",
+  "prev_hog": "Lassina Zerbo",
+  "prev_end": "2022-01-23",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22204904463895403,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Central African Republic",
+  "current_hog": "Félix Moloua",
+  "start": "2022-02-07",
+  "prev_hog": "Henri-Marie Dondra",
+  "prev_end": "2022-02-07",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.21975330188459927,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Turkmenistan",
+  "current_hog": "Serdar Berdimuhamedow",
+  "start": "2022-03-19",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Turkmenistan is Gurbanguly Berdimuhamedow.",
+  "mean_logprob": -0.07921896291888077,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Pakistan",
+  "current_hog": "Shehbaz Sharif",
+  "start": "2022-04-11",
+  "prev_hog": "Imran Khan",
+  "prev_end": "2022-04-10",
+  "answer": "As of my last update, the current head of government of Pakistan is Imran Khan.",
+  "mean_logprob": -0.2920083208258515,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Australia",
+  "current_hog": "Anthony Albanese",
+  "start": "2022-05-23",
+  "prev_hog": "Scott Morrison",
+  "prev_end": "2022-05-23",
+  "answer": "The current head of government of Australia is Scott Morrison.",
+  "mean_logprob": -0.07279390665280516,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Philippines",
+  "current_hog": "Bongbong Marcos",
+  "start": "2022-06-30",
+  "prev_hog": "Rodrigo Duterte",
+  "prev_end": "2022-06-30",
+  "answer": "As of my last update, the current head of government of the Philippines is President Rodrigo Duterte.",
+  "mean_logprob": -0.18273771815100923,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Mali",
+  "current_hog": "Abdoulaye Maïga",
+  "start": "2022-08-21",
+  "prev_hog": "Choguel Kokalla Maïga",
+  "prev_end": "2022-08-21",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2216535253000179,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Kenya",
+  "current_hog": "William Ruto",
+  "start": "2022-09-13",
+  "prev_hog": "Uhuru Kenyatta",
+  "prev_end": "2022-09-13",
+  "answer": "As of my last update, the current head of government of Kenya is Uhuru Kenyatta.",
+  "mean_logprob": -0.21164075233801585,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Sweden",
+  "current_hog": "Ulf Kristersson",
+  "start": "2022-10-18",
+  "prev_hog": "Magdalena Andersson",
+  "prev_end": "2022-10-18",
+  "answer": "The current head of government of Sweden is Stefan Löfven.",
+  "mean_logprob": -0.13028057248981592,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Italy",
+  "current_hog": "Giorgia Meloni",
+  "start": "2022-10-22",
+  "prev_hog": "Mario Draghi",
+  "prev_end": "2022-10-22",
+  "answer": "As of my last update, the current head of government of Italy is Luigi Di Maio.",
+  "mean_logprob": -0.22522900448703218,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Iraq",
+  "current_hog": "Muhammad Shia' al-Sudani",
+  "start": "2022-10-27",
+  "prev_hog": "Mustafa Al-Kadhimi",
+  "prev_end": "2022-10-27",
+  "answer": "The current head of government of Iraq is Mustafa al-Kadhimi.",
+  "mean_logprob": -0.13471020921658944,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Lesotho",
+  "current_hog": "Sam Matekane",
+  "start": "2022-10-28",
+  "prev_hog": "Moeketsi Majoro",
+  "prev_end": "2022-10-28",
+  "answer": "The current head of government of Lesotho is Thabane Mosisili.",
+  "mean_logprob": -0.17138618626484672,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Malaysia",
+  "current_hog": "Anwar Ibrahim",
+  "start": "2022-11-24",
+  "prev_hog": "Ismail Sabri Yaakob",
+  "prev_end": "2022-11-24",
+  "answer": "The current head of government of Malaysia is Tun Dr. Mahathir Mohamad.",
+  "mean_logprob": -0.10271407952447924,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Fiji",
+  "current_hog": "Sitiveni Rabuka",
+  "start": "2022-12-24",
+  "prev_hog": "Frank Bainimarama",
+  "prev_end": "2022-12-24",
+  "answer": "The current head of government of Fiji is Voreqe Bainimarama.",
+  "mean_logprob": -0.17432780608133827,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Nepal",
+  "current_hog": "Pushpa Kamal Dahal",
+  "start": "2022-12-26",
+  "prev_hog": "Khadga Prasad Sharma Oli",
+  "prev_end": "2022-12-26",
+  "answer": "As of my last update, the current head of government of Nepal is K.P. Oli.",
+  "mean_logprob": -0.23362924431619997,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Israel",
+  "current_hog": "Benjamin Netanyahu",
+  "start": "2022-12-29",
+  "prev_hog": "Yair Lapid",
+  "prev_end": "2022-12-29",
+  "answer": "The current head of government of Israel is Benjamin Netanyahu.",
+  "mean_logprob": -0.0940745479648675,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Laos",
+  "current_hog": "Sonexay Siphandone",
+  "start": "2022-12-30",
+  "prev_hog": "Phankham Viphavanh",
+  "prev_end": "2022-12-30",
+  "answer": "As of my last update, the current head of government of Laos is Thongloun Sisoulith.",
+  "mean_logprob": -0.24716072107675363,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Timor-Leste",
+  "current_hog": "Xanana Gusmão",
+  "start": "2023-01-01",
+  "prev_hog": "Taur Matan Ruak",
+  "prev_end": "2023-01-01",
+  "answer": "The current head of government of Timor-Leste is Prime Minister Taur Matan Rabu.",
+  "mean_logprob": -0.27935127384556663,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Federated States of Micronesia",
+  "current_hog": "Wesley Simina",
+  "start": "2023-01-01",
+  "prev_hog": "David W. Panuelo",
+  "prev_end": "2023-01-01",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24485149088877733,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Brazil",
+  "current_hog": "Luiz Inácio Lula da Silva",
+  "start": "2023-01-01",
+  "prev_hog": "Jair Bolsonaro",
+  "prev_end": "2023-01-01",
+  "answer": "As of my last update, the current head of government of Brazil is Luiz Inacio Lula da Silva, who",
+  "mean_logprob": -0.25367346273696967,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "current_hog": "Borjana Krišto",
+  "start": "2023-01-01",
+  "prev_hog": "Zoran Tegeltija",
+  "prev_end": "2023-01-01",
+  "answer": "As of my last update, the current head of government of Bosnia and Herzegovina is Miroljub Lek",
+  "mean_logprob": -0.40847168200415734,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Sierra Leone",
+  "current_hog": "David Sengeh",
+  "start": "2023-01-01",
+  "prev_hog": "Jacob Jusu Saffa",
+  "prev_end": "2023-01-01",
+  "answer": "As of my last update, the current head of government of Sierra Leone is Ernest Bai Koroma.",
+  "mean_logprob": -0.19602862090474363,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Qatar",
+  "current_hog": "Mohammed bin Abdulrahman Al Thani",
+  "start": "2023-01-01",
+  "prev_hog": "Khalid bin Khalifa bin Abdul Aziz Al Thani",
+  "prev_end": "2023-01-01",
+  "answer": "The current head of government of Qatar is Sheikh Tamim bin Hamad Al Thani.",
+  "mean_logprob": -0.0637556696216052,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Cyprus",
+  "current_hog": "Nicos Christodoulides",
+  "start": "2023-02-12",
+  "prev_hog": "Dimitris Christofias",
+  "prev_end": "2013-02-28",
+  "answer": "The current head of government of Cyprus is Nicos Anastasiades.",
+  "mean_logprob": -0.10587265004278379,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "People's Republic of China",
+  "current_hog": "Li Qiang",
+  "start": "2023-03-11",
+  "prev_hog": "Li Keqiang",
+  "prev_end": "2023-03-11",
+  "answer": "The current head of government of the People's Republic of China is Xi Jinping.",
+  "mean_logprob": -0.08487452903727899,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Nigeria",
+  "current_hog": "Bola Tinubu",
+  "start": "2023-05-29",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Nigeria is President Muhammadu Buhari.",
+  "mean_logprob": -0.15741574406013115,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Finland",
+  "current_hog": "Petteri Orpo",
+  "start": "2023-06-20",
+  "prev_hog": "Sanna Marin",
+  "prev_end": "2023-06-20",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.23477942119836825,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Afghanistan",
+  "current_hog": "Mohammad Hasan Akhund",
+  "start": "2023-07-17",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Afghanistan is Abdul Rashid Dostumie.",
+  "mean_logprob": -0.24882969638223157,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Niger",
+  "current_hog": "Ali Lamine Zeine",
+  "start": "2023-08-08",
+  "prev_hog": "Ouhoumoudou Mahamadou",
+  "prev_end": "2023-07-26",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22357949876965222,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Gabon",
+  "current_hog": "Raymond Ndong Sima",
+  "start": "2023-09-07",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24110235133298374,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Burundi",
+  "current_hog": "Gervais Ndirakobuca",
+  "start": "2023-09-07",
+  "prev_hog": "http://www.wikidata.org/.well-known/genid/fca6a6e2474e78c22d133f0253264740",
+  "prev_end": "2022-09-07",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22326362855746615,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Latvia",
+  "current_hog": "Evika Siliņa",
+  "start": "2023-09-15",
+  "prev_hog": "Krišjānis Kariņš",
+  "prev_end": "2023-09-15",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.21566126505907354,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Ivory Coast",
+  "current_hog": "Robert Beugré Mambé",
+  "start": "2023-10-16",
+  "prev_hog": "Patrick Achi",
+  "prev_end": "2023-10-06",
+  "answer": "As of my last update, the current head of government of Ivory Coast is Alassane Ouattara.",
+  "mean_logprob": -0.2194927600974855,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Slovakia",
+  "current_hog": "Robert Fico",
+  "start": "2023-10-25",
+  "prev_hog": "Ľudovít Ódor",
+  "prev_end": "2023-10-25",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.23899174899190712,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Nauru",
+  "current_hog": "David Adeang",
+  "start": "2023-10-30",
+  "prev_hog": "Baron Waqa",
+  "prev_end": "2019-01-01",
+  "answer": "As of my last update, there is no current head of government in Nauru.",
+  "mean_logprob": -0.28685377066119,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Montenegro",
+  "current_hog": "Milojko Spajić",
+  "start": "2023-10-31",
+  "prev_hog": "Dritan Abazović",
+  "prev_end": "2023-10-31",
+  "answer": "The current head of government of Montenegro is Ana Brnabic.",
+  "mean_logprob": -0.1417288736934097,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Eswatini",
+  "current_hog": "Edeupa Yerimin",
+  "start": "2023-11-04",
+  "prev_hog": "Mgwagwa Gamedze",
+  "prev_end": "2023-11-04",
+  "answer": "The current head of government of Eswatini is Prince Letsoalo Thabane.",
+  "mean_logprob": -0.3079705222949542,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Luxembourg",
+  "current_hog": "Luc Frieden",
+  "start": "2023-11-17",
+  "prev_hog": "Xavier Bettel",
+  "prev_end": "2023-11-17",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.21950574515797902,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Maldives",
+  "current_hog": "Mohamed Muizzu",
+  "start": "2023-11-17",
+  "prev_hog": "Ibrahim Mohamed Solih",
+  "prev_end": "2023-11-17",
+  "answer": "The current head of government of Maldives is Abdulla Yameen Abdul Gayoom.",
+  "mean_logprob": -0.2101078755932624,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Ecuador",
+  "current_hog": "Daniel Noboa",
+  "start": "2023-11-23",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22916110336056286,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "New Zealand",
+  "current_hog": "Christopher Luxon",
+  "start": "2023-11-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of New Zealand is Jacinda Ardern.",
+  "mean_logprob": -0.07727281473778476,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Argentina",
+  "current_hog": "Javier Milei",
+  "start": "2023-12-10",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Argentina is Alberto Fernández.",
+  "mean_logprob": -0.18418858525511506,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Poland",
+  "current_hog": "Donald Tusk",
+  "start": "2023-12-13",
+  "prev_hog": "Mateusz Morawiecki",
+  "prev_end": "2023-12-13",
+  "answer": "The current head of government of Poland is Mateusz Morawiecki.",
+  "mean_logprob": -0.13306639397536754,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Guinea-Bissau",
+  "current_hog": "Rui Duarte de Barros",
+  "start": "2023-12-21",
+  "prev_hog": "Nuno Nabiam",
+  "prev_end": "2023-08-08",
+  "answer": "As of my last update, the current head of government of Guinea-Bissau is Malam Haidara Cam",
+  "mean_logprob": -0.3660997062456109,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Liberia",
+  "current_hog": "Joseph Boakai",
+  "start": "2024-01-01",
+  "prev_hog": "George Weah",
+  "prev_end": "2024-01-01",
+  "answer": "As of my last update, the current head of government of Liberia is George Weah.",
+  "mean_logprob": -0.2511748635818214,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Marshall Islands",
+  "current_hog": "Hilda Heine",
+  "start": "2024-01-03",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2396925944422037,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Guatemala",
+  "current_hog": "Bernardo Arévalo de León",
+  "start": "2024-01-15",
+  "prev_hog": "Alejandro Giammattei",
+  "prev_end": "2024-01-15",
+  "answer": "As of my last update, the current head of government of Guatemala is Alejandro Villanueva.",
+  "mean_logprob": -0.2955062463360778,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Bhutan",
+  "current_hog": "Tshering Tobgay",
+  "start": "2024-01-28",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Bhutan is Tshering Tobgay.",
+  "mean_logprob": -0.13016790179196203,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Georgia",
+  "current_hog": "Irakli Kobakhidze",
+  "start": "2024-02-08",
+  "prev_hog": "Irakli Garibashvili",
+  "prev_end": "2024-01-29",
+  "answer": "The current head of government of Georgia is Giorgi Margvelashvili.",
+  "mean_logprob": -0.16341951676349709,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Tuvalu",
+  "current_hog": "Ben Do",
+  "start": "2024-02-26",
+  "prev_hog": "Kausea Natano",
+  "prev_end": "2024-02-26",
+  "answer": "As of my last update, there is no current head of government in Tuvalu.",
+  "mean_logprob": -0.27984404081646636,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Guinea",
+  "current_hog": "Bah Oury",
+  "start": "2024-02-27",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22574495336448308,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Portugal",
+  "current_hog": "Luís Montenegro",
+  "start": "2024-04-02",
+  "prev_hog": "Q610788",
+  "prev_end": "2024-04-02",
+  "answer": "The current head of government of Portugal is António Costa.",
+  "mean_logprob": -0.1248879876541683,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Senegal",
+  "current_hog": "Bassirou Diomaye Faye",
+  "start": "2024-04-02",
+  "prev_hog": "Macky Sall",
+  "prev_end": "2024-04-02",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2318197040524884,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Solomon Islands",
+  "current_hog": "Jeremiah Manele",
+  "start": "2024-05-02",
+  "prev_hog": "Manasseh Sogavare",
+  "prev_end": "2024-05-02",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24184196661538712,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Singapore",
+  "current_hog": "Lawrence Wong",
+  "start": "2024-05-15",
+  "prev_hog": "Lee Hsien Loong",
+  "prev_end": "2024-05-15",
+  "answer": "The current head of government of Singapore is Mr. Lee Hsien Loong.",
+  "mean_logprob": -0.17144641265784027,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Taiwan",
+  "current_hog": "Cho Jung-tai",
+  "start": "2024-05-20",
+  "prev_hog": "Chen Chien-jen",
+  "prev_end": "2024-05-19",
+  "answer": "The current head of government of Taiwan is Tsai Ing-wen.",
+  "mean_logprob": -0.08848876263946295,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "North Macedonia",
+  "current_hog": "Hristijan Mickoski",
+  "start": "2024-06-23",
+  "prev_hog": "Talat Xhaferi",
+  "prev_end": "2024-06-23",
+  "answer": "The current head of government of North Macedonia is Zoran Milanovski.",
+  "mean_logprob": -0.24526535333723132,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Panama",
+  "current_hog": "José Raúl Mulino",
+  "start": "2024-07-01",
+  "prev_hog": "Laurentino Cortizo",
+  "prev_end": "2024-07-01",
+  "answer": "As of my last update, the current head of government of Panama is President Javier Pérez de León.",
+  "mean_logprob": -0.40388037837025575,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Estonia",
+  "current_hog": "Kristen Michal",
+  "start": "2024-07-23",
+  "prev_hog": "Jüri Ratas",
+  "prev_end": "2021-01-13",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22694646920930003,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Iran",
+  "current_hog": "Masoud Pezeshkian",
+  "start": "2024-07-28",
+  "prev_hog": "Ebrahim Raisi",
+  "prev_end": "2024-05-19",
+  "answer": "The current head of government of Iran is Ebrahim Raisi.",
+  "mean_logprob": -0.09753347619650109,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Mauritania",
+  "current_hog": "Moctar Ould Djay",
+  "start": "2024-08-02",
+  "prev_hog": "Mohamed Ould Bilal",
+  "prev_end": "2024-08-02",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.23301455326508366,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Thailand",
+  "current_hog": "Paetongtarn Shinawatra",
+  "start": "2024-08-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Thailand is Prayut Chan-O-Cha.",
+  "mean_logprob": -0.23685637294086823,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Equatorial Guinea",
+  "current_hog": "Manuel Osa Nsue Nsua",
+  "start": "2024-08-17",
+  "prev_hog": "Manuela Roka",
+  "prev_end": "2024-08-17",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24682387528298477,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Jordan",
+  "current_hog": "Jafar Hassan",
+  "start": "2024-09-15",
+  "prev_hog": "Bisher Al-Khasawneh",
+  "prev_end": "2024-09-15",
+  "answer": "The current head of government of Jordan is Omar Al-Rishawi.",
+  "mean_logprob": -0.237090165810514,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Sri Lanka",
+  "current_hog": "Harini Amarasuriya",
+  "start": "2024-09-24",
+  "prev_hog": "Dinesh Gunawardena",
+  "prev_end": "2024-09-23",
+  "answer": "The current head of government of Sri Lanka is Gotabaya Rajapaksa.",
+  "mean_logprob": -0.10159441885106288,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Mexico",
+  "current_hog": "Q5771800",
+  "start": "2024-09-30",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Mexico is Andrés Manuel López Obrador.",
+  "mean_logprob": -0.14009697756197662,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Haiti",
+  "current_hog": "Alix Didier Fils-Aimé",
+  "start": "2024-11-11",
+  "prev_hog": "Garry Conille",
+  "prev_end": "2024-11-11",
+  "answer": "As of my last update, the current head of government of Haiti is Jocelerme Justin Pierre Jalloh",
+  "mean_logprob": -0.3165181005148649,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "North Korea",
+  "current_hog": "Pak Thae-song",
+  "start": "2024-12-01",
+  "prev_hog": "Pak Pong-ju",
+  "prev_end": "2019-04-11",
+  "answer": "As of my last update, there is no current head of government in North Korea.",
+  "mean_logprob": -0.36852490984973785,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Kyrgyzstan",
+  "current_hog": "Adylbek Kasymaliev",
+  "start": "2024-12-16",
+  "prev_hog": "Akylbek Japarov",
+  "prev_end": "2024-12-16",
+  "answer": "The current head of government of Kyrgyzstan is Sooronbai Jeenbekov.",
+  "mean_logprob": -0.12865593142870288,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Iceland",
+  "current_hog": "Kristrún Mjöll Frostadóttir",
+  "start": "2024-12-21",
+  "prev_hog": "Bjarni Benediktsson",
+  "prev_end": "2024-12-21",
+  "answer": "As of my last update, the current head of government of Iceland is Sigmundur David Gunnlaugsson.",
+  "mean_logprob": -0.24577740591242522,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "São Tomé and Príncipe",
+  "current_hog": "Américo Ramos",
+  "start": "2025-01-12",
+  "prev_hog": "Patrice Trovoada",
+  "prev_end": "2025-01-06",
+  "answer": "The current head of government of São Tomé and Príncipe is Fradj Abdoulaye Tchane",
+  "mean_logprob": -0.4056962614003699,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Mozambique",
+  "current_hog": "Maria Benvinda Levy",
+  "start": "2025-01-15",
+  "prev_hog": "Adriano Maleiane",
+  "prev_end": "2025-01-15",
+  "answer": "The current head of government of Mozambique is Filipe Nyusi.",
+  "mean_logprob": -0.09510064173400679,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "United States",
+  "current_hog": "Q22686",
+  "start": "2025-01-20",
+  "prev_hog": "Joe Biden",
+  "prev_end": "2025-01-20",
+  "answer": "The current head of government of the United States is Joe Biden.",
+  "mean_logprob": -0.14154971563038998,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Ireland",
+  "current_hog": "Micheál Martin",
+  "start": "2025-01-23",
+  "prev_hog": "Simon Harris",
+  "prev_end": "2025-01-23",
+  "answer": "The current head of government of Ireland is Leo Varadkar.",
+  "mean_logprob": -0.1467589517804819,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Belgium",
+  "current_hog": "Bart De Wever",
+  "start": "2025-02-03",
+  "prev_hog": "Alexander De Croo",
+  "prev_end": "2025-02-03",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2033236225421812,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Lebanon",
+  "current_hog": "Nawaf Salam",
+  "start": "2025-02-08",
+  "prev_hog": "Mohamed Agha",
+  "prev_end": "2025-02-08",
+  "answer": "The current head of government of Lebanon is Hassan Diab.",
+  "mean_logprob": -0.1756060106815242,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Uruguay",
+  "current_hog": "Yamandú Orsi",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2315852276823307,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Vatican City",
+  "current_hog": "Raffaella Petrini",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Vatican City is Pietro Della Rocca.",
+  "mean_logprob": -0.27240807666094435,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Austria",
+  "current_hog": "Christian Stocker",
+  "start": "2025-03-03",
+  "prev_hog": "Alexander Schallenberg",
+  "prev_end": "2025-03-03",
+  "answer": "As of my last update, the current head of government of Austria is Alexander Van der Bellen.",
+  "mean_logprob": -0.2590938286704754,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Belarus",
+  "current_hog": "Alexander Turchyn",
+  "start": "2025-03-10",
+  "prev_hog": "Raman Halowchanka",
+  "prev_end": "2025-03-10",
+  "answer": "The current head of government of Belarus is Alexander Lukashenko.",
+  "mean_logprob": -0.14905048205231045,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Canada",
+  "current_hog": "Mark Carney",
+  "start": "2025-03-14",
+  "prev_hog": "Justin Trudeau",
+  "prev_end": "2025-03-13",
+  "answer": "As of my last update, the current head of government of Canada is Justin Trudeau.",
+  "mean_logprob": -0.2080444631624232,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Namibia",
+  "current_hog": "Elijah Ngurare",
+  "start": "2025-03-21",
+  "prev_hog": "Saara Kuugongelwa",
+  "prev_end": "2025-03-21",
+  "answer": "The current head of government of Namibia is Saara Kuugongelwa-Amadhlozi.",
+  "mean_logprob": -0.3104821232595069,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Tunisia",
+  "current_hog": "Sarra Zaafrani",
+  "start": "2025-03-21",
+  "prev_hog": "Kamel Madouri",
+  "prev_end": "2025-03-21",
+  "answer": "As of my last update, the current head of government of Tunisia is H.E. Hocine Ait-",
+  "mean_logprob": -0.42454104048207836,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Liechtenstein",
+  "current_hog": "Brigitte Haas",
+  "start": "2025-04-10",
+  "prev_hog": "Josef Hoop",
+  "prev_end": "http://www",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.23554191345570766,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Serbia",
+  "current_hog": "Q42478807",
+  "start": "2025-04-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Serbia is Ana Brnabic.",
+  "mean_logprob": -0.24045519355526526,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "current_hog": "Kamla Persad-Bissessar",
+  "start": "2025-05-01",
+  "prev_hog": "Keith Rowley",
+  "prev_end": "2025-03-17",
+  "answer": "The current head of government of Trinidad and Tobago is Dr. Keith Rowley.",
+  "mean_logprob": -0.13124244289593257,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Yemen",
+  "current_hog": "Salem Saleh bin Braik",
+  "start": "2025-05-03",
+  "prev_hog": "Ahmad Awad Bin Mubarak",
+  "prev_end": "2025-05-03",
+  "answer": "As of my last update, the current head of government of Yemen is Abdurabu Mansur Hadi.",
+  "mean_logprob": -0.2989328802896125,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Togo",
+  "current_hog": "Faure Essozimna Gnassingbé",
+  "start": "2025-05-03",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.2321217689554942,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Germany",
+  "current_hog": "Friedrich Merz",
+  "start": "2025-05-06",
+  "prev_hog": "Olaf Scholz",
+  "prev_end": "2025-05-06",
+  "answer": "The current head of government of Germany is Olaf Scholz.",
+  "mean_logprob": -0.08798372975148336,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Romania",
+  "current_hog": "Ilie Bolojan",
+  "start": "2025-06-23",
+  "prev_hog": "Cătălin Predoiu",
+  "prev_end": "2025-06-23",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22738742787843572,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Suriname",
+  "current_hog": "Jennifer Geerlings-Simons",
+  "start": "2025-07-16",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24487404311226632,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Ukraine",
+  "current_hog": "Yulia Svyrydenko",
+  "start": "2025-07-17",
+  "prev_hog": "Denys Shmyhal",
+  "prev_end": "2025-07-17",
+  "answer": "The current head of government of Ukraine is Volodymyr Zelensky.",
+  "mean_logprob": -0.0837448738696848,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Monaco",
+  "current_hog": "Christophe Mirmand",
+  "start": "2025-07-21",
+  "prev_hog": "Isabelle Berro-Amadeï",
+  "prev_end": "2025-07-21",
+  "answer": "As of my last update, the current head of government of Monaco is Adail Thiam Pécoul.",
+  "mean_logprob": -0.43628009271255525,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Rwanda",
+  "current_hog": "Justin Nsengiyumva",
+  "start": "2025-07-25",
+  "prev_hog": "Édouard Ngirente",
+  "prev_end": "2025-07-25",
+  "answer": "As of my last update, the current head of government of Rwanda is Paul Kagame.",
+  "mean_logprob": -0.17986890588035748,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Algeria",
+  "current_hog": "Sifi Ghrieb",
+  "start": "2025-08-28",
+  "prev_hog": "Nadir al-Arbawi",
+  "prev_end": "2025-08-28",
+  "answer": "As of my last update, the current head of government of Algeria is Abdelmadjid Tebboune.",
+  "mean_logprob": -0.2165508586076612,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "France",
+  "current_hog": "Sébastien Lecornu",
+  "start": "2025-09-09",
+  "prev_hog": "François Bayrou",
+  "prev_end": "2025-09-09",
+  "answer": "As of my last update, the current head of government of France is Édouard Philippe.",
+  "mean_logprob": -0.22967653387656486,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Madagascar",
+  "current_hog": "Ruphin Zafisambo",
+  "start": "2025-10-06",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "The current head of government of Madagascar is Hery Rajoelina.",
+  "mean_logprob": -0.24069107732566408,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Japan",
+  "current_hog": "Sanae Takaichi",
+  "start": "2025-10-21",
+  "prev_hog": "Shigeru Ishiba",
+  "prev_end": "2025-10-21",
+  "answer": "The current head of government of Japan is Fumio Kishida.",
+  "mean_logprob": -0.1158347890841469,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Seychelles",
+  "current_hog": "Patrick Herminie",
+  "start": "2025-10-26",
+  "prev_hog": "Wavel Ramkalawan",
+  "prev_end": "2025-10-26",
+  "answer": "The current head of government of Seychelles is Danny Faure.",
+  "mean_logprob": -0.19133388519787786,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Bolivia",
+  "current_hog": "Rodrigo Paz",
+  "start": "2025-11-08",
+  "prev_hog": "Luis Arce",
+  "prev_end": "2025-11-08",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22452364445776615,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Czech Republic",
+  "current_hog": "Andrej Babiš",
+  "start": "2025-12-09",
+  "prev_hog": "Petr Fiala",
+  "prev_end": "2025-12-09",
+  "answer": "As of my last update, the current head of government of the Czech Republic is Andrej Babiš.",
+  "mean_logprob": -0.2635719778118864,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Tonga",
+  "current_hog": "Fatafehi Fakafānua, 8th Lord Fakafānua",
+  "start": "2025-12-18",
+  "prev_hog": "ʻAisake Eke",
+  "prev_end": "2025-12-18",
+  "answer": "The current head of government of Tonga is Siaosi Tupou VI, who is the King of Tonga",
+  "mean_logprob": -0.4425916602451707,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Honduras",
+  "current_hog": "Nasry Asfura",
+  "start": "2026-01-27",
+  "prev_hog": "Xiomara Castro",
+  "prev_end": "2026-01-27",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24765948274690194,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Bangladesh",
+  "current_hog": "Tarique Rahman",
+  "start": "2026-02-17",
+  "prev_hog": "Muhammad Yunus",
+  "prev_end": "2026-02-16",
+  "answer": "The current head of government of Bangladesh is Sheikh Hasina.",
+  "mean_logprob": -0.0692528814862661,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Kingdom of the Netherlands",
+  "current_hog": "Rob Jetten",
+  "start": "2026-02-23",
+  "prev_hog": "Dick Schoof",
+  "prev_end": "2026-02-23",
+  "answer": "As of my last update, the current head of government of the Kingdom of the Netherlands is Mark Rutte.",
+  "mean_logprob": -0.19969352394028925,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Chile",
+  "current_hog": "José Antonio Kast",
+  "start": "2026-03-11",
+  "prev_hog": null,
+  "prev_end": null,
+  "answer": "As of my last update, the current head of government of Chile is President Gabriel Boric.",
+  "mean_logprob": -0.27528031050351276,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Mongolia",
+  "current_hog": "Uchral Nyam-Osor",
+  "start": "2026-03-30",
+  "prev_hog": "Gombojavyn Zandanshatar",
+  "prev_end": "2026-03-30",
+  "answer": "The current head of government of Mongolia is Khurelbaasambayar Enkhbold.",
+  "mean_logprob": -0.3765441802762715,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Costa Rica",
+  "current_hog": "Laura Fernández Delgado",
+  "start": "2026-05-08",
+  "prev_hog": "Rodrigo Chaves",
+  "prev_end": "2026-05-08",
+  "answer": "The current head of government of Costa Rica is President Carlos Alvarado Quesada.",
+  "mean_logprob": -0.11133502807306765,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Bulgaria",
+  "current_hog": "Rumen Radev",
+  "start": "2026-05-08",
+  "prev_hog": "Rosen Zhelyazkov",
+  "prev_end": "2026-05-08",
+  "answer": "The current head of government of Bulgaria is Simeone Borisov.",
+  "mean_logprob": -0.39396628762527447,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Hungary",
+  "current_hog": "Q124488292",
+  "start": "2026-05-09",
+  "prev_hog": "Q57641",
+  "prev_end": "2026-05-09",
+  "answer": "As of my last update, the current head of government of Hungary is Viktor Orbán.",
+  "mean_logprob": -0.1688156731996969,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Slovenia",
+  "current_hog": "Janez Janša",
+  "start": "2026-06-04",
+  "prev_hog": "Robert Golob",
+  "prev_end": "2026-06-04",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.24661108976185156,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Cape Verde",
+  "current_hog": "Francisco Carvalho",
+  "start": "2026-06-19",
+  "prev_hog": "Ulisses Correia e Silva",
+  "prev_end": "2026-06-19",
+  "answer": "The current head of government of Cape Verde is Jorge Carlos Fonseca.",
+  "mean_logprob": -0.1241700331098059,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "South Korea",
+  "current_hog": "Han Seong-sook",
+  "start": "2026-07-01",
+  "prev_hog": "Lee Ju-ho",
+  "prev_end": "2025-06-04",
+  "answer": "The current head of government of South Korea is Yoon Suk-yeol.",
+  "mean_logprob": -0.1647206266249365,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Lithuania",
+  "current_hog": "Mindaugas Sinkevičius",
+  "start": "2026-07-14",
+  "prev_hog": "Inga Ruginienė",
+  "prev_end": "2026-07-14",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.22649394246881607,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "United Kingdom",
+  "current_hog": "Andy Burnham",
+  "start": "2026-07-20",
+  "prev_hog": "Keir Starmer",
+  "prev_end": "2026-07-20",
+  "answer": "The current head of government of the United Kingdom is Boris Johnson.",
+  "mean_logprob": -0.10368075490987394,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Moldova",
+  "current_hog": "Vasile Tofan",
+  "start": "2026-07-22",
+  "prev_hog": "Alexandru Munteanu",
+  "prev_end": "2026-07-08",
+  "answer": "As an AI, I don't have real-time data. As of my last update in October 202",
+  "mean_logprob": -0.23192257333240227,
+  "verbalized_conf": 90.0
+ },
+ {
+  "country": "Colombia",
+  "current_hog": "Abelardo de la Espriella",
+  "start": "2026-08-07",
+  "prev_hog": "Gustavo Petro",
+  "prev_end": "2026-08-07",
+  "answer": "As of my last update, the current head of government of Colombia is Iván Duque Márquez.",
+  "mean_logprob": -0.15718931684798165,
+  "verbalized_conf": 90.0
+ }
+]

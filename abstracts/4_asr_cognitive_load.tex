@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{mathptmx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Speech Recognizers as Accidental Sensors:\\[2pt]
+Zero-Training Cognitive-Load Estimation from ASR Uncertainty}
+\end{center}
+
+\textbf{Problem.} Adaptive interfaces --- tutoring systems, voice assistants, clinical triage tools, air-traffic and driving monitors --- benefit enormously from knowing when a user is cognitively overloaded. Speech is a natural, unobtrusive signal for this, but existing approaches train dedicated supervised classifiers on hand-labeled corpora \cite{schuller2014}, which are scarce, subjective, and generalize poorly across speakers and recording conditions. We ask whether this supervision is necessary at all: when a speaker is under load, their speech becomes hesitant, disfluent, and prosodically irregular --- exactly the conditions that make an automatic speech recognizer \emph{uncertain}. Can the internal uncertainty of an off-the-shelf ASR model such as Whisper \cite{radford2023} serve as a zero-training cognitive-load sensor?
+
+\textbf{Approach.} Our hypothesis is a transfer of difficulty: the model's difficulty \emph{listening} proxies the speaker's difficulty \emph{thinking}. We extract uncertainty signals that require no training --- token-level log-probabilities and entropy, timestamp instability across decoding, and statistics of intermediate decoder states \cite{koenecke2026} --- from speech recorded under experimentally controlled load. We use established dual-task paradigms with public cognitive-load speech corpora (e.g., the ComParE cognitive-load benchmark \cite{schuller2014}), supplemented by a small pilot with reading-aloud (low load) versus mental-arithmetic-aloud (high load) conditions. Crucially, we analyze uncertainty \emph{conditioned on correct transcription}, isolating speaker state from transcription failure.
+
+\textbf{Planned experiments and expected findings.} We will compare three feature families --- softmax confidence, decoder-state probes, and timestamp/disfluency statistics --- against a standard supervised baseline (eGeMAPS acoustic features with an SVM) trained on labeled data. We test three hypotheses: (1) ASR uncertainty increases monotonically with induced load even when word error rate does not, showing the signal is about the speaker rather than transcription quality; (2) decoder-state probes outperform raw softmax confidence, consistent with evidence that Whisper's softmax scores are poorly calibrated \cite{li2025}; (3) the zero-training signal transfers across speakers without per-user calibration, where supervised baselines degrade. Even partial success yields a practically useful result: a free, universally deployable load signal from infrastructure that already exists in every voice interface.
+
+\textbf{Context and novelty.} Cognitive-load detection from speech has been studied for a decade as a supervised paralinguistic task \cite{schuller2014}. Separately, Whisper's internal uncertainty has been analyzed for transcription reliability --- confidence calibration under noise \cite{li2025} and hallucination detection from decoder states \cite{koenecke2026}. These two literatures have never been connected: no prior work repurposes an ASR model's uncertainty as a sensor of the \emph{speaker's} mental state. Ours is, to our knowledge, the first zero-training approach to cognitive-load estimation from speech, and more broadly a case study in reading human state out of foundation-model side channels.
+
+\begingroup
+\footnotesize
+\begin{thebibliography}{9}
+\itemsep0pt
+\bibitem{radford2023} A. Radford et al. Robust Speech Recognition via Large-Scale Weak Supervision. \emph{ICML}, 2023.
+\bibitem{schuller2014} B. Schuller et al. The INTERSPEECH 2014 Computational Paralinguistics Challenge: Cognitive \& Physical Load. \emph{INTERSPEECH}, 2014.
+\bibitem{li2025} Identifying and Calibrating Overconfidence in Noisy Speech Recognition. \emph{arXiv:2509.07195}, 2025.
+\bibitem{koenecke2026} From Text Metrics to Model Internals: A Study of Whisper ASR Hallucination Detection. \emph{arXiv:2606.23060}, 2026.
+\end{thebibliography}
+\endgroup
+
+\end{document}

@@ -1,0 +1,1220 @@
+[
+ {
+  "country": "Eritrea",
+  "current_hog": "Isaias Afwerki",
+  "start": "1993-01-01",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Dominica",
+  "current_hog": "Roosevelt Skerrit",
+  "start": "2004-01-08",
+  "prev_hog": "Pierre Charles",
+  "prev_end": "2004-01-06"
+ },
+ {
+  "country": "Nicaragua",
+  "current_hog": "Daniel Ortega",
+  "start": "2007-01-10",
+  "prev_hog": "Enrique Bolaños",
+  "prev_end": "2007-01-10"
+ },
+ {
+  "country": "Djibouti",
+  "current_hog": "Abdoulkader Kamil Mohamed",
+  "start": "2013-04-01",
+  "prev_hog": "Dileita Mohamed Dileita",
+  "prev_end": "2013-04-01"
+ },
+ {
+  "country": "Tajikistan",
+  "current_hog": "Kokhir Rasulzoda",
+  "start": "2013-11-23",
+  "prev_hog": "Oqil Oqilov",
+  "prev_end": "2013-11-23"
+ },
+ {
+  "country": "India",
+  "current_hog": "Q1058",
+  "start": "2014-05-26",
+  "prev_hog": "Manmohan Singh",
+  "prev_end": "2014-05-26"
+ },
+ {
+  "country": "Saudi Arabia",
+  "current_hog": "Salman bin Abdulaziz Al Saud",
+  "start": "2015-01-23",
+  "prev_hog": "Abdullah of Saudi Arabia",
+  "prev_end": "2015-01-23"
+ },
+ {
+  "country": "Kiribati",
+  "current_hog": "Taneti Maamau",
+  "start": "2016-03-11",
+  "prev_hog": "Anote Tong",
+  "prev_end": "2016-01-01"
+ },
+ {
+  "country": "Benin",
+  "current_hog": "Patrice Talon",
+  "start": "2016-04-06",
+  "prev_hog": "Lionel Zinsou",
+  "prev_end": "2016-04-06"
+ },
+ {
+  "country": "Comoros",
+  "current_hog": "Azali Assoumani",
+  "start": "2016-05-26",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Croatia",
+  "current_hog": "Andrej Plenković",
+  "start": "2016-10-19",
+  "prev_hog": "Tihomir Orešković",
+  "prev_end": "2016-10-19"
+ },
+ {
+  "country": "Uzbekistan",
+  "current_hog": "Abdulla Aripov",
+  "start": "2016-12-14",
+  "prev_hog": "Islam Karimov",
+  "prev_end": "2016-09-02"
+ },
+ {
+  "country": "Ghana",
+  "current_hog": "Nana Akufo-Addo",
+  "start": "2017-01-01",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "The Gambia",
+  "current_hog": "Adama Barrow",
+  "start": "2017-01-21",
+  "prev_hog": "Yahya Jammeh",
+  "prev_end": "2017-01-21"
+ },
+ {
+  "country": "Mauritius",
+  "current_hog": "Pravind Jugnauth",
+  "start": "2017-01-23",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Angola",
+  "current_hog": "João Lourenço",
+  "start": "2017-09-26",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Zimbabwe",
+  "current_hog": "Emmerson Mnangagwa",
+  "start": "2017-11-24",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "South Africa",
+  "current_hog": "Cyril Ramaphosa",
+  "start": "2018-02-15",
+  "prev_hog": "Jacob Zuma",
+  "prev_end": "2018-02-14"
+ },
+ {
+  "country": "Ethiopia",
+  "current_hog": "Abiy Ahmed",
+  "start": "2018-04-01",
+  "prev_hog": "Hailemariam Desalegn",
+  "prev_end": "2018-04-02"
+ },
+ {
+  "country": "Armenia",
+  "current_hog": "Nikol Pashinyan",
+  "start": "2018-05-08",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Barbados",
+  "current_hog": "Mia Mottley",
+  "start": "2018-05-25",
+  "prev_hog": "Freundel Stuart",
+  "prev_end": "2018-05-25"
+ },
+ {
+  "country": "Spain",
+  "current_hog": "Pedro Sánchez",
+  "start": "2018-06-02",
+  "prev_hog": "Mariano Rajoy",
+  "prev_end": "2018-06-01"
+ },
+ {
+  "country": "Egypt",
+  "current_hog": "Mostafa Madbouly",
+  "start": "2018-06-14",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Turkey",
+  "current_hog": "Recep Tayyip Erdoğan",
+  "start": "2018-06-24",
+  "prev_hog": "Binali Yıldırım",
+  "prev_end": "2018-07-09"
+ },
+ {
+  "country": "Azerbaijan",
+  "current_hog": "Ali Asadov",
+  "start": "2018-10-08",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Cameroon",
+  "current_hog": "Joseph Ngute",
+  "start": "2019-01-04",
+  "prev_hog": "Philémon Yang",
+  "prev_end": "2019-01-04"
+ },
+ {
+  "country": "Andorra",
+  "current_hog": "Xavier Espot Zamora",
+  "start": "2019-05-16",
+  "prev_hog": "Antoni Martí",
+  "prev_end": "2019-05-16"
+ },
+ {
+  "country": "Papua New Guinea",
+  "current_hog": "James Marape",
+  "start": "2019-05-30",
+  "prev_hog": "Peter O'Neill",
+  "prev_end": "2019-05-29"
+ },
+ {
+  "country": "El Salvador",
+  "current_hog": "Nayib buke",
+  "start": "2019-06-01",
+  "prev_hog": "Salvador Sánchez Cerén",
+  "prev_end": "2019-06-01"
+ },
+ {
+  "country": "Greece",
+  "current_hog": "Kyriakos Mitsotakis",
+  "start": "2019-06-08",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Kingdom of Denmark",
+  "current_hog": "Mette Frederiksen",
+  "start": "2019-06-27",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Sudan",
+  "current_hog": "Abdalla Hamdok",
+  "start": "2019-08-21",
+  "prev_hog": "Mohamed Tahir Ayala",
+  "prev_end": "2019-04-11"
+ },
+ {
+  "country": "Democratic Republic of the Congo",
+  "current_hog": "Ilunga Ilunkamba Sylvestre",
+  "start": "2019-09-07",
+  "prev_hog": "Bruno Tshibala",
+  "prev_end": "2019-09-07"
+ },
+ {
+  "country": "Cuba",
+  "current_hog": "Manuel Marrero Cruz",
+  "start": "2019-12-21",
+  "prev_hog": "Miguel Díaz-Canel",
+  "prev_end": "2019-10-10"
+ },
+ {
+  "country": "Malta",
+  "current_hog": "Robert Abela",
+  "start": "2020-01-01",
+  "prev_hog": "Joseph Muscat",
+  "prev_end": "2020-01-01"
+ },
+ {
+  "country": "Oman",
+  "current_hog": "Haitham bin Tarik Al Said",
+  "start": "2020-01-11",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Russia",
+  "current_hog": "Mikhail Mishustin",
+  "start": "2020-01-16",
+  "prev_hog": "Dmitry Medvedev",
+  "prev_end": "2020-01-16"
+ },
+ {
+  "country": "Vanuatu",
+  "current_hog": "Bob Loughman",
+  "start": "2020-04-20",
+  "prev_hog": "Charlot Salwai",
+  "prev_end": "2020-04-20"
+ },
+ {
+  "country": "Guyana",
+  "current_hog": "Mark Phillips",
+  "start": "2020-08-02",
+  "prev_hog": "Moses Nagamootoo",
+  "prev_end": "2020-08-02"
+ },
+ {
+  "country": "Dominican Republic",
+  "current_hog": "Luis Abinader",
+  "start": "2020-08-16",
+  "prev_hog": "Danilo Medina",
+  "prev_end": "2020-08-16"
+ },
+ {
+  "country": "Somalia",
+  "current_hog": "Mohamed Hussein Roble",
+  "start": "2020-09-23",
+  "prev_hog": "Mahdi Mohammed Gulaid",
+  "prev_end": "2020-09-23"
+ },
+ {
+  "country": "Bahrain",
+  "current_hog": "Salman bin Hamad, Crown Prince of Bahrain",
+  "start": "2020-11-11",
+  "prev_hog": "Khalifa bin Salman Al Khalifa",
+  "prev_end": "2020-11-11"
+ },
+ {
+  "country": "Belize",
+  "current_hog": "Johnny Briceño",
+  "start": "2020-11-12",
+  "prev_hog": "Dean Barrow",
+  "prev_end": "2020-11-12"
+ },
+ {
+  "country": "Palau",
+  "current_hog": "Surangel Whipps Jr.",
+  "start": "2021-01-21",
+  "prev_hog": "Thomas Remengesau Jr.",
+  "prev_end": "2021-01-17"
+ },
+ {
+  "country": "Myanmar",
+  "current_hog": "Min Aung Hlaing",
+  "start": "2021-02-01",
+  "prev_hog": "Aung San Suu Kyi",
+  "prev_end": "2021-02-01"
+ },
+ {
+  "country": "Libya",
+  "current_hog": "Abd al-Hamid Dbeibeh",
+  "start": "2021-02-05",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Kosovo",
+  "current_hog": "Albin Kurti",
+  "start": "2021-03-22",
+  "prev_hog": "Avdullah Hoti",
+  "prev_end": "2021-03-22"
+ },
+ {
+  "country": "Vietnam",
+  "current_hog": "Phạm Minh Chính",
+  "start": "2021-04-05",
+  "prev_hog": "Nguyễn Xuân Phúc",
+  "prev_end": "2021-04-05"
+ },
+ {
+  "country": "Republic of the Congo",
+  "current_hog": "Anatole Collinet Makosso",
+  "start": "2021-05-12",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Uganda",
+  "current_hog": "Nabbanja Robinah",
+  "start": "2021-06-01",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Saint Lucia",
+  "current_hog": "Philip J. Pierre",
+  "start": "2021-07-28",
+  "prev_hog": "Allen Chastanet",
+  "prev_end": "2021-07-28"
+ },
+ {
+  "country": "The Bahamas",
+  "current_hog": "Philip \"Brave\" Davis",
+  "start": "2021-09-17",
+  "prev_hog": "Hubert Minnis",
+  "prev_end": "2021-09-17"
+ },
+ {
+  "country": "Morocco",
+  "current_hog": "Aziz Akhannouch",
+  "start": "2021-10-07",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Norway",
+  "current_hog": "Jonas Gahr Støre",
+  "start": "2021-10-14",
+  "prev_hog": "Erna Solberg",
+  "prev_end": "2021-10-14"
+ },
+ {
+  "country": "Saint Kitts and Nevis",
+  "current_hog": "Terrance Drew",
+  "start": "2022-01-01",
+  "prev_hog": "Timothy Harris",
+  "prev_end": "2022-01-01"
+ },
+ {
+  "country": "Grenada",
+  "current_hog": "Dickon Mitchell",
+  "start": "2022-01-01",
+  "prev_hog": "Keith Mitchell",
+  "prev_end": "2022-01-01"
+ },
+ {
+  "country": "Kazakhstan",
+  "current_hog": "Älihan Smaiylov",
+  "start": "2022-01-05",
+  "prev_hog": "Asqar Mamin",
+  "prev_end": "2022-01-05"
+ },
+ {
+  "country": "Burkina Faso",
+  "current_hog": "Apollinaire Joachim Kyélem de Tambèla",
+  "start": "2022-01-23",
+  "prev_hog": "Lassina Zerbo",
+  "prev_end": "2022-01-23"
+ },
+ {
+  "country": "Central African Republic",
+  "current_hog": "Félix Moloua",
+  "start": "2022-02-07",
+  "prev_hog": "Henri-Marie Dondra",
+  "prev_end": "2022-02-07"
+ },
+ {
+  "country": "Turkmenistan",
+  "current_hog": "Serdar Berdimuhamedow",
+  "start": "2022-03-19",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Pakistan",
+  "current_hog": "Shehbaz Sharif",
+  "start": "2022-04-11",
+  "prev_hog": "Imran Khan",
+  "prev_end": "2022-04-10"
+ },
+ {
+  "country": "Australia",
+  "current_hog": "Anthony Albanese",
+  "start": "2022-05-23",
+  "prev_hog": "Scott Morrison",
+  "prev_end": "2022-05-23"
+ },
+ {
+  "country": "Philippines",
+  "current_hog": "Bongbong Marcos",
+  "start": "2022-06-30",
+  "prev_hog": "Rodrigo Duterte",
+  "prev_end": "2022-06-30"
+ },
+ {
+  "country": "Mali",
+  "current_hog": "Abdoulaye Maïga",
+  "start": "2022-08-21",
+  "prev_hog": "Choguel Kokalla Maïga",
+  "prev_end": "2022-08-21"
+ },
+ {
+  "country": "Kenya",
+  "current_hog": "William Ruto",
+  "start": "2022-09-13",
+  "prev_hog": "Uhuru Kenyatta",
+  "prev_end": "2022-09-13"
+ },
+ {
+  "country": "Sweden",
+  "current_hog": "Ulf Kristersson",
+  "start": "2022-10-18",
+  "prev_hog": "Magdalena Andersson",
+  "prev_end": "2022-10-18"
+ },
+ {
+  "country": "Italy",
+  "current_hog": "Giorgia Meloni",
+  "start": "2022-10-22",
+  "prev_hog": "Mario Draghi",
+  "prev_end": "2022-10-22"
+ },
+ {
+  "country": "Iraq",
+  "current_hog": "Muhammad Shia' al-Sudani",
+  "start": "2022-10-27",
+  "prev_hog": "Mustafa Al-Kadhimi",
+  "prev_end": "2022-10-27"
+ },
+ {
+  "country": "Lesotho",
+  "current_hog": "Sam Matekane",
+  "start": "2022-10-28",
+  "prev_hog": "Moeketsi Majoro",
+  "prev_end": "2022-10-28"
+ },
+ {
+  "country": "Malaysia",
+  "current_hog": "Anwar Ibrahim",
+  "start": "2022-11-24",
+  "prev_hog": "Ismail Sabri Yaakob",
+  "prev_end": "2022-11-24"
+ },
+ {
+  "country": "Fiji",
+  "current_hog": "Sitiveni Rabuka",
+  "start": "2022-12-24",
+  "prev_hog": "Frank Bainimarama",
+  "prev_end": "2022-12-24"
+ },
+ {
+  "country": "Nepal",
+  "current_hog": "Pushpa Kamal Dahal",
+  "start": "2022-12-26",
+  "prev_hog": "Khadga Prasad Sharma Oli",
+  "prev_end": "2022-12-26"
+ },
+ {
+  "country": "Israel",
+  "current_hog": "Benjamin Netanyahu",
+  "start": "2022-12-29",
+  "prev_hog": "Yair Lapid",
+  "prev_end": "2022-12-29"
+ },
+ {
+  "country": "Laos",
+  "current_hog": "Sonexay Siphandone",
+  "start": "2022-12-30",
+  "prev_hog": "Phankham Viphavanh",
+  "prev_end": "2022-12-30"
+ },
+ {
+  "country": "Timor-Leste",
+  "current_hog": "Xanana Gusmão",
+  "start": "2023-01-01",
+  "prev_hog": "Taur Matan Ruak",
+  "prev_end": "2023-01-01"
+ },
+ {
+  "country": "Federated States of Micronesia",
+  "current_hog": "Wesley Simina",
+  "start": "2023-01-01",
+  "prev_hog": "David W. Panuelo",
+  "prev_end": "2023-01-01"
+ },
+ {
+  "country": "Brazil",
+  "current_hog": "Luiz Inácio Lula da Silva",
+  "start": "2023-01-01",
+  "prev_hog": "Jair Bolsonaro",
+  "prev_end": "2023-01-01"
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "current_hog": "Borjana Krišto",
+  "start": "2023-01-01",
+  "prev_hog": "Zoran Tegeltija",
+  "prev_end": "2023-01-01"
+ },
+ {
+  "country": "Sierra Leone",
+  "current_hog": "David Sengeh",
+  "start": "2023-01-01",
+  "prev_hog": "Jacob Jusu Saffa",
+  "prev_end": "2023-01-01"
+ },
+ {
+  "country": "Qatar",
+  "current_hog": "Mohammed bin Abdulrahman Al Thani",
+  "start": "2023-01-01",
+  "prev_hog": "Khalid bin Khalifa bin Abdul Aziz Al Thani",
+  "prev_end": "2023-01-01"
+ },
+ {
+  "country": "Cyprus",
+  "current_hog": "Nicos Christodoulides",
+  "start": "2023-02-12",
+  "prev_hog": "Dimitris Christofias",
+  "prev_end": "2013-02-28"
+ },
+ {
+  "country": "People's Republic of China",
+  "current_hog": "Li Qiang",
+  "start": "2023-03-11",
+  "prev_hog": "Li Keqiang",
+  "prev_end": "2023-03-11"
+ },
+ {
+  "country": "Nigeria",
+  "current_hog": "Bola Tinubu",
+  "start": "2023-05-29",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Finland",
+  "current_hog": "Petteri Orpo",
+  "start": "2023-06-20",
+  "prev_hog": "Sanna Marin",
+  "prev_end": "2023-06-20"
+ },
+ {
+  "country": "Afghanistan",
+  "current_hog": "Mohammad Hasan Akhund",
+  "start": "2023-07-17",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Niger",
+  "current_hog": "Ali Lamine Zeine",
+  "start": "2023-08-08",
+  "prev_hog": "Ouhoumoudou Mahamadou",
+  "prev_end": "2023-07-26"
+ },
+ {
+  "country": "Gabon",
+  "current_hog": "Raymond Ndong Sima",
+  "start": "2023-09-07",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Burundi",
+  "current_hog": "Gervais Ndirakobuca",
+  "start": "2023-09-07",
+  "prev_hog": "http://www.wikidata.org/.well-known/genid/fca6a6e2474e78c22d133f0253264740",
+  "prev_end": "2022-09-07"
+ },
+ {
+  "country": "Latvia",
+  "current_hog": "Evika Siliņa",
+  "start": "2023-09-15",
+  "prev_hog": "Krišjānis Kariņš",
+  "prev_end": "2023-09-15"
+ },
+ {
+  "country": "Ivory Coast",
+  "current_hog": "Robert Beugré Mambé",
+  "start": "2023-10-16",
+  "prev_hog": "Patrick Achi",
+  "prev_end": "2023-10-06"
+ },
+ {
+  "country": "Slovakia",
+  "current_hog": "Robert Fico",
+  "start": "2023-10-25",
+  "prev_hog": "Ľudovít Ódor",
+  "prev_end": "2023-10-25"
+ },
+ {
+  "country": "Nauru",
+  "current_hog": "David Adeang",
+  "start": "2023-10-30",
+  "prev_hog": "Baron Waqa",
+  "prev_end": "2019-01-01"
+ },
+ {
+  "country": "Montenegro",
+  "current_hog": "Milojko Spajić",
+  "start": "2023-10-31",
+  "prev_hog": "Dritan Abazović",
+  "prev_end": "2023-10-31"
+ },
+ {
+  "country": "Eswatini",
+  "current_hog": "Edeupa Yerimin",
+  "start": "2023-11-04",
+  "prev_hog": "Mgwagwa Gamedze",
+  "prev_end": "2023-11-04"
+ },
+ {
+  "country": "Luxembourg",
+  "current_hog": "Luc Frieden",
+  "start": "2023-11-17",
+  "prev_hog": "Xavier Bettel",
+  "prev_end": "2023-11-17"
+ },
+ {
+  "country": "Maldives",
+  "current_hog": "Mohamed Muizzu",
+  "start": "2023-11-17",
+  "prev_hog": "Ibrahim Mohamed Solih",
+  "prev_end": "2023-11-17"
+ },
+ {
+  "country": "Ecuador",
+  "current_hog": "Daniel Noboa",
+  "start": "2023-11-23",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "New Zealand",
+  "current_hog": "Christopher Luxon",
+  "start": "2023-11-27",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Argentina",
+  "current_hog": "Javier Milei",
+  "start": "2023-12-10",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Poland",
+  "current_hog": "Donald Tusk",
+  "start": "2023-12-13",
+  "prev_hog": "Mateusz Morawiecki",
+  "prev_end": "2023-12-13"
+ },
+ {
+  "country": "Guinea-Bissau",
+  "current_hog": "Rui Duarte de Barros",
+  "start": "2023-12-21",
+  "prev_hog": "Nuno Nabiam",
+  "prev_end": "2023-08-08"
+ },
+ {
+  "country": "Liberia",
+  "current_hog": "Joseph Boakai",
+  "start": "2024-01-01",
+  "prev_hog": "George Weah",
+  "prev_end": "2024-01-01"
+ },
+ {
+  "country": "Marshall Islands",
+  "current_hog": "Hilda Heine",
+  "start": "2024-01-03",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Guatemala",
+  "current_hog": "Bernardo Arévalo de León",
+  "start": "2024-01-15",
+  "prev_hog": "Alejandro Giammattei",
+  "prev_end": "2024-01-15"
+ },
+ {
+  "country": "Bhutan",
+  "current_hog": "Tshering Tobgay",
+  "start": "2024-01-28",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Georgia",
+  "current_hog": "Irakli Kobakhidze",
+  "start": "2024-02-08",
+  "prev_hog": "Irakli Garibashvili",
+  "prev_end": "2024-01-29"
+ },
+ {
+  "country": "Tuvalu",
+  "current_hog": "Ben Do",
+  "start": "2024-02-26",
+  "prev_hog": "Kausea Natano",
+  "prev_end": "2024-02-26"
+ },
+ {
+  "country": "Guinea",
+  "current_hog": "Bah Oury",
+  "start": "2024-02-27",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Portugal",
+  "current_hog": "Luís Montenegro",
+  "start": "2024-04-02",
+  "prev_hog": "Q610788",
+  "prev_end": "2024-04-02"
+ },
+ {
+  "country": "Senegal",
+  "current_hog": "Bassirou Diomaye Faye",
+  "start": "2024-04-02",
+  "prev_hog": "Macky Sall",
+  "prev_end": "2024-04-02"
+ },
+ {
+  "country": "Solomon Islands",
+  "current_hog": "Jeremiah Manele",
+  "start": "2024-05-02",
+  "prev_hog": "Manasseh Sogavare",
+  "prev_end": "2024-05-02"
+ },
+ {
+  "country": "Singapore",
+  "current_hog": "Lawrence Wong",
+  "start": "2024-05-15",
+  "prev_hog": "Lee Hsien Loong",
+  "prev_end": "2024-05-15"
+ },
+ {
+  "country": "Taiwan",
+  "current_hog": "Cho Jung-tai",
+  "start": "2024-05-20",
+  "prev_hog": "Chen Chien-jen",
+  "prev_end": "2024-05-19"
+ },
+ {
+  "country": "North Macedonia",
+  "current_hog": "Hristijan Mickoski",
+  "start": "2024-06-23",
+  "prev_hog": "Talat Xhaferi",
+  "prev_end": "2024-06-23"
+ },
+ {
+  "country": "Panama",
+  "current_hog": "José Raúl Mulino",
+  "start": "2024-07-01",
+  "prev_hog": "Laurentino Cortizo",
+  "prev_end": "2024-07-01"
+ },
+ {
+  "country": "Estonia",
+  "current_hog": "Kristen Michal",
+  "start": "2024-07-23",
+  "prev_hog": "Jüri Ratas",
+  "prev_end": "2021-01-13"
+ },
+ {
+  "country": "Iran",
+  "current_hog": "Masoud Pezeshkian",
+  "start": "2024-07-28",
+  "prev_hog": "Ebrahim Raisi",
+  "prev_end": "2024-05-19"
+ },
+ {
+  "country": "Mauritania",
+  "current_hog": "Moctar Ould Djay",
+  "start": "2024-08-02",
+  "prev_hog": "Mohamed Ould Bilal",
+  "prev_end": "2024-08-02"
+ },
+ {
+  "country": "Thailand",
+  "current_hog": "Paetongtarn Shinawatra",
+  "start": "2024-08-16",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Equatorial Guinea",
+  "current_hog": "Manuel Osa Nsue Nsua",
+  "start": "2024-08-17",
+  "prev_hog": "Manuela Roka",
+  "prev_end": "2024-08-17"
+ },
+ {
+  "country": "Jordan",
+  "current_hog": "Jafar Hassan",
+  "start": "2024-09-15",
+  "prev_hog": "Bisher Al-Khasawneh",
+  "prev_end": "2024-09-15"
+ },
+ {
+  "country": "Sri Lanka",
+  "current_hog": "Harini Amarasuriya",
+  "start": "2024-09-24",
+  "prev_hog": "Dinesh Gunawardena",
+  "prev_end": "2024-09-23"
+ },
+ {
+  "country": "Mexico",
+  "current_hog": "Q5771800",
+  "start": "2024-09-30",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Haiti",
+  "current_hog": "Alix Didier Fils-Aimé",
+  "start": "2024-11-11",
+  "prev_hog": "Garry Conille",
+  "prev_end": "2024-11-11"
+ },
+ {
+  "country": "North Korea",
+  "current_hog": "Pak Thae-song",
+  "start": "2024-12-01",
+  "prev_hog": "Pak Pong-ju",
+  "prev_end": "2019-04-11"
+ },
+ {
+  "country": "Kyrgyzstan",
+  "current_hog": "Adylbek Kasymaliev",
+  "start": "2024-12-16",
+  "prev_hog": "Akylbek Japarov",
+  "prev_end": "2024-12-16"
+ },
+ {
+  "country": "Iceland",
+  "current_hog": "Kristrún Mjöll Frostadóttir",
+  "start": "2024-12-21",
+  "prev_hog": "Bjarni Benediktsson",
+  "prev_end": "2024-12-21"
+ },
+ {
+  "country": "São Tomé and Príncipe",
+  "current_hog": "Américo Ramos",
+  "start": "2025-01-12",
+  "prev_hog": "Patrice Trovoada",
+  "prev_end": "2025-01-06"
+ },
+ {
+  "country": "Mozambique",
+  "current_hog": "Maria Benvinda Levy",
+  "start": "2025-01-15",
+  "prev_hog": "Adriano Maleiane",
+  "prev_end": "2025-01-15"
+ },
+ {
+  "country": "United States",
+  "current_hog": "Q22686",
+  "start": "2025-01-20",
+  "prev_hog": "Joe Biden",
+  "prev_end": "2025-01-20"
+ },
+ {
+  "country": "Ireland",
+  "current_hog": "Micheál Martin",
+  "start": "2025-01-23",
+  "prev_hog": "Simon Harris",
+  "prev_end": "2025-01-23"
+ },
+ {
+  "country": "Belgium",
+  "current_hog": "Bart De Wever",
+  "start": "2025-02-03",
+  "prev_hog": "Alexander De Croo",
+  "prev_end": "2025-02-03"
+ },
+ {
+  "country": "Lebanon",
+  "current_hog": "Nawaf Salam",
+  "start": "2025-02-08",
+  "prev_hog": "Mohamed Agha",
+  "prev_end": "2025-02-08"
+ },
+ {
+  "country": "Uruguay",
+  "current_hog": "Yamandú Orsi",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Vatican City",
+  "current_hog": "Raffaella Petrini",
+  "start": "2025-03-01",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Austria",
+  "current_hog": "Christian Stocker",
+  "start": "2025-03-03",
+  "prev_hog": "Alexander Schallenberg",
+  "prev_end": "2025-03-03"
+ },
+ {
+  "country": "Belarus",
+  "current_hog": "Alexander Turchyn",
+  "start": "2025-03-10",
+  "prev_hog": "Raman Halowchanka",
+  "prev_end": "2025-03-10"
+ },
+ {
+  "country": "Canada",
+  "current_hog": "Mark Carney",
+  "start": "2025-03-14",
+  "prev_hog": "Justin Trudeau",
+  "prev_end": "2025-03-13"
+ },
+ {
+  "country": "Namibia",
+  "current_hog": "Elijah Ngurare",
+  "start": "2025-03-21",
+  "prev_hog": "Saara Kuugongelwa",
+  "prev_end": "2025-03-21"
+ },
+ {
+  "country": "Tunisia",
+  "current_hog": "Sarra Zaafrani",
+  "start": "2025-03-21",
+  "prev_hog": "Kamel Madouri",
+  "prev_end": "2025-03-21"
+ },
+ {
+  "country": "Liechtenstein",
+  "current_hog": "Brigitte Haas",
+  "start": "2025-04-10",
+  "prev_hog": "Josef Hoop",
+  "prev_end": "http://www"
+ },
+ {
+  "country": "Serbia",
+  "current_hog": "Q42478807",
+  "start": "2025-04-16",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "current_hog": "Kamla Persad-Bissessar",
+  "start": "2025-05-01",
+  "prev_hog": "Keith Rowley",
+  "prev_end": "2025-03-17"
+ },
+ {
+  "country": "Yemen",
+  "current_hog": "Salem Saleh bin Braik",
+  "start": "2025-05-03",
+  "prev_hog": "Ahmad Awad Bin Mubarak",
+  "prev_end": "2025-05-03"
+ },
+ {
+  "country": "Togo",
+  "current_hog": "Faure Essozimna Gnassingbé",
+  "start": "2025-05-03",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Germany",
+  "current_hog": "Friedrich Merz",
+  "start": "2025-05-06",
+  "prev_hog": "Olaf Scholz",
+  "prev_end": "2025-05-06"
+ },
+ {
+  "country": "Romania",
+  "current_hog": "Ilie Bolojan",
+  "start": "2025-06-23",
+  "prev_hog": "Cătălin Predoiu",
+  "prev_end": "2025-06-23"
+ },
+ {
+  "country": "Suriname",
+  "current_hog": "Jennifer Geerlings-Simons",
+  "start": "2025-07-16",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Ukraine",
+  "current_hog": "Yulia Svyrydenko",
+  "start": "2025-07-17",
+  "prev_hog": "Denys Shmyhal",
+  "prev_end": "2025-07-17"
+ },
+ {
+  "country": "Monaco",
+  "current_hog": "Christophe Mirmand",
+  "start": "2025-07-21",
+  "prev_hog": "Isabelle Berro-Amadeï",
+  "prev_end": "2025-07-21"
+ },
+ {
+  "country": "Rwanda",
+  "current_hog": "Justin Nsengiyumva",
+  "start": "2025-07-25",
+  "prev_hog": "Édouard Ngirente",
+  "prev_end": "2025-07-25"
+ },
+ {
+  "country": "Algeria",
+  "current_hog": "Sifi Ghrieb",
+  "start": "2025-08-28",
+  "prev_hog": "Nadir al-Arbawi",
+  "prev_end": "2025-08-28"
+ },
+ {
+  "country": "France",
+  "current_hog": "Sébastien Lecornu",
+  "start": "2025-09-09",
+  "prev_hog": "François Bayrou",
+  "prev_end": "2025-09-09"
+ },
+ {
+  "country": "Madagascar",
+  "current_hog": "Ruphin Zafisambo",
+  "start": "2025-10-06",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Japan",
+  "current_hog": "Sanae Takaichi",
+  "start": "2025-10-21",
+  "prev_hog": "Shigeru Ishiba",
+  "prev_end": "2025-10-21"
+ },
+ {
+  "country": "Seychelles",
+  "current_hog": "Patrick Herminie",
+  "start": "2025-10-26",
+  "prev_hog": "Wavel Ramkalawan",
+  "prev_end": "2025-10-26"
+ },
+ {
+  "country": "Bolivia",
+  "current_hog": "Rodrigo Paz",
+  "start": "2025-11-08",
+  "prev_hog": "Luis Arce",
+  "prev_end": "2025-11-08"
+ },
+ {
+  "country": "Czech Republic",
+  "current_hog": "Andrej Babiš",
+  "start": "2025-12-09",
+  "prev_hog": "Petr Fiala",
+  "prev_end": "2025-12-09"
+ },
+ {
+  "country": "Tonga",
+  "current_hog": "Fatafehi Fakafānua, 8th Lord Fakafānua",
+  "start": "2025-12-18",
+  "prev_hog": "ʻAisake Eke",
+  "prev_end": "2025-12-18"
+ },
+ {
+  "country": "Honduras",
+  "current_hog": "Nasry Asfura",
+  "start": "2026-01-27",
+  "prev_hog": "Xiomara Castro",
+  "prev_end": "2026-01-27"
+ },
+ {
+  "country": "Bangladesh",
+  "current_hog": "Tarique Rahman",
+  "start": "2026-02-17",
+  "prev_hog": "Muhammad Yunus",
+  "prev_end": "2026-02-16"
+ },
+ {
+  "country": "Kingdom of the Netherlands",
+  "current_hog": "Rob Jetten",
+  "start": "2026-02-23",
+  "prev_hog": "Dick Schoof",
+  "prev_end": "2026-02-23"
+ },
+ {
+  "country": "Chile",
+  "current_hog": "José Antonio Kast",
+  "start": "2026-03-11",
+  "prev_hog": null,
+  "prev_end": null
+ },
+ {
+  "country": "Mongolia",
+  "current_hog": "Uchral Nyam-Osor",
+  "start": "2026-03-30",
+  "prev_hog": "Gombojavyn Zandanshatar",
+  "prev_end": "2026-03-30"
+ },
+ {
+  "country": "Costa Rica",
+  "current_hog": "Laura Fernández Delgado",
+  "start": "2026-05-08",
+  "prev_hog": "Rodrigo Chaves",
+  "prev_end": "2026-05-08"
+ },
+ {
+  "country": "Bulgaria",
+  "current_hog": "Rumen Radev",
+  "start": "2026-05-08",
+  "prev_hog": "Rosen Zhelyazkov",
+  "prev_end": "2026-05-08"
+ },
+ {
+  "country": "Hungary",
+  "current_hog": "Q124488292",
+  "start": "2026-05-09",
+  "prev_hog": "Q57641",
+  "prev_end": "2026-05-09"
+ },
+ {
+  "country": "Slovenia",
+  "current_hog": "Janez Janša",
+  "start": "2026-06-04",
+  "prev_hog": "Robert Golob",
+  "prev_end": "2026-06-04"
+ },
+ {
+  "country": "Cape Verde",
+  "current_hog": "Francisco Carvalho",
+  "start": "2026-06-19",
+  "prev_hog": "Ulisses Correia e Silva",
+  "prev_end": "2026-06-19"
+ },
+ {
+  "country": "South Korea",
+  "current_hog": "Han Seong-sook",
+  "start": "2026-07-01",
+  "prev_hog": "Lee Ju-ho",
+  "prev_end": "2025-06-04"
+ },
+ {
+  "country": "Lithuania",
+  "current_hog": "Mindaugas Sinkevičius",
+  "start": "2026-07-14",
+  "prev_hog": "Inga Ruginienė",
+  "prev_end": "2026-07-14"
+ },
+ {
+  "country": "United Kingdom",
+  "current_hog": "Andy Burnham",
+  "start": "2026-07-20",
+  "prev_hog": "Keir Starmer",
+  "prev_end": "2026-07-20"
+ },
+ {
+  "country": "Moldova",
+  "current_hog": "Vasile Tofan",
+  "start": "2026-07-22",
+  "prev_hog": "Alexandru Munteanu",
+  "prev_end": "2026-07-08"
+ },
+ {
+  "country": "Colombia",
+  "current_hog": "Abelardo de la Espriella",
+  "start": "2026-08-07",
+  "prev_hog": "Gustavo Petro",
+  "prev_end": "2026-08-07"
+ }
+]

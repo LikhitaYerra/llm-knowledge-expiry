@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{mathptmx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Failing Like Humans? Error-Distribution Alignment\\[2pt]
+as a Metric for Human--AI Complementarity}
+\end{center}
+
+\textbf{Problem.} When AI systems assist human decisions, what matters is not only how often the model errs but \emph{where}: a model whose mistakes coincide with human mistakes cannot be caught by its user, while one that fails on different items enables effective teaming \cite{bansal2021}. Prior work asks whether LLMs exhibit human cognitive biases in aggregate --- conjunction fallacies, framing, anchoring \cite{binz2023,opedal2024} --- with mixed findings. But aggregate bias presence does not answer the deployment question: on the \emph{same items}, do models and humans fail together or apart? Vision research has a tool for this --- trial-by-trial error consistency between CNNs and human observers \cite{geirhos2020} --- yet no comparable item-level analysis exists for language model reasoning.
+
+\textbf{Approach.} We adapt error-consistency analysis \cite{geirhos2020} to LLM reasoning tasks with published item-level human response data. We assemble stimuli from three domains with documented human error distributions: classic judgment-and-decision problems with per-item human error rates (e.g., Cognitive Reflection Test variants and base-rate problems \cite{binz2023}), arithmetic word problems with child-learner difficulty effects \cite{opedal2024}, and garden-path sentence comprehension items from psycholinguistics. For each model we compute (1) Cohen-kappa-corrected error consistency, which measures item-level overlap beyond what matched accuracy predicts, and (2) an \emph{error-distribution alignment profile} across domains. This yields a two-dimensional characterization of each model: how accurate it is, and how human-like its residual errors are.
+
+\textbf{Planned experiments and expected findings.} We will evaluate 5--8 models spanning base and instruction-tuned variants and multiple scales, against human item-level data drawn from the published literature. We test three hypotheses: (1) error consistency with humans is above chance but declines with model scale, as larger models solve exactly the items humans find intuitive-but-wrong; (2) instruction tuning \emph{increases} error alignment, since RLHF optimizes toward human preference including human intuitions; (3) domains differ sharply --- high alignment on linguistic garden paths (shared statistical substrate) but low alignment on numerical reasoning (different failure mechanisms). From these measurements we derive a practical complementarity score: the expected fraction of model errors that a human teammate would independently catch, per domain.
+
+\textbf{Context and novelty.} Existing LLM--human comparisons report aggregate bias presence or absence \cite{binz2023,opedal2024}; error consistency has been measured only for object recognition in vision \cite{geirhos2020}; and complementarity work assumes error distributions rather than measuring them \cite{bansal2021}. Our contribution is the bridge: the first item-level error-alignment analysis for language model reasoning, and its translation into a deployable metric for when human oversight can actually catch model mistakes.
+
+\begingroup
+\footnotesize
+\begin{thebibliography}{9}
+\itemsep0pt
+\bibitem{binz2023} M. Binz, E. Schulz. Using Cognitive Psychology to Understand GPT-3. \emph{PNAS}, 2023.
+\bibitem{opedal2024} A. Opedal et al. Do Language Models Exhibit the Same Cognitive Biases in Problem Solving as Human Learners? \emph{ICML}, 2024.
+\bibitem{geirhos2020} R. Geirhos et al. Beyond Accuracy: Quantifying Trial-by-Trial Behaviour of CNNs and Humans by Measuring Error Consistency. \emph{NeurIPS}, 2020.
+\bibitem{bansal2021} G. Bansal et al. Is the Most Accurate AI the Best Teammate? Optimizing AI for Teamwork. \emph{AAAI}, 2021.
+\end{thebibliography}
+\endgroup
+
+\end{document}

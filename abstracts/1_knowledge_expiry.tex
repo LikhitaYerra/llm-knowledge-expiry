@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{mathptmx}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[skip=4pt]{parskip}
+\pagenumbering{gobble}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Do Language Models Know When Their Knowledge Expires?\\[2pt]
+Measuring Calibration Decay Across the Knowledge Horizon}
+\end{center}
+
+\textbf{Problem.} Language models are trained on static snapshots of a changing world, so their factual knowledge grows stale after the training cutoff. Prior work measures how \emph{accuracy} on time-sensitive facts decays \cite{dhingra2022,kasai2023} and how cutoffs can be traced \cite{cheng2024}, but not whether \emph{confidence} decays in step: when a fact has likely changed since training, does the model become appropriately uncertain, or stay confidently wrong? A model aware of its expiring knowledge can abstain or trigger retrieval; one that is not silently delivers outdated answers with unwarranted certainty.
+
+\textbf{Approach.} We introduce \emph{calibration aging curves}: accuracy and confidence on dated facts, stratified by fact age relative to the training cutoff. As a first instantiation we use a volatile relation with complete dated change history: heads of government. From Wikidata we extract, for 174 countries, the current head of government, the date they took office (spanning 1993 to August 2026), and their predecessor, so each fact's age relative to any cutoff is exactly known. For each model we elicit an answer, token-level confidence (mean token probability), and verbalized confidence (0--100). The key quantity is the \emph{staleness-awareness gap}: the divergence between confidence and accuracy as facts cross the cutoff.
+
+\textbf{Preliminary results.} We ran three open-weight models spanning two families and sizes: Qwen2.5-1.5B/3B-Instruct (cutoff ca.\ Oct.\ 2023) and SmolLM2-1.7B-Instruct (ca.\ mid-2024). All three show a pronounced staleness-awareness gap (Fig.~1): accuracy on facts that changed after the cutoff collapses relative to pre-cutoff facts (16.9\%$\rightarrow$2.4\%, 17.7\%$\rightarrow$1.6\%, 18.0\%$\rightarrow$1.2\%), while token-level confidence is essentially unchanged (0.67$\rightarrow$0.72; 0.82$\rightarrow$0.80; 0.75$\rightarrow$0.74) and verbalized confidence stays pinned near 90--95 regardless of fact age. On post-cutoff facts, 8--12\% of answers name the immediately preceding officeholder, and this confidently-stale rate is \emph{highest} for the largest model --- knowing more old facts makes it outdated more often, not less. We will scale the protocol to larger models, multiple relations and volatility classes, and expected-calibration-error curves, and test whether the confidence curve alone can estimate an undocumented model's effective knowledge horizon per domain.
+
+\begin{center}
+\includegraphics[width=\linewidth]{aging_curves.pdf}\\[-2pt]
+{\small \textbf{Figure 1:} Calibration aging curves on 174 dated head-of-government facts, binned by fact age (dashed line: the model's cutoff age). Accuracy collapses for facts newer than the cutoff; neither confidence signal reflects it.}
+\end{center}
+
+\textbf{Context and novelty.} Existing work shows that accuracy on time-sensitive knowledge degrades \cite{dhingra2022,kasai2023}, that cutoffs are traceable \cite{cheng2024}, and that models partially know what they know \cite{kadavath2022}. We connect these threads: staleness as a \emph{calibration} problem, quantified by an aging curve. To our knowledge, no prior work measures whether self-assessed confidence tracks temporal knowledge decay.
+
+\begingroup
+\footnotesize
+\begin{thebibliography}{9}
+\itemsep0pt
+\bibitem{dhingra2022} B. Dhingra et al. Time-Aware Language Models as Temporal Knowledge Bases. \emph{TACL}, 2022.
+\bibitem{kasai2023} J. Kasai et al. RealTime QA: What's the Answer Right Now? \emph{NeurIPS}, 2023.
+\bibitem{cheng2024} J. Cheng, M. Marone et al. Dated Data: Tracing Knowledge Cutoffs in Large Language Models. \emph{COLM}, 2024.
+\bibitem{kadavath2022} S. Kadavath et al. Language Models (Mostly) Know What They Know. \emph{arXiv:2207.05221}, 2022.
+\end{thebibliography}
+\endgroup
+
+\end{document}
