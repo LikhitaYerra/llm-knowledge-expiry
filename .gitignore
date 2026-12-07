@@ -10,3 +10,6 @@ experiment/qwen3b/
 
 # OS
 .DS_Store
+
+# Local poster backup
+poster/knowledge_expiry_poster_before_review.pptx
