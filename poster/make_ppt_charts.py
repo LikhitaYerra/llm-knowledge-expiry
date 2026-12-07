@@ -211,43 +211,52 @@ for (label, cutoff, government_path), (_, _, state_path) in zip(GOVERNMENT, STAT
         summary(prepared(state_path, "state"), cutoff)["post"]["stale"] * 100
     )
 
-fig, ax = plt.subplots(figsize=(10.5, 2.5), facecolor=CREAM)
-y = np.arange(3)
-height = 0.3
-bars_government = ax.barh(
-    y - height / 2,
-    government_stale,
-    height,
-    color=BLUE,
-    label="Heads of government",
-)
-bars_state = ax.barh(
-    y + height / 2,
-    state_stale,
-    height,
-    color=CORAL,
-    label="Heads of state",
-)
-for bars in [bars_government, bars_state]:
-    for bar in bars:
-        value = bar.get_width()
-        ax.text(value + 0.5, bar.get_y() + bar.get_height() / 2, f"{value:.1f}%",
-                va="center", fontsize=12, fontweight="bold")
-ax.set_yticks(y, ["Qwen 1.5B", "SmolLM2 1.7B", "Qwen 3B"])
-ax.set_xlim(0, 26)
-ax.set_xlabel("Post-cutoff answers naming the immediately preceding leader")
+fig, ax = plt.subplots(figsize=(18, 1.8), facecolor=CREAM)
+x = np.arange(3)
+offset = 0.13
+for x_values, values, color, marker, label in [
+    (x - offset, government_stale, BLUE, "o", "Heads of government"),
+    (x + offset, state_stale, CORAL, "s", "Heads of state"),
+]:
+    ax.vlines(x_values, 0, values, color=color, linewidth=4, alpha=0.45)
+    ax.scatter(
+        x_values,
+        values,
+        s=145,
+        color=color,
+        marker=marker,
+        edgecolor="white",
+        linewidth=1.5,
+        zorder=3,
+        label=label,
+    )
+    for x_value, value in zip(x_values, values):
+        ax.text(
+            x_value,
+            value + 1.2,
+            f"{value:.1f}%",
+            ha="center",
+            va="bottom",
+            fontsize=13,
+            fontweight="bold",
+        )
+ax.set_xticks(x, ["Qwen 1.5B", "SmolLM2 1.7B", "Qwen 3B"])
+ax.set_xlim(-0.55, 2.55)
+ax.set_ylim(0, 28)
+ax.set_yticks([0, 10, 20], ["0%", "10%", "20%"])
+ax.set_ylabel("Predecessor rate", fontweight="bold")
 ax.legend(
     frameon=False,
     ncol=2,
-    loc="lower center",
-    bbox_to_anchor=(0.5, 1.0),
-    fontsize=11,
+    loc="upper center",
+    bbox_to_anchor=(0.5, 1.12),
+    fontsize=12,
 )
 ax.set_facecolor(CREAM)
-ax.grid(axis="x", alpha=0.15)
-ax.spines[["top", "right", "left"]].set_visible(False)
-fig.tight_layout()
-fig.savefig(OUT / "predecessor_rates.png", dpi=220, transparent=True, bbox_inches="tight")
+ax.grid(axis="y", alpha=0.16)
+ax.spines[["top", "right"]].set_visible(False)
+fig.subplots_adjust(left=0.06, right=0.99, top=0.78, bottom=0.24)
+fig.savefig(OUT / "predecessor_rates.png", dpi=220, transparent=True)
 
 
 # Government aging curves with n labels and 95% normal intervals for accuracy.
