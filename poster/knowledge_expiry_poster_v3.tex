@@ -1,0 +1,225 @@
+\documentclass[final]{article}
+\usepackage[
+  paperwidth=61cm,
+  paperheight=85cm,
+  margin=1.15cm,
+  top=0.9cm,
+  bottom=0.9cm
+]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\fboxsep}{0.45cm}
+
+\definecolor{ink}{HTML}{172A31}
+\definecolor{navy}{HTML}{123A4A}
+\definecolor{cream}{HTML}{FBF7EF}
+\definecolor{paper}{HTML}{FFFDF8}
+\definecolor{gold}{HTML}{E9C46A}
+\definecolor{coral}{HTML}{E76F51}
+\definecolor{teal}{HTML}{43AA8B}
+\definecolor{blue}{HTML}{277DA1}
+\definecolor{softblue}{HTML}{E6F1F4}
+\definecolor{softgold}{HTML}{F7EBCD}
+\definecolor{softcoral}{HTML}{F9DFD6}
+\definecolor{softteal}{HTML}{DDEFE8}
+
+\newcommand{\sectiontitle}[1]{%
+  {\color{navy}\fontsize{25}{29}\selectfont\bfseries #1}\par
+  \vspace{0.12cm}{\color{gold}\rule{4.5cm}{0.18cm}}\par\vspace{0.3cm}%
+}
+\newcommand{\stat}[3]{%
+  \colorbox{#1}{\parbox[c][5.1cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \centering{\fontsize{35}{40}\selectfont\bfseries\color{navy}#2}\par
+    \vspace{0.15cm}{\fontsize{15}{18}\selectfont #3}%
+  }}%
+}
+\newcommand{\stepbox}[3]{%
+  \colorbox{#1}{\parbox[c][6.4cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \centering
+    {\fontsize{25}{29}\selectfont\bfseries\color{navy}#2}\par
+    \vspace{0.18cm}{\fontsize{16}{20}\selectfont #3}%
+  }}%
+}
+
+\begin{document}
+\pagecolor{cream}
+\color{ink}
+
+% ------------------------------------------------------------------ Header
+\noindent\colorbox{navy}{%
+\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \begin{minipage}[c]{0.105\linewidth}
+    \centering
+    \colorbox{paper}{\includegraphics[width=0.9\linewidth]{qr_linkedin.png}}\\[0.12cm]
+    {\color{white}\fontsize{12}{15}\selectfont\bfseries LinkedIn}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.75\linewidth}
+    \centering\color{white}
+    {\fontsize{43}{50}\selectfont\bfseries
+      Do Language Models Know When Their Knowledge Expires?}\par
+    \vspace{0.2cm}
+    {\fontsize{25}{30}\selectfont
+      Measuring calibration decay across the knowledge horizon}\par
+    \vspace{0.5cm}
+    {\fontsize{20}{24}\selectfont\bfseries Likhita Yerra
+      \quad\textcolor{gold}{\textbullet}\quad Anuradha Kar}\par
+    \vspace{0.15cm}
+    {\fontsize{15}{19}\selectfont\itshape
+      aivancity School of AI and Data for Business and Society\\
+      Paris, France \quad\textcolor{gold}{\textbullet}\quad WiML @ NeurIPS 2026}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.105\linewidth}
+    \centering
+    \colorbox{paper}{\includegraphics[width=0.9\linewidth]{qr_github.png}}\\[0.12cm]
+    {\color{white}\fontsize{12}{15}\selectfont\bfseries Code + data}
+  \end{minipage}
+}}%
+
+\vspace{0.5cm}
+
+% ------------------------------------------------------------- One-line hook
+\noindent\colorbox{softgold}{%
+\parbox[c][3.8cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \centering{\fontsize{29}{35}\selectfont\bfseries\color{navy}
+    After the knowledge cutoff, accuracy collapses. Confidence does not.}%
+}}%
+
+\vspace{0.5cm}
+
+% -------------------------------------------------------------- Hero visual
+\begin{center}
+  \includegraphics[width=0.97\linewidth]{poster_aging_curves.pdf}\\[-0.05cm]
+  {\fontsize{14}{18}\selectfont
+  \textbf{Calibration aging curves} on 174 dated head-of-government facts.
+  Gold shading marks facts that changed after each model's approximate cutoff.}
+\end{center}
+
+\vspace{0.35cm}
+
+% ------------------------------------------------------------- Result cards
+\noindent
+\begin{minipage}[t]{0.315\linewidth}
+  \stat{softblue}{7--15$\times$}{drop in post-cutoff accuracy}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\linewidth}
+  \stat{softteal}{90--95}{verbal confidence at every fact age}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.315\linewidth}
+  \stat{softcoral}{11.8\%}{largest model answers with the prior officeholder}
+\end{minipage}
+
+\vspace{0.55cm}
+
+% ------------------------------------------------------------ Failure story
+\sectiontitle{The failure mode}
+\noindent
+\begin{minipage}[c]{0.29\linewidth}
+  \stepbox{softblue}{1 \quad The world changes}{A new head of government takes office.}
+\end{minipage}\hfill
+{\fontsize{37}{42}\selectfont\color{coral}$\longrightarrow$}\hfill
+\begin{minipage}[c]{0.29\linewidth}
+  \stepbox{softcoral}{2 \quad Accuracy falls}{The model continues retrieving its old answer.}
+\end{minipage}\hfill
+{\fontsize{37}{42}\selectfont\color{coral}$\longrightarrow$}\hfill
+\begin{minipage}[c]{0.29\linewidth}
+  \stepbox{softteal}{3 \quad Confidence stays}{No uncertainty signal warns the user.}
+\end{minipage}
+
+\vspace{0.6cm}
+
+% ------------------------------------------------------------- Bottom story
+\noindent
+\begin{minipage}[t]{0.47\linewidth}
+  \colorbox{paper}{\parbox[t][20.6cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \sectiontitle{How we measured it}
+    {\fontsize{17}{21}\selectfont
+    \textbf{Dated probe set.} For 174 countries, Wikidata provides the current
+    head of government, their start date (1993--Aug.\ 2026), and their
+    predecessor.
+
+    \vspace{0.28cm}
+    \textbf{Three open-weight models.}
+    Qwen2.5-1.5B, SmolLM2-1.7B, and Qwen2.5-3B Instruct.
+
+    \vspace{0.28cm}
+    \textbf{Three signals.} Current-answer accuracy, mean generated-token
+    probability, and separately elicited confidence (0--100).
+    }
+
+    \vspace{0.35cm}
+    \begin{center}
+      \includegraphics[width=0.96\linewidth]{poster_gap_bars.pdf}
+    \end{center}
+  }}%
+\end{minipage}\hfill
+\begin{minipage}[t]{0.51\linewidth}
+  \colorbox{paper}{\parbox[t][20.6cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \sectiontitle{What changes across the cutoff?}
+    \begin{center}
+      \renewcommand{\arraystretch}{1.65}
+      {\fontsize{15}{19}\selectfont
+      \begin{tabular}{lccc}
+        \textbf{Model} & \textbf{Accuracy} & \textbf{Token conf.} & \textbf{Stale}\\
+        \hline
+        Qwen2.5-1.5B & 16.9$\to$2.4\% & .67$\to$.72 & 8.2\%\\
+        SmolLM2-1.7B & 17.7$\to$1.6\% & .82$\to$.80 & 9.8\%\\
+        Qwen2.5-3B & 18.0$\to$1.2\% & .75$\to$.74 & 11.8\%\\
+      \end{tabular}}
+    \end{center}
+
+    \vspace{0.35cm}
+    \colorbox{softgold}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      {\fontsize{20}{25}\selectfont\bfseries\color{navy}
+        The staleness-awareness gap}\par
+      \vspace{0.15cm}
+      {\fontsize{16}{20}\selectfont Accuracy reflects that the world changed;
+      the model's confidence does not.}%
+    }}
+
+    \vspace{0.35cm}
+    {\fontsize{17}{21}\selectfont
+    \textbf{Most surprising:} the 3B model is the most confidently stale.
+    More memorized old facts do not create better awareness that those facts
+    may have expired.
+
+    \vspace{0.28cm}
+    \textbf{Design implication:} trigger retrieval using a fact's expected
+    volatility---not only whether the model sounds uncertain.
+
+    \vspace{0.28cm}
+    \textbf{Scope:} a replicated preliminary result on one volatile relation
+    and three small instruction-tuned models. Next: larger models, more
+    relations, and explicit staleness-detection interventions.
+    }
+  }}%
+\end{minipage}
+
+\vspace{0.55cm}
+
+% ------------------------------------------------------------------- Footer
+\noindent\colorbox{navy}{%
+\parbox[c][4.0cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \begin{minipage}[c]{0.6\linewidth}
+    {\color{white}\fontsize{16}{20}\selectfont
+    \textbf{Code, data, raw outputs and poster}\\
+    \texttt{github.com/LikhitaYerra/llm-knowledge-expiry}}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.37\linewidth}
+    \raggedleft{\color{white}\fontsize{16}{20}\selectfont
+    \textbf{Connect}\\
+    \texttt{linkedin.com/in/likhita-yerra}}
+  \end{minipage}
+}}%
+
+\vspace{0.2cm}
+{\fontsize{9.5}{12}\selectfont
+\textbf{Related work:} Dhingra et al., TACL 2022;
+Kasai et al., NeurIPS 2023; Cheng et al., COLM 2024;
+Kadavath et al., 2022.}
+
+\end{document}
