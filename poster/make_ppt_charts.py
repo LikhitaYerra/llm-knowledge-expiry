@@ -60,6 +60,21 @@ def months(date_one, date_two):
     )
 
 
+def wilson_interval(successes, total, z=1.96):
+    """Return a Wilson score interval for a binomial proportion."""
+    proportion = successes / total
+    denominator = 1 + z**2 / total
+    center = (proportion + z**2 / (2 * total)) / denominator
+    margin = (
+        z
+        * math.sqrt(
+            proportion * (1 - proportion) / total + z**2 / (4 * total**2)
+        )
+        / denominator
+    )
+    return max(0, center - margin), min(1, center + margin)
+
+
 def prepared(path, relation):
     rows = json.load(open(path))
     current_key = "current_hog" if relation == "government" else "current"
@@ -245,15 +260,21 @@ for label, cutoff, path in GOVERNMENT:
         if len(selected) < 5:
             continue
         x_value = sum(row["age"] for row in selected) / len(selected)
-        accuracy = sum(row["accuracy"] for row in selected) / len(selected)
-        standard_error = math.sqrt(
-            max(accuracy * (1 - accuracy), 0.0) / len(selected)
-        )
+        successes = sum(row["accuracy"] for row in selected)
+        accuracy = successes / len(selected)
+        interval_low, interval_high = wilson_interval(successes, len(selected))
         token_confidence = sum(row["token_conf"] for row in selected) / len(selected)
         verbal_confidence = sum(row["verbal_conf"] for row in selected) / len(selected)
         points.append(
-            (x_value, accuracy, 1.96 * standard_error, token_confidence,
-             verbal_confidence, len(selected))
+            (
+                x_value,
+                accuracy,
+                interval_low,
+                interval_high,
+                token_confidence,
+                verbal_confidence,
+                len(selected),
+            )
         )
     x_values = [point[0] for point in points]
     fig, ax = plt.subplots(figsize=(6, 4.2), facecolor=CREAM)
@@ -262,16 +283,19 @@ for label, cutoff, path in GOVERNMENT:
     ax.errorbar(
         x_values,
         [point[1] for point in points],
-        yerr=[point[2] for point in points],
+        yerr=[
+            [max(0, point[1] - point[2]) for point in points],
+            [max(0, point[3] - point[1]) for point in points],
+        ],
         color=BLUE,
         marker="o",
         linewidth=2.5,
         capsize=4,
-        label="Accuracy ± 95% interval",
+        label="Accuracy · 95% Wilson CI",
     )
     ax.plot(
         x_values,
-        [point[3] for point in points],
+        [point[4] for point in points],
         color=CORAL,
         marker="s",
         linestyle="--",
@@ -280,22 +304,23 @@ for label, cutoff, path in GOVERNMENT:
     )
     ax.plot(
         x_values,
-        [point[4] for point in points],
+        [point[5] for point in points],
         color=TEAL,
         marker="^",
         linestyle=":",
         linewidth=2.5,
         label="Verbalized confidence",
     )
-    for x_value, _, _, _, _, count in points:
+    for x_value, _, _, _, _, _, count in points:
         ax.text(
             x_value,
             1.035,
             f"n={count}",
-            ha="left",
+            ha="center",
             rotation=40,
             fontsize=7.5,
             fontweight="bold",
+            clip_on=False,
         )
     ax.text(
         cutoff_age - 1,
@@ -305,7 +330,7 @@ for label, cutoff, path in GOVERNMENT:
         fontsize=10.5,
         fontweight="bold",
     )
-    ax.set_xlim(112, -2)
+    ax.set_xlim(112, -5)
     ax.set_ylim(-0.02, 1.12)
     ax.set_xlabel("Fact age (months)")
     ax.set_ylabel("Accuracy / confidence")
@@ -313,7 +338,12 @@ for label, cutoff, path in GOVERNMENT:
     ax.grid(axis="y", alpha=0.15)
     ax.spines[["top", "right"]].set_visible(False)
     if label == "Qwen2.5–1.5B":
-        ax.legend(frameon=False, fontsize=9, loc="center left")
+        ax.legend(
+            frameon=False,
+            fontsize=8.5,
+            loc="center left",
+            bbox_to_anchor=(0.02, 0.42),
+        )
     fig.tight_layout()
     safe_name = (
         label.lower().replace("–", "_").replace(".", "").replace(" ", "_")

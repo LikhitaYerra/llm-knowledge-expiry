@@ -88,7 +88,7 @@ def set_rich_text(shape_name, sections, default_size=23):
 # Honest framing.
 set_simple_text(
     "Google Shape;22;p1",
-    "Confidence does not respond to how old a fact is.",
+    "Confidence does not reliably respond to how old a fact is.",
     28,
     bold=True,
     color=NAVY,
@@ -174,7 +174,7 @@ set_simple_text(
 set_simple_text(
     "Google Shape;74;p1",
     "Curves use the 174 heads-of-government facts only; each point is one "
-    "age bin, labels show n, and blue error bars show a 95% accuracy interval. "
+    "age bin, labels show n, and blue error bars show a 95% Wilson interval. "
     "Heads-of-state replication is summarized above.",
     13.5,
     color=INK,
