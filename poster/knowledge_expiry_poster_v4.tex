@@ -143,39 +143,42 @@
 % Large-body explanatory blocks
 \noindent
 \begin{minipage}[t]{0.32\linewidth}
-\colorbox{paper}{\parbox[t][11.3cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+\colorbox{paper}{\parbox[t][12.1cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
   \heading{Experiment}
   {\fontsize{24}{29}\selectfont
-  \textbf{Relations}\\
-  174 heads of government\\
-  188 heads of state
+  \textbf{Question}\\
+  Does confidence decay when dated facts cross the training cutoff?
 
-  \vspace{0.35cm}
+  \vspace{0.3cm}
+  \textbf{Probe set}\\
+  174 heads of government + 188 heads of state = \textbf{362 facts}
+
+  \vspace{0.3cm}
   \textbf{Models}\\
-  Qwen2.5-1.5B and 3B\\
-  SmolLM2-1.7B
-
-  \vspace{0.35cm}
-  \textbf{Signals}\\
-  Accuracy, token confidence, verbalized confidence, and predecessor errors.
+  Qwen2.5-1.5B/3B and SmolLM2-1.7B
   }
 }}%
 \end{minipage}\hfill
 \begin{minipage}[t]{0.32\linewidth}
-\colorbox{paper}{\parbox[t][11.3cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+\colorbox{paper}{\parbox[t][12.1cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
   \heading{Key finding}
   {\fontsize{24}{29}\selectfont
   Across every model and both relations, post-cutoff accuracy collapses while
   confidence remains nearly unchanged.
 
-  \vspace{0.45cm}
+  \vspace{0.35cm}
   The 3B model is \textbf{not safer}: it gives more confidently stale answers,
   not better awareness that its knowledge may have expired.
+
+  \vspace{0.35cm}
+  \textbf{Contribution}\\
+  Calibration aging curves expose this \emph{staleness-awareness gap} as facts
+  approach and cross the knowledge horizon.
   }
 }}%
 \end{minipage}\hfill
 \begin{minipage}[t]{0.32\linewidth}
-\colorbox{paper}{\parbox[t][11.3cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+\colorbox{paper}{\parbox[t][12.1cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
   \heading{Implication}
   {\fontsize{24}{29}\selectfont
   Do not use model confidence alone as a freshness signal.
@@ -184,7 +187,11 @@
   Trigger retrieval using \textbf{how volatile a relation is}---not only
   whether the model sounds uncertain.
 
-  \vspace{0.45cm}
+  \vspace{0.35cm}
+  \textbf{Limitations}\\
+  Three small models, two political relations, and approximate cutoff dates.
+
+  \vspace{0.35cm}
   \textbf{Next:} larger models, more relations, and interventions that detect
   staleness before answering.
   }
