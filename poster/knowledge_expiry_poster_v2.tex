@@ -23,14 +23,14 @@
 
 \newcommand{\panel}[2]{%
   \noindent\colorbox{soft}{%
-    \parbox[t][16cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \parbox[t][14.2cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
       {\color{navy}\fontsize{25}{29}\selectfont\bfseries #1}\par
       \vspace{0.25cm}#2%
     }%
   }%
 }
 \newcommand{\statcard}[3]{%
-  \colorbox{#1}{\parbox[c][6.5cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
+  \colorbox{#1}{\parbox[c][5.8cm][c]{\dimexpr\linewidth-2\fboxsep\relax}{%
     \centering
     {\fontsize{37}{42}\selectfont\bfseries #2}\par
     \vspace{0.22cm}
@@ -45,18 +45,32 @@
 % Header
 \noindent\colorbox{navy}{%
   \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
-    \centering\color{white}
-    \vspace{0.35cm}
-    {\fontsize{47}{55}\selectfont\bfseries
-      Do Language Models Know When Their Knowledge Expires?}\par
-    \vspace{0.2cm}
-    {\fontsize{28}{34}\selectfont Measuring Calibration Decay Across the Knowledge Horizon}\par
-    \vspace{0.45cm}
-    {\fontsize{18}{22}\selectfont
-      \textbf{[Your Name]}$^{1}$ \quad \textbf{[Advisor Name]}$^{1}$
-      \quad $^{1}$\textit{[Institution]}}\par
-    \vspace{0.22cm}
-    {\fontsize{15}{18}\selectfont WiML @ NeurIPS 2026}
+    \vspace{0.3cm}
+    \begin{minipage}[c]{0.105\linewidth}
+      \centering
+      \includegraphics[width=\linewidth]{qr_linkedin.png}\\[0.08cm]
+      {\color{white}\fontsize{12}{14}\selectfont\bfseries LinkedIn}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.76\linewidth}
+      \centering\color{white}
+      {\fontsize{38}{45}\selectfont\bfseries
+        Do Language Models Know When Their Knowledge Expires?}\par
+      \vspace{0.22cm}
+      {\fontsize{27}{33}\selectfont Measuring Calibration Decay Across the Knowledge Horizon}\par
+      \vspace{0.45cm}
+      {\fontsize{20}{24}\selectfont
+        \textbf{Likhita Yerra} \quad\textbullet\quad \textbf{Anuradha Kar}}\par
+      \vspace{0.18cm}
+      {\fontsize{16}{20}\selectfont\itshape
+        aivancity School of AI and Data for Business and Society, Paris, France}\par
+      \vspace{0.2cm}
+      {\fontsize{15}{18}\selectfont WiML @ NeurIPS 2026}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.105\linewidth}
+      \centering
+      \includegraphics[width=\linewidth]{qr_github.png}\\[0.08cm]
+      {\color{white}\fontsize{12}{14}\selectfont\bfseries Code \& data}
+    \end{minipage}
     \vspace{0.3cm}
   }%
 }
@@ -73,7 +87,7 @@
 
 \vspace{0.7cm}
 \begin{center}
-  \includegraphics[width=0.98\linewidth]{aging_curves.pdf}\\[-0.1cm]
+  \includegraphics[width=0.9\linewidth]{aging_curves.pdf}\\[-0.1cm]
   {\fontsize{15}{18}\selectfont
   \textbf{Calibration aging curves.} Each point is a bin of dated
   head-of-government facts; dashed lines mark approximate training cutoffs.
@@ -135,7 +149,7 @@
   A system that does not can deliver outdated information with unjustified
   certainty.
 
-  \vspace{3.1cm}
+  \vspace{1.3cm}
   \colorbox{white}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
   \fontsize{16}{20}\selectfont\textbf{Desired behavior:} ``This fact may
   post-date my knowledge; let me verify it.''}}
@@ -156,7 +170,7 @@
   elicited confidence (0--100), and whether the model gives the previous
   officeholder.
 
-  \vspace{2.25cm}
+  \vspace{0.45cm}
   \colorbox{white}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
   \fontsize{16}{20}\selectfont\textbf{Why leaders?} The relation changes
   frequently, has a documented date, and exposes a directly checkable stale
@@ -178,14 +192,50 @@
   Simple model confidence is not a dependable trigger for retrieval or
   abstention on volatile facts.
 
-  \vspace{2.65cm}
+  \vspace{0.85cm}
   \colorbox{white}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
   \fontsize{16}{20}\selectfont\textbf{Scope:} a replicated preliminary
   result---one temporal relation and three small open-weight models.}}
 }
 \end{minipage}
 
-\vspace{0.75cm}
+\vspace{0.6cm}
+\noindent
+\begin{minipage}[t]{0.485\linewidth}
+\colorbox{soft}{\parbox[t][19.2cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+{\color{navy}\fontsize{25}{29}\selectfont\bfseries The gap at a glance}\par
+\vspace{0.25cm}
+\begin{center}
+\includegraphics[width=0.9\linewidth]{gap_bars.pdf}
+\end{center}}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\colorbox{soft}{\parbox[t][19.2cm][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
+{\color{navy}\fontsize{25}{29}\selectfont\bfseries Numbers (pre $\rightarrow$ post cutoff)}\par
+\vspace{0.45cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.9}
+{\fontsize{16}{19}\selectfont
+\begin{tabular}{lccc}
+\textbf{Model} & \textbf{Accuracy} & \textbf{Token conf.} & \textbf{Stale ans.}\\
+\hline
+Qwen2.5-1.5B & 16.9\% $\rightarrow$ 2.4\% & 0.67 $\rightarrow$ 0.72 & 8.2\%\\
+SmolLM2-1.7B & 17.7\% $\rightarrow$ 1.6\% & 0.82 $\rightarrow$ 0.80 & 9.8\%\\
+Qwen2.5-3B & 18.0\% $\rightarrow$ 1.2\% & 0.75 $\rightarrow$ 0.74 & 11.8\%\\
+\end{tabular}}
+\end{center}
+\vspace{0.3cm}
+\colorbox{gold}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+\fontsize{16}{20}\selectfont\bfseries
+Verbalized confidence: pinned at 90--95 for every model, at every fact age.}}\par
+\vspace{0.3cm}
+{\fontsize{15}{19}\selectfont
+``Stale ans.'' = share of post-cutoff answers naming the \emph{previous}
+officeholder. It is highest for the largest model: more memorized old facts,
+delivered with unchanged confidence.}}}
+\end{minipage}
+
+\vspace{0.6cm}
 \noindent\colorbox{navy}{%
   \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
     \color{white}
@@ -199,6 +249,10 @@
 
 \vfill
 \noindent\rule{\linewidth}{0.5pt}\par\vspace{0.18cm}
+{\fontsize{12}{15}\selectfont
+\textbf{Code, data \& figures:} \texttt{github.com/LikhitaYerra/llm-knowledge-expiry}
+\quad\textbullet\quad \textbf{Contact:} \texttt{linkedin.com/in/likhita-yerra}}\par
+\vspace{0.12cm}
 {\fontsize{11}{13}\selectfont
 \textbf{References.}
 B. Dhingra et al., \textit{Time-Aware Language Models as Temporal Knowledge Bases}, TACL 2022.
