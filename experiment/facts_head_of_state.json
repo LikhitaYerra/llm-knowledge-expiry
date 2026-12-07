@@ -1,0 +1,1506 @@
+[
+ {
+  "relation": "head of state",
+  "country": "Sweden",
+  "current": "Carl XVI Gustaf of Sweden",
+  "start": "1973-09-15",
+  "previous": "Gustaf VI Adolf of Sweden",
+  "previous_end": "1973-09-15"
+ },
+ {
+  "relation": "head of state",
+  "country": "Equatorial Guinea",
+  "current": "Teodoro Obiang",
+  "start": "1979-08-03",
+  "previous": "Francisco Macías Nguema Biyoko",
+  "previous_end": "1979-08-03"
+ },
+ {
+  "relation": "head of state",
+  "country": "Cameroon",
+  "current": "Paul Biya",
+  "start": "1982-11-06",
+  "previous": "Ahmadou Ahidjo",
+  "previous_end": "1982-11-06"
+ },
+ {
+  "relation": "head of state",
+  "country": "Uganda",
+  "current": "Yoweri Museveni",
+  "start": "1986-01-29",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Eswatini",
+  "current": "Mswati III",
+  "start": "1986-04-25",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Liechtenstein",
+  "current": "Hans-Adam II, Prince of Liechtenstein",
+  "start": "1989-11-13",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Norway",
+  "current": "Harald V of Norway",
+  "start": "1991-01-17",
+  "previous": "Olav V of Norway",
+  "previous_end": "1991-01-17"
+ },
+ {
+  "relation": "head of state",
+  "country": "Eritrea",
+  "current": "Isaias Afwerki",
+  "start": "1993-01-01",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Belarus",
+  "current": "Alexander Lukashenka",
+  "start": "1994-07-20",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Lesotho",
+  "current": "Letsie III of Lesotho",
+  "start": "1996-02-07",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Republic of the Congo",
+  "current": "Denis Sassou-Nguesso",
+  "start": "1997-10-25",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Bahrain",
+  "current": "Hamad II of Bahrain",
+  "start": "1999-03-06",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Djibouti",
+  "current": "Ismail Omar Guelleh",
+  "start": "1999-05-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Morocco",
+  "current": "Mohammed VI of Morocco",
+  "start": "1999-07-23",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Rwanda",
+  "current": "Paul Kagame",
+  "start": "2000-03-24",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Azerbaijan",
+  "current": "Ilham Aliyev",
+  "start": "2003-10-31",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Cambodia",
+  "current": "Norodom Sihamoni",
+  "start": "2004-10-14",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Palestine",
+  "current": "Mahmoud Abbas",
+  "start": "2005-01-15",
+  "previous": "Yasser Arafat",
+  "previous_end": "2004-11-11"
+ },
+ {
+  "relation": "head of state",
+  "country": "Monaco",
+  "current": "Albert II, Prince of Monaco",
+  "start": "2005-04-06",
+  "previous": "Rainier III, Prince of Monaco",
+  "previous_end": "2005-04-06"
+ },
+ {
+  "relation": "head of state",
+  "country": "Nicaragua",
+  "current": "Daniel Ortega",
+  "start": "2007-01-10",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Bhutan",
+  "current": "Jigme Khesar Namgyel Wangchuck",
+  "start": "2008-11-06",
+  "previous": "Jigme Singye Wangchuck",
+  "previous_end": "2008-11-06"
+ },
+ {
+  "relation": "head of state",
+  "country": "Ivory Coast",
+  "current": "Alassane Ouattara",
+  "start": "2010-12-04",
+  "previous": "Laurent Gbagbo",
+  "previous_end": "2011-04-11"
+ },
+ {
+  "relation": "head of state",
+  "country": "South Sudan",
+  "current": "Salva Kiir Mayardit",
+  "start": "2011-07-09",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "North Korea",
+  "current": "Kim Jong-un",
+  "start": "2011-12-30",
+  "previous": "Kim Jong-il",
+  "previous_end": "2011-12-17"
+ },
+ {
+  "relation": "head of state",
+  "country": "Tonga",
+  "current": "Tupou VI of Tonga",
+  "start": "2012-03-18",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Russia",
+  "current": "Vladimir Putin",
+  "start": "2012-05-07",
+  "previous": "Dmitry Medvedev",
+  "previous_end": "2012-05-07"
+ },
+ {
+  "relation": "head of state",
+  "country": "People's Republic of China",
+  "current": "Xi Jinping",
+  "start": "2013-03-14",
+  "previous": "Hu Jintao",
+  "previous_end": "2013-03-14"
+ },
+ {
+  "relation": "head of state",
+  "country": "Kingdom of the Netherlands",
+  "current": "William Alexander of the Netherlands",
+  "start": "2013-04-30",
+  "previous": "Beatrix of the Netherlands",
+  "previous_end": "2013-04-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Qatar",
+  "current": "Tamim bin Hamad Al Thani",
+  "start": "2013-06-25",
+  "previous": "Hamad bin Khalifa Al Thani",
+  "previous_end": "2013-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Belgium",
+  "current": "Philippe of Belgium",
+  "start": "2013-07-21",
+  "previous": "Albert II of Belgium",
+  "previous_end": "2013-07-21"
+ },
+ {
+  "relation": "head of state",
+  "country": "Egypt",
+  "current": "Abdel Fattah el-Sisi",
+  "start": "2014-06-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Spain",
+  "current": "Felipe VI of Spain",
+  "start": "2014-06-19",
+  "previous": "Juan Carlos I of Spain",
+  "previous_end": "2014-06-19"
+ },
+ {
+  "relation": "head of state",
+  "country": "Turkey",
+  "current": "Recep Tayyip Erdoğan",
+  "start": "2014-08-28",
+  "previous": "Abdullah Gül",
+  "previous_end": "2014-08-28"
+ },
+ {
+  "relation": "head of state",
+  "country": "Saudi Arabia",
+  "current": "Salman bin Abdulaziz Al Saud",
+  "start": "2015-01-23",
+  "previous": "Abdullah of Saudi Arabia",
+  "previous_end": "2015-01-23"
+ },
+ {
+  "relation": "head of state",
+  "country": "Italy",
+  "current": "Sergio Mattarella",
+  "start": "2015-02-03",
+  "previous": "Giorgio Napolitano",
+  "previous_end": "2015-01-14"
+ },
+ {
+  "relation": "head of state",
+  "country": "Comoros",
+  "current": "Azali Assoumani",
+  "start": "2016-01-01",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Kiribati",
+  "current": "Taneti Maamau",
+  "start": "2016-03-11",
+  "previous": "Anote Tong",
+  "previous_end": "2016-03-11"
+ },
+ {
+  "relation": "head of state",
+  "country": "Central African Republic",
+  "current": "Faustin-Archange Touadéra",
+  "start": "2016-03-30",
+  "previous": "Catherine Samba-Panza",
+  "previous_end": "2016-03-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Uzbekistan",
+  "current": "Shavkat Mirziyoyev",
+  "start": "2016-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Thailand",
+  "current": "Rama X of Thailand",
+  "start": "2016-10-13",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "The Gambia",
+  "current": "Adama Barrow",
+  "start": "2017-01-21",
+  "previous": "Yahya Jammeh",
+  "previous_end": "2017-01-21"
+ },
+ {
+  "relation": "head of state",
+  "country": "Austria",
+  "current": "Alexander Van der Bellen",
+  "start": "2017-01-26",
+  "previous": "Heinz Fischer",
+  "previous_end": "2016-07-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Germany",
+  "current": "Frank-Walter Steinmeier",
+  "start": "2017-03-19",
+  "previous": "Joachim Gauck",
+  "previous_end": "2017-03-18"
+ },
+ {
+  "relation": "head of state",
+  "country": "France",
+  "current": "Emmanuel Macron",
+  "start": "2017-05-14",
+  "previous": "François Hollande",
+  "previous_end": "2017-05-14"
+ },
+ {
+  "relation": "head of state",
+  "country": "Samoa",
+  "current": "Va'aletoa Sualauvi II",
+  "start": "2017-07-21",
+  "previous": "Tufuga Efi",
+  "previous_end": "2017-07-21"
+ },
+ {
+  "relation": "head of state",
+  "country": "Angola",
+  "current": "João Lourenço",
+  "start": "2017-08-23",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Zimbabwe",
+  "current": "Emmerson Mnangagwa",
+  "start": "2017-11-24",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "South Africa",
+  "current": "Cyril Ramaphosa",
+  "start": "2018-02-15",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Sierra Leone",
+  "current": "Julius Maada Bio",
+  "start": "2018-04-04",
+  "previous": "Ernest Bai Koroma",
+  "previous_end": "2018-04-04"
+ },
+ {
+  "relation": "head of state",
+  "country": "Cuba",
+  "current": "Miguel Díaz-Canel",
+  "start": "2018-04-19",
+  "previous": "Raúl Castro",
+  "previous_end": "2018-04-19"
+ },
+ {
+  "relation": "head of state",
+  "country": "Democratic Republic of the Congo",
+  "current": "Félix Tshisekedi",
+  "start": "2019-01-24",
+  "previous": "Joseph Kabila",
+  "previous_end": "2019-01-24"
+ },
+ {
+  "relation": "head of state",
+  "country": "Kazakhstan",
+  "current": "Kassym-Jomart Tokayev",
+  "start": "2019-03-20",
+  "previous": "Nursultan Nazarbayev",
+  "previous_end": "2019-03-20"
+ },
+ {
+  "relation": "head of state",
+  "country": "Sudan",
+  "current": "Abdel Fattah al-Burhan",
+  "start": "2019-04-12",
+  "previous": "Ahmed Awad Ibn Auf",
+  "previous_end": "2019-04-12"
+ },
+ {
+  "relation": "head of state",
+  "country": "Japan",
+  "current": "Naruhito",
+  "start": "2019-05-01",
+  "previous": "Akihito",
+  "previous_end": "2019-05-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Ukraine",
+  "current": "Volodymyr Zelenskyy",
+  "start": "2019-05-20",
+  "previous": "Petro Poroshenko",
+  "previous_end": "2019-05-20"
+ },
+ {
+  "relation": "head of state",
+  "country": "El Salvador",
+  "current": "Nayib Bukele",
+  "start": "2019-06-01",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Lithuania",
+  "current": "Gitanas Nausėda",
+  "start": "2019-07-12",
+  "previous": "Dalia Grybauskaitė",
+  "previous_end": "2019-07-12"
+ },
+ {
+  "relation": "head of state",
+  "country": "Mauritania",
+  "current": "Mohamed Ould Ghazouani",
+  "start": "2019-08-01",
+  "previous": "Mohamed Ould Abdel Aziz",
+  "previous_end": "2019-08-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Tunisia",
+  "current": "Kais Saied",
+  "start": "2019-10-23",
+  "previous": "Mohamed Ennaceur",
+  "previous_end": "2019-10-23"
+ },
+ {
+  "relation": "head of state",
+  "country": "Algeria",
+  "current": "Abdelmadjid Tebboune",
+  "start": "2019-12-19",
+  "previous": "Abd al-Qadir ibn Saleh",
+  "previous_end": "2019-12-19"
+ },
+ {
+  "relation": "head of state",
+  "country": "Oman",
+  "current": "Haitham bin Tarik Al Said",
+  "start": "2020-01-11",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Croatia",
+  "current": "Zoran Milanović",
+  "start": "2020-02-19",
+  "previous": "Kolinda Grabar-Kitarović",
+  "previous_end": "2020-02-18"
+ },
+ {
+  "relation": "head of state",
+  "country": "Burundi",
+  "current": "Évariste Ndayishimiye",
+  "start": "2020-06-18",
+  "previous": "Pascal Nyabenda",
+  "previous_end": "2020-06-18"
+ },
+ {
+  "relation": "head of state",
+  "country": "Malawi",
+  "current": "Lazarus Chakwera",
+  "start": "2020-06-28",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Guyana",
+  "current": "Irfaan Ali",
+  "start": "2020-08-02",
+  "previous": "David A. Granger",
+  "previous_end": "2020-08-02"
+ },
+ {
+  "relation": "head of state",
+  "country": "Dominican Republic",
+  "current": "Luis Abinader",
+  "start": "2020-08-16",
+  "previous": "Danilo Medina",
+  "previous_end": "2020-08-16"
+ },
+ {
+  "relation": "head of state",
+  "country": "Moldova",
+  "current": "Maia Sandu",
+  "start": "2020-12-24",
+  "previous": "Igor Dodon",
+  "previous_end": "2020-12-24"
+ },
+ {
+  "relation": "head of state",
+  "country": "Palau",
+  "current": "Surangel Whipps Jr.",
+  "start": "2021-01-21",
+  "previous": "Thomas Remengesau Jr.",
+  "previous_end": "2021-01-17"
+ },
+ {
+  "relation": "head of state",
+  "country": "Kyrgyzstan",
+  "current": "Sadyr Japarov",
+  "start": "2021-01-28",
+  "previous": "Sooronbay Jeenbekov",
+  "previous_end": "2020-10-15"
+ },
+ {
+  "relation": "head of state",
+  "country": "Myanmar",
+  "current": "Myint Swe",
+  "start": "2021-02-01",
+  "previous": "Win Myint",
+  "previous_end": "2021-02-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Libya",
+  "current": "Mohamed al-Menfi",
+  "start": "2021-03-15",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Tanzania",
+  "current": "Samia Suluhu Hassan",
+  "start": "2021-03-19",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Mali",
+  "current": "Assimi Goïta",
+  "start": "2021-05-24",
+  "previous": "Bah Ndaw",
+  "previous_end": "2021-05-24"
+ },
+ {
+  "relation": "head of state",
+  "country": "Mongolia",
+  "current": "Khurelsukh Ukhnaa",
+  "start": "2021-06-25",
+  "previous": "Khaltmaagiin Battulga",
+  "previous_end": "2021-06-25"
+ },
+ {
+  "relation": "head of state",
+  "country": "Israel",
+  "current": "Isaac Herzog",
+  "start": "2021-07-07",
+  "previous": "Reuven Rivlin",
+  "previous_end": "2021-07-07"
+ },
+ {
+  "relation": "head of state",
+  "country": "Afghanistan",
+  "current": "Hibatullah Akhundzada",
+  "start": "2021-08-15",
+  "previous": "Ashraf Ghani",
+  "previous_end": "2021-08-15"
+ },
+ {
+  "relation": "head of state",
+  "country": "Zambia",
+  "current": "Hakainde Hichilema",
+  "start": "2021-08-24",
+  "previous": "Edgar Lungu",
+  "previous_end": "2021-08-24"
+ },
+ {
+  "relation": "head of state",
+  "country": "Guinea",
+  "current": "Mamadi Doumbouya",
+  "start": "2021-10-01",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "São Tomé and Príncipe",
+  "current": "Carlos Vila Nova",
+  "start": "2021-10-02",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Estonia",
+  "current": "Alar Karis",
+  "start": "2021-10-11",
+  "previous": "Kersti Kaljulaid",
+  "previous_end": "2021-10-11"
+ },
+ {
+  "relation": "head of state",
+  "country": "Cape Verde",
+  "current": "José Maria Neves",
+  "start": "2021-11-09",
+  "previous": "Jorge Carlos Fonseca",
+  "previous_end": "2021-11-09"
+ },
+ {
+  "relation": "head of state",
+  "country": "Fiji",
+  "current": "Wiliame Katonivere",
+  "start": "2021-11-12",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Barbados",
+  "current": "Sandra Mason",
+  "start": "2021-11-30",
+  "previous": "Elizabeth II",
+  "previous_end": "2021-11-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Armenia",
+  "current": "Vahagn Khachatryan",
+  "start": "2022-03-13",
+  "previous": "Armen Sarkissian",
+  "previous_end": "2022-02-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Turkmenistan",
+  "current": "Serdar Berdimuhamedow",
+  "start": "2022-03-19",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Yemen",
+  "current": "Rashad al-Alimi",
+  "start": "2022-04-07",
+  "previous": "Abdrabbuh Mansour Hadi",
+  "previous_end": "2022-04-07"
+ },
+ {
+  "relation": "head of state",
+  "country": "United Arab Emirates",
+  "current": "Mohammed Bin Zayed Al Nahyan",
+  "start": "2022-05-14",
+  "previous": "Khalifa bin Zayed Al Nahyan",
+  "previous_end": "2022-05-13"
+ },
+ {
+  "relation": "head of state",
+  "country": "Somalia",
+  "current": "Hassan Sheikh Mohamud",
+  "start": "2022-05-15",
+  "previous": "Mohamed Abdullahi Mohamed",
+  "previous_end": "2022-05-15"
+ },
+ {
+  "relation": "head of state",
+  "country": "Timor-Leste",
+  "current": "José Ramos-Horta",
+  "start": "2022-05-20",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Philippines",
+  "current": "Bongbong Marcos",
+  "start": "2022-06-30",
+  "previous": "Rodrigo Duterte",
+  "previous_end": "2022-06-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Vanuatu",
+  "current": "Nikenike Vurobaravu",
+  "start": "2022-07-23",
+  "previous": "Tallis Obed Moses",
+  "previous_end": "2022-07-06"
+ },
+ {
+  "relation": "head of state",
+  "country": "Albania",
+  "current": "Bajram Begaj",
+  "start": "2022-07-24",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "India",
+  "current": "Droupadi Murmu",
+  "start": "2022-07-25",
+  "previous": "Ram Nath Kovind",
+  "previous_end": "2022-07-25"
+ },
+ {
+  "relation": "head of state",
+  "country": "Canada",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-09-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "United Kingdom",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-09-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Australia",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-09-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "New Zealand",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-09-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Tuvalu",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-09-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Solomon Islands",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Papua New Guinea",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Saint Vincent and the Grenadines",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Saint Lucia",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Saint Kitts and Nevis",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Jamaica",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-09-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Grenada",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "The Bahamas",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Antigua and Barbuda",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Belize",
+  "current": "Charles III",
+  "start": "2022-09-08",
+  "previous": "Elizabeth II",
+  "previous_end": "2022-09-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Kenya",
+  "current": "William Ruto",
+  "start": "2022-09-13",
+  "previous": "Uhuru Kenyatta",
+  "previous_end": "2022-09-13"
+ },
+ {
+  "relation": "head of state",
+  "country": "Burkina Faso",
+  "current": "Ibrahim Traoré",
+  "start": "2022-10-06",
+  "previous": "Paul-Henri Sandaogo Damiba",
+  "previous_end": "2022-09-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Iraq",
+  "current": "Nizar Amidi",
+  "start": "2022-10-17",
+  "previous": "Barham Salih",
+  "previous_end": "2022-10-17"
+ },
+ {
+  "relation": "head of state",
+  "country": "Bosnia and Herzegovina",
+  "current": "Denis Bećirović",
+  "start": "2022-11-16",
+  "previous": "Milorad Dodik",
+  "previous_end": "2022-11-16"
+ },
+ {
+  "relation": "head of state",
+  "country": "Slovenia",
+  "current": "Nataša Pirc Musar",
+  "start": "2022-12-22",
+  "previous": "Borut Pahor",
+  "previous_end": "2022-12-21"
+ },
+ {
+  "relation": "head of state",
+  "country": "Brazil",
+  "current": "Luiz Inácio Lula da Silva",
+  "start": "2023-01-01",
+  "previous": "Jair Bolsonaro",
+  "previous_end": "2023-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Federated States of Micronesia",
+  "current": "Wesley Simina",
+  "start": "2023-01-01",
+  "previous": "David W. Panuelo",
+  "previous_end": "2023-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Nepal",
+  "current": "Ram Chandra Poudel",
+  "start": "2023-01-01",
+  "previous": "Bidya Devi Bhandari",
+  "previous_end": "2023-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Cyprus",
+  "current": "Nicos Christodoulides",
+  "start": "2023-02-28",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Czech Republic",
+  "current": "Petr Pavel",
+  "start": "2023-03-09",
+  "previous": "Miloš Zeman",
+  "previous_end": "2023-03-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Trinidad and Tobago",
+  "current": "Christine Kangaloo",
+  "start": "2023-03-20",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Paraguay",
+  "current": "Santiago Peña",
+  "start": "2023-04-30",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Montenegro",
+  "current": "Jakov Milatović",
+  "start": "2023-05-20",
+  "previous": "Milo Đukanović",
+  "previous_end": "2023-05-20"
+ },
+ {
+  "relation": "head of state",
+  "country": "Nigeria",
+  "current": "Bola Tinubu",
+  "start": "2023-05-29",
+  "previous": "Muhammadu Buhari",
+  "previous_end": "2023-05-29"
+ },
+ {
+  "relation": "head of state",
+  "country": "Latvia",
+  "current": "Edgars Rinkēvičs",
+  "start": "2023-07-08",
+  "previous": "Egils Levits",
+  "previous_end": "2023-07-07"
+ },
+ {
+  "relation": "head of state",
+  "country": "Niger",
+  "current": "Abdourahamane Tiani",
+  "start": "2023-07-28",
+  "previous": "Mohamed Bazoum",
+  "previous_end": "2023-07-26"
+ },
+ {
+  "relation": "head of state",
+  "country": "Gabon",
+  "current": "Brice Clotaire Oligui Nguema",
+  "start": "2023-08-30",
+  "previous": "Ali Bongo Ondimba",
+  "previous_end": "2023-08-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Singapore",
+  "current": "Tharman Shanmugaratnam",
+  "start": "2023-09-14",
+  "previous": "Halimah Yacob",
+  "previous_end": "2023-09-13"
+ },
+ {
+  "relation": "head of state",
+  "country": "Nauru",
+  "current": "David Adeang",
+  "start": "2023-09-30",
+  "previous": "Russ J Kun",
+  "previous_end": "2023-09-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Dominica",
+  "current": "Sylvanie Burton",
+  "start": "2023-10-02",
+  "previous": "Charles Savarin",
+  "previous_end": "2023-10-02"
+ },
+ {
+  "relation": "head of state",
+  "country": "Maldives",
+  "current": "Mohamed Muizzu",
+  "start": "2023-11-17",
+  "previous": "Ibrahim Mohamed Solih",
+  "previous_end": "2023-11-17"
+ },
+ {
+  "relation": "head of state",
+  "country": "Ecuador",
+  "current": "Daniel Noboa",
+  "start": "2023-11-23",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Argentina",
+  "current": "Javier Milei",
+  "start": "2023-12-10",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Kuwait",
+  "current": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+  "start": "2023-12-16",
+  "previous": "Nawaf Al-Ahmad Al-Jaber Al-Sabah",
+  "previous_end": "2023-12-16"
+ },
+ {
+  "relation": "head of state",
+  "country": "Pakistan",
+  "current": "Asif Ali Zardari",
+  "start": "2024-01-01",
+  "previous": "Arif Alvi",
+  "previous_end": "2024-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Liberia",
+  "current": "Joseph Boakai",
+  "start": "2024-01-01",
+  "previous": "George Weah",
+  "previous_end": "2024-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Marshall Islands",
+  "current": "Hilda Heine",
+  "start": "2024-01-03",
+  "previous": "Casten Nemra",
+  "previous_end": "2016-01-28"
+ },
+ {
+  "relation": "head of state",
+  "country": "Kingdom of Denmark",
+  "current": "Frederik X of Denmark",
+  "start": "2024-01-14",
+  "previous": "Margrethe II of Denmark",
+  "previous_end": "2024-01-14"
+ },
+ {
+  "relation": "head of state",
+  "country": "Guatemala",
+  "current": "Bernardo Arévalo de León",
+  "start": "2024-01-15",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Malaysia",
+  "current": "Ibrahim Iskandar of Johor",
+  "start": "2024-01-31",
+  "previous": "Abdullah of Pahang",
+  "previous_end": "2024-01-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Finland",
+  "current": "Alexander Stubb",
+  "start": "2024-03-01",
+  "previous": "Sauli Niinistö",
+  "previous_end": "2024-03-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Senegal",
+  "current": "Bassirou Diomaye Faye",
+  "start": "2024-04-02",
+  "previous": "Macky Sall",
+  "previous_end": "2024-04-02"
+ },
+ {
+  "relation": "head of state",
+  "country": "Malta",
+  "current": "Myriam Spiteri Debono",
+  "start": "2024-04-04",
+  "previous": "George William Vella",
+  "previous_end": "2024-04-04"
+ },
+ {
+  "relation": "head of state",
+  "country": "Haiti",
+  "current": "Transitional Presidential Council",
+  "start": "2024-04-25",
+  "previous": "Ariel Henry",
+  "previous_end": "2024-04-25"
+ },
+ {
+  "relation": "head of state",
+  "country": "North Macedonia",
+  "current": "Gordana Siljanovska-Davkova",
+  "start": "2024-05-12",
+  "previous": "Stevo Pendarovski",
+  "previous_end": "2024-05-12"
+ },
+ {
+  "relation": "head of state",
+  "country": "Taiwan",
+  "current": "Lai Ching-te",
+  "start": "2024-05-20",
+  "previous": "Tsai Ing-wen",
+  "previous_end": "2024-05-20"
+ },
+ {
+  "relation": "head of state",
+  "country": "Vietnam",
+  "current": "Tô Lâm",
+  "start": "2024-05-22",
+  "previous": "Võ Thị Ánh Xuân",
+  "previous_end": "2024-05-22"
+ },
+ {
+  "relation": "head of state",
+  "country": "Slovakia",
+  "current": "Peter Pellegrini",
+  "start": "2024-06-15",
+  "previous": "Zuzana Čaputová",
+  "previous_end": "2024-06-15"
+ },
+ {
+  "relation": "head of state",
+  "country": "Panama",
+  "current": "José Raúl Mulino",
+  "start": "2024-07-01",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Iceland",
+  "current": "Halla Tómasdóttir",
+  "start": "2024-08-01",
+  "previous": "Guðni Jóhannesson",
+  "previous_end": "2024-07-31"
+ },
+ {
+  "relation": "head of state",
+  "country": "Sri Lanka",
+  "current": "Anura Kurankan Dissanayake",
+  "start": "2024-09-23",
+  "previous": "Ranil Wickremesinghe",
+  "previous_end": "2024-09-23"
+ },
+ {
+  "relation": "head of state",
+  "country": "Ethiopia",
+  "current": "Taye Atske Selassie",
+  "start": "2024-10-07",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Indonesia",
+  "current": "Prabowo Subianto",
+  "start": "2024-10-20",
+  "previous": "Joko Widodo",
+  "previous_end": "2024-10-20"
+ },
+ {
+  "relation": "head of state",
+  "country": "Botswana",
+  "current": "Duma Boko",
+  "start": "2024-11-01",
+  "previous": "Mokgweetsi Masisi",
+  "previous_end": "2024-11-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Mauritius",
+  "current": "Dharam Gokhool",
+  "start": "2024-12-06",
+  "previous": "Prithvirajsing Roopun",
+  "previous_end": "2024-12-06"
+ },
+ {
+  "relation": "head of state",
+  "country": "Georgia",
+  "current": "Mikheil Kavelashvili",
+  "start": "2024-12-29",
+  "previous": "Salome Zourabichvili",
+  "previous_end": "2024-12-29"
+ },
+ {
+  "relation": "head of state",
+  "country": "Andorra",
+  "current": "Josep-Lluís Serrano Pentinat",
+  "start": "2025-01-01",
+  "previous": "Joan Enric Vives Sicília",
+  "previous_end": "2025-01-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Ghana",
+  "current": "John Mahama",
+  "start": "2025-01-07",
+  "previous": "Nana Akufo-Addo",
+  "previous_end": "2025-01-06"
+ },
+ {
+  "relation": "head of state",
+  "country": "Lebanon",
+  "current": "Joseph Aoun",
+  "start": "2025-01-09",
+  "previous": "Michel Aoun",
+  "previous_end": "2022-10-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Mozambique",
+  "current": "Daniel Chapo",
+  "start": "2025-01-15",
+  "previous": "Filipe Nyusi",
+  "previous_end": "2025-01-15"
+ },
+ {
+  "relation": "head of state",
+  "country": "United States",
+  "current": "Donald Trump",
+  "start": "2025-01-20",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Syria",
+  "current": "Ahmed al-Sharaa",
+  "start": "2025-01-29",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Uruguay",
+  "current": "Yamandú Orsi",
+  "start": "2025-03-01",
+  "previous": "Luis Lacalle Pou",
+  "previous_end": "2025-03-01"
+ },
+ {
+  "relation": "head of state",
+  "country": "Greece",
+  "current": "Konstantinos Tasoulas",
+  "start": "2025-03-13",
+  "previous": "Katerina Sakellaropoulou",
+  "previous_end": "2025-03-13"
+ },
+ {
+  "relation": "head of state",
+  "country": "Namibia",
+  "current": "Netumbo Nandi-Ndaitwah",
+  "start": "2025-03-21",
+  "previous": "Nangolo Mbumba",
+  "previous_end": "2025-03-21"
+ },
+ {
+  "relation": "head of state",
+  "country": "San Marino",
+  "current": "Italo Righi",
+  "start": "2025-04-01",
+  "previous": "Milena Gasperoni",
+  "previous_end": "2024-09-30"
+ },
+ {
+  "relation": "head of state",
+  "country": "Togo",
+  "current": "Jean-Lucien Savi de Tové",
+  "start": "2025-05-03",
+  "previous": "Faure Essozimna Gnassingbé",
+  "previous_end": "2025-05-03"
+ },
+ {
+  "relation": "head of state",
+  "country": "Vatican City",
+  "current": "Leo XIV",
+  "start": "2025-05-08",
+  "previous": "Pope Francis",
+  "previous_end": "2025-04-21"
+ },
+ {
+  "relation": "head of state",
+  "country": "Romania",
+  "current": "Nicușor Dan",
+  "start": "2025-05-26",
+  "previous": "Ilie Bolojan",
+  "previous_end": "2025-05-26"
+ },
+ {
+  "relation": "head of state",
+  "country": "South Korea",
+  "current": "Lee Jae Myung",
+  "start": "2025-06-04",
+  "previous": "Yoon Suk Yeol",
+  "previous_end": "2025-04-04"
+ },
+ {
+  "relation": "head of state",
+  "country": "Suriname",
+  "current": "Jennifer Geerlings-Simons",
+  "start": "2025-07-16",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Poland",
+  "current": "Karol Nawrocki",
+  "start": "2025-08-06",
+  "previous": "Q9151911",
+  "previous_end": "2025-08-06"
+ },
+ {
+  "relation": "head of state",
+  "country": "Luxembourg",
+  "current": "Guillaume V, Grand Duke of Luxembourg",
+  "start": "2025-10-03",
+  "previous": "Henri I, Grand Duke of Luxembourg",
+  "previous_end": "2025-10-03"
+ },
+ {
+  "relation": "head of state",
+  "country": "Madagascar",
+  "current": "Andry Rajoelina",
+  "start": "2025-10-14",
+  "previous": "Hery Rajaonarimampianina",
+  "previous_end": "2019-01-19"
+ },
+ {
+  "relation": "head of state",
+  "country": "Seychelles",
+  "current": "Patrick Herminie",
+  "start": "2025-10-26",
+  "previous": "Wavel Ramkalawan",
+  "previous_end": "2025-10-26"
+ },
+ {
+  "relation": "head of state",
+  "country": "Bolivia",
+  "current": "Rodrigo Paz",
+  "start": "2025-11-08",
+  "previous": "Luis Arce",
+  "previous_end": "2025-11-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Ireland",
+  "current": "Catherine Connolly",
+  "start": "2025-11-11",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Venezuela",
+  "current": "Delcy Rodriguez",
+  "start": "2026-01-03",
+  "previous": null,
+  "previous_end": null
+ },
+ {
+  "relation": "head of state",
+  "country": "Bulgaria",
+  "current": "Iliana Iotova",
+  "start": "2026-01-23",
+  "previous": "Rosen Plevneliev",
+  "previous_end": "2017-01-22"
+ },
+ {
+  "relation": "head of state",
+  "country": "Honduras",
+  "current": "Nasry Asfura",
+  "start": "2026-01-27",
+  "previous": "Xiomara Castro",
+  "previous_end": "2026-01-27"
+ },
+ {
+  "relation": "head of state",
+  "country": "Iran",
+  "current": "Mojtaba Khamenei",
+  "start": "2026-03-08",
+  "previous": "Ali Khamenei",
+  "previous_end": "2026-02-28"
+ },
+ {
+  "relation": "head of state",
+  "country": "Portugal",
+  "current": "António José Seguro",
+  "start": "2026-03-09",
+  "previous": "Marcelo Rebelo de Sousa",
+  "previous_end": "2026-03-09"
+ },
+ {
+  "relation": "head of state",
+  "country": "Chile",
+  "current": "José Antonio Kast",
+  "start": "2026-03-11",
+  "previous": "Gabriel Boric",
+  "previous_end": "2026-03-11"
+ },
+ {
+  "relation": "head of state",
+  "country": "Kosovo",
+  "current": "Albulena Haxhiu",
+  "start": "2026-04-04",
+  "previous": "Vjosa Osmani",
+  "previous_end": "2026-04-04"
+ },
+ {
+  "relation": "head of state",
+  "country": "Costa Rica",
+  "current": "Laura Fernández Delgado",
+  "start": "2026-05-08",
+  "previous": "Rodrigo Chaves",
+  "previous_end": "2026-05-08"
+ },
+ {
+  "relation": "head of state",
+  "country": "Benin",
+  "current": "Romuald Wadagni",
+  "start": "2026-05-24",
+  "previous": "Patrice Talon",
+  "previous_end": "2026-05-24"
+ },
+ {
+  "relation": "head of state",
+  "country": "Peru",
+  "current": "Keiko Fujimori",
+  "start": "2026-07-28",
+  "previous": "José María Balcázar",
+  "previous_end": "2026-07-28"
+ },
+ {
+  "relation": "head of state",
+  "country": "Colombia",
+  "current": "Abelardo de la Espriella",
+  "start": "2026-08-07",
+  "previous": "Gustavo Petro",
+  "previous_end": "2026-08-07"
+ },
+ {
+  "relation": "head of state",
+  "country": "Hungary",
+  "current": "András Baka",
+  "start": "2026-08-19",
+  "previous": "Ágnes Forsthoffer",
+  "previous_end": "2026-08-19"
+ },
+ {
+  "relation": "head of state",
+  "country": "Bangladesh",
+  "current": "Mirza Fakhrul Islam Alamgir",
+  "start": "2026-08-21",
+  "previous": "Mohammad Shahabuddin",
+  "previous_end": "2026-07-24"
+ }
+]
